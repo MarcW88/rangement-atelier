@@ -13,13 +13,11 @@
   "/servantes-atelier/": {
     "section": "hub",
     "title": "Choisir une servante d’atelier",
-    "summary": "Commencez par mesurer votre espace, puis choisissez entre une servante vide et une servante équipée en fonction de vos outils et de votre budget.",
+    "summary": "Choisissez une servante selon la place dans votre garage, les outils à ranger et le coût de la configuration dont vous avez besoin.",
     "links": [
-      "/servantes-atelier/compactes/",
-      "/servantes-atelier/vides-ou-equipees/",
-      "/guides/mesurer-emplacement-servante/",
-      "/guides/compatibilite-modules-servante/"
-    ]
+      "/methodologie/"
+    ],
+    "article": "servantes-atelier"
   },
   "/servantes-atelier/compactes/": {
     "section": "comparison",

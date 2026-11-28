@@ -11,3 +11,5 @@
 | SEO et QA | H1 unique, description, canonique, hreflang et noindex contrôlés. Génération et liens vérifiés. |
 
 **Décision** · Prêt pour validation humaine de cette page de navigation.
+
+**Validation humaine** · Page validée par Marc via le bouton de validation avant passage à la suivante.
