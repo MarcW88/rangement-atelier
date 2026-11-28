@@ -9,6 +9,7 @@ on:
       - 'guides/**/index.html'
       - 'usages/**/index.html'
       - 'comparatifs/**/index.html'
+      - 'servantes-atelier/**/index.html'
       - 'marques/**/index.html'
       - 'bons-plans/**/index.html'
       - 'scripts/generate_bfl_images.py'

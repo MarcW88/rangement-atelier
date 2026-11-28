@@ -5,6 +5,7 @@ This validator deliberately does not score editorial quality with word counts,
 heading quotas, link quotas, source quotas or mandatory article shapes. Those
 questions belong to guide-analysis-workflow / PUBLISH_REVIEW.
 """
+import argparse
 from pathlib import Path
 import html as html_lib
 import re
@@ -157,12 +158,18 @@ def inspect_hub() -> list[str]:
 
 
 def main():
-    pages = sorted(GUIDES.glob("*/index.html"))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--slug", choices=sorted(page.parent.name for page in GUIDES.glob("*/index.html")))
+    args = parser.parse_args()
     failures = {}
 
-    hub_issues = inspect_hub()
-    if hub_issues:
-        failures["_hub"] = hub_issues
+    if args.slug:
+        pages = [GUIDES / args.slug / "index.html"]
+    else:
+        pages = sorted(GUIDES.glob("*/index.html"))
+        hub_issues = inspect_hub()
+        if hub_issues:
+            failures["_hub"] = hub_issues
 
     for page in pages:
         issues = inspect(page)
@@ -177,7 +184,7 @@ def main():
         raise SystemExit(1)
 
     print(
-        f"PASS: {len(pages) + 1} Guide routes have no machine-detectable "
+        f"PASS: {len(pages) + (args.slug is None)} Guide routes have no machine-detectable "
         "publication blockers and match explicit indexation approval"
     )
     print(

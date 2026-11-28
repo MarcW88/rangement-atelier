@@ -1,0 +1,214 @@
+:root {
+  color: #222821;
+  background: #f7f5ef;
+  font: 100%/1.65 system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+header, main, footer {
+  max-width: 72rem;
+  margin-inline: auto;
+  padding: 1.2rem clamp(1.2rem, 5vw, 4rem);
+}
+
+header, nav, footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.4rem;
+  align-items: center;
+}
+
+header {
+  justify-content: space-between;
+  border-bottom: 1px solid #cccbbf;
+}
+
+main { padding-block: clamp(2.5rem, 8vw, 6rem); }
+
+footer { border-top: 1px solid #cccbbf; }
+
+a { color: #24503b; }
+
+a[aria-current="page"], .wordmark { font-weight: 750; }
+
+:focus-visible { outline: 3px solid #275840; outline-offset: 4px; }
+
+.skip {
+  position: absolute;
+  inset: 0 auto auto 1rem;
+  transform: translateY(-120%);
+  background: #fff;
+  padding: 0.5rem;
+}
+
+.skip:focus { transform: none; }
+
+h1 {
+  font-size: clamp(2.25rem, 6vw, 4.5rem);
+  line-height: 1.07;
+  letter-spacing: -0.035em;
+  max-width: 18ch;
+  margin: 0;
+}
+
+.intro { max-width: 58ch; font-size: 1.2rem; }
+
+section { margin-top: 2.7rem; }
+
+ul { padding-inline-start: 1.25rem; }
+
+.content-main { max-width: 68ch; }
+
+.content-main h2 { margin-top: 2.3rem; line-height: 1.2; }
+
+.measurement { margin: 1.8rem 0; }
+
+.measurement-diagram {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid #aeb5a7;
+}
+
+.measurement-diagram span {
+  padding: 0.55rem;
+  background: #d9e4d6;
+  overflow-wrap: anywhere;
+}
+
+.measurement-diagram span + span { border-left: 1px solid #aeb5a7; }
+.measurement-diagram span:nth-child(2) { background: #e9e9d8; }
+.measurement-diagram span:nth-child(3) { background: #f7f5ef; }
+
+.measurement figcaption { margin-top: 0.5rem; font-size: 0.9rem; }
+
+.measurement-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.measurement-table caption { text-align: left; margin-bottom: 0.6rem; }
+
+.measurement-table th, .measurement-table td {
+  padding: 0.55rem;
+  border-bottom: 1px solid #cccbbf;
+  text-align: left;
+  vertical-align: top;
+}
+
+.measurement-table thead { background: #d9e4d6; }
+
+.content-main blockquote {
+  margin-inline: 0;
+  padding: 0.7rem 1rem;
+  border-left: 3px solid #275840;
+  background: #e9e9d8;
+}
+
+.measurement-table { overflow-x: auto; }
+
+@media (max-width: 40rem) {
+  .measurement-table table { table-layout: fixed; }
+  .measurement-table th, .measurement-table td {
+    padding: 0.35rem;
+    overflow-wrap: anywhere;
+  }
+}
+
+.home-paths {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 0.85rem;
+  list-style: none;
+  padding: 0;
+}
+
+.home-paths li {
+  padding: 1rem;
+  border: 1px solid #aeb5a7;
+  background: #efefe4;
+}
+
+.home-paths h3 {
+  font-size: 1.05rem;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.home-paths p { margin: 0.55rem 0 0.7rem; }
+
+.home-page { padding-block: clamp(2.5rem, 6vw, 4.75rem); }
+
+.home-page > h1 { max-width: 21ch; }
+
+.home-hero-actions,
+.home-method-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.3rem;
+  align-items: center;
+}
+
+.home-primary {
+  background: #24503b;
+  color: #fff;
+  padding: 0.55rem 1rem;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.home-section {
+  margin-top: clamp(2.5rem, 6vw, 4.5rem);
+  padding-top: 1.5rem;
+  border-top: 1px solid #cccbbf;
+}
+
+.home-section-tint {
+  background: #eceee2;
+  border: 0;
+  padding: clamp(1rem, 3vw, 2rem);
+}
+
+.home-section h2 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.55rem, 3vw, 2.4rem);
+  line-height: 1.16;
+  letter-spacing: -0.02em;
+}
+
+.home-lead { max-width: 68ch; }
+
+.home-models li { background: #fffdf7; }
+
+.home-depth {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 1.7rem;
+  line-height: 1.2;
+  color: #24503b;
+}
+
+.home-feature {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem 2rem;
+}
+
+.home-budget-note {
+  align-self: center;
+  padding: 0.65rem 1rem;
+  background: #f7f5ef;
+  border-left: 3px solid #275840;
+}
+
+.home-note-title { font-weight: 750; margin: 0; }
+
+.home-budget-note ul { margin: 0.35rem 0 0; }
+
+.home-method-links {
+  list-style: none;
+  padding: 0;
+}

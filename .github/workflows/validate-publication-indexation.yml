@@ -1,51 +1,32 @@
-name: Validate publication indexation
+name: Validate Atelier preproduction
 
 on:
   push:
     branches: [main]
-    paths:
-      - 'comparatifs/**'
-      - 'marques/**'
-      - 'usages/**'
-      - 'guides/**'
-      - 'bons-plans/**'
-      - 'comparison_publication.py'
-      - 'brand_publication.py'
-      - 'publication_indexation.py'
-      - 'apply_section_indexation.py'
-      - 'validate_publication_indexation.py'
-      - 'sitemap.xml'
-      - 'robots.txt'
-      - '.github/workflows/validate-publication-indexation.yml'
   pull_request:
-    paths:
-      - 'comparatifs/**'
-      - 'marques/**'
-      - 'usages/**'
-      - 'guides/**'
-      - 'bons-plans/**'
-      - 'comparison_publication.py'
-      - 'brand_publication.py'
-      - 'publication_indexation.py'
-      - 'apply_section_indexation.py'
-      - 'validate_publication_indexation.py'
-      - 'sitemap.xml'
-      - 'robots.txt'
-      - '.github/workflows/validate-publication-indexation.yml'
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   validate:
-    if: ${{ vars.ATELIER_PUBLICATION_INDEXATION_READY == 'true' }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
-
-      - name: Validate all approved publication routes
-        run: python validate_publication_indexation.py
+          python-version: "3.12"
+      - name: Check rendered routes, links and preproduction indexation
+        run: |
+          python scripts/build_atelier.py --check
+          python validate_hreflang.py
+      - name: Check both guide drafts for publication blockers
+        run: |
+          python validate_guide_quality.py --slug mesurer-emplacement-servante
+          python validate_guide_quality.py --slug compatibilite-modules-servante
+      - name: Check maintenance routing and image planning
+        run: |
+          python -m unittest discover -s tests
+          python scripts/maintenance_orchestrator.py prepare --urls '/servantes-atelier/compactes/,/guides/mesurer-emplacement-servante/'
+          python scripts/generate_bfl_images.py --check-only
