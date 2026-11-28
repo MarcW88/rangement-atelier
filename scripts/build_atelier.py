@@ -29,6 +29,11 @@ def render(route, page, pages):
     related = "\n        ".join(
         f'<li>{link(url, pages[url]["title"], route)}</li>' for url in page["links"]
     )
+    intro = f'<p class="intro">{description}</p>'
+    if "article" in page:
+        source = ROOT / ".content" / "pages" / f'{page["article"]}.html'
+        article = source.read_text(encoding="utf-8").strip()
+        intro = f'<article class="content-main">\n    {intro}\n{article}\n    </article>'
     return f"""<!doctype html>
 <html lang="fr-FR">
 <head>
@@ -51,7 +56,7 @@ def render(route, page, pages):
   </header>
   <main id="contenu">
     <h1>{title}</h1>
-    <p class="intro">{description}</p>
+    {intro}
     <section aria-labelledby="related">
       <h2 id="related">À consulter</h2>
       <ul>

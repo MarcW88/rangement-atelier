@@ -21,6 +21,8 @@ jobs:
         run: |
           python scripts/build_atelier.py --check
           python validate_hreflang.py
+      - name: Check the measurement guide publication blockers
+        run: python validate_guide_quality.py --slug mesurer-emplacement-servante
       - name: Check maintenance routing and image planning
         run: |
           python -m unittest discover -s tests

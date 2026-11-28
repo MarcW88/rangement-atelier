@@ -59,3 +59,27 @@ h1 {
 section { margin-top: 2.7rem; }
 
 ul { padding-inline-start: 1.25rem; }
+
+.content-main { max-width: 68ch; }
+
+.content-main h2 { margin-top: 2.3rem; line-height: 1.2; }
+
+.measurement { margin: 1.8rem 0; }
+
+.measurement-diagram {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid #aeb5a7;
+}
+
+.measurement-diagram span {
+  padding: 0.55rem;
+  background: #d9e4d6;
+  overflow-wrap: anywhere;
+}
+
+.measurement-diagram span + span { border-left: 1px solid #aeb5a7; }
+.measurement-diagram span:nth-child(2) { background: #e9e9d8; }
+.measurement-diagram span:nth-child(3) { background: #f7f5ef; }
+
+.measurement figcaption { margin-top: 0.5rem; font-size: 0.9rem; }

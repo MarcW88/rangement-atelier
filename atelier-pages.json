@@ -32,6 +32,7 @@
   "/guides/mesurer-emplacement-servante/": {
     "section": "guide",
     "title": "Mesurer l’emplacement d’une servante",
+    "article": "mesurer-emplacement-servante",
     "summary": "Relevez la largeur du passage, la hauteur sous établi et la profondeur disponible, tiroir ouvert.",
     "links": ["/guides/", "/servantes-atelier/compactes/"]
   },
