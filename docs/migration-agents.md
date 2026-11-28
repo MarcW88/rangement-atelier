@@ -112,3 +112,16 @@ Les scripts de génération historiques sont présents comme base de migration e
 - [`usage-content-workflow`](../.agents/skills/usage-content-workflow/SKILL.md) — Workflow unique de production et correction des pages SEO/GEO sous /usages/ de bloc-notes-numeriques.fr. Utiliser après usage-analysis-workflow lorsqu'une page nécessite LIGHT_UPDATE ou DEEP_REWRITE, ou pour produire une nouvelle page centrée sur un job-to-be-done. Ne pas utiliser pour classer des produits, expliquer principalement une technologie ou rédiger une page de marque.
 
 - [`writing-cadence`](../.agents/skills/writing-cadence/SKILL.md) — Diagnose and revise prose with staccato runs, uniform sentence lengths, repeated openings, mechanical clause structures, repeated contrast formulas, or abstract process framing that hides the actor and delays the real comparison. Use for requests about cadence, rhythm, meter, sentence variety, choppy prose, monotonous prose, or patterns such as "not X but Y" and "treats X as Y, not Z.
+
+## Préproduction
+
+| Périmètre | Chaîne actionnable sur les routes Atelier | Suite éditoriale |
+| --- | --- | --- |
+| Comparatifs | `atelier-pages.json` → `python scripts/build_atelier.py --section comparison` → `Validate Atelier preproduction` | Utiliser les agents de création et d’audit dans le chat. Le catalogue, le rendu des preuves et la publication restent à implémenter. |
+| Guides | `python scripts/build_atelier.py --section guide` → validation des pages générées et du maillage | Utiliser les agents guide pour rédiger les deux pages à partir des preuves. |
+| Méthodologie et transparence | `python scripts/build_atelier.py --section trust` → validation des deux pages | Compléter les pratiques du site et les faits d’affiliation avant publication. |
+| SEO technique et revue visuelle | Canonique, hreflang et noindex dans le rendu. Le runner Playwright d’origine reçoit les neuf routes via `--route`. | Compléter les règles de publication et alimenter le sitemap à la validation éditoriale. |
+| Maintenance | Deux comparatifs et deux guides routés vers les agents historiques par `maintenance.config.json`. | L’action prépare la file. L’audit se déroule dans le chat. |
+| BFL et Amazon | Contrôle BFL des demandes et déclencheur Atelier disponibles. Les modules marchands restent derrière leurs conditions d’activation. | Prévoir un emplacement d’image dans le rendu avant de soumettre une demande BFL. Fournir le registre produit, les placements et le tag marchand pour Amazon. |
+
+Les workflows historiques de génération et de validation éditoriale qui utilisent encore les anciennes données restent en réserve. Les contrôles actifs vérifient la préproduction et ne constituent pas un feu vert de publication.

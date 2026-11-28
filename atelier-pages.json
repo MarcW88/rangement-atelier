@@ -1,0 +1,56 @@
+{
+  "/": {
+    "section": "home",
+    "title": "Rangement Atelier",
+    "summary": "Choisir une servante adaptée à la place disponible, aux outils à ranger et au budget.",
+    "links": ["/servantes-atelier/", "/servantes-atelier/compactes/", "/guides/mesurer-emplacement-servante/", "/methodologie/"]
+  },
+  "/servantes-atelier/": {
+    "section": "hub",
+    "title": "Choisir une servante d’atelier",
+    "summary": "Commencez par mesurer votre espace, puis choisissez entre une servante vide et une servante équipée en fonction de vos outils et de votre budget.",
+    "links": ["/servantes-atelier/compactes/", "/servantes-atelier/vides-ou-equipees/", "/guides/mesurer-emplacement-servante/", "/guides/compatibilite-modules-servante/"]
+  },
+  "/servantes-atelier/compactes/": {
+    "section": "comparison",
+    "title": "Servantes d’atelier compactes",
+    "summary": "Comparez la profondeur avec poignée, la hauteur avec roues et l’espace à prévoir devant la servante pour ouvrir ses tiroirs.",
+    "links": ["/servantes-atelier/", "/guides/mesurer-emplacement-servante/", "/methodologie/"]
+  },
+  "/servantes-atelier/vides-ou-equipees/": {
+    "section": "comparison",
+    "title": "Servante vide ou équipée",
+    "summary": "Comparez le coût complet, les outils livrés et la place nécessaire pour ranger ceux que vous possédez déjà.",
+    "links": ["/servantes-atelier/", "/guides/compatibilite-modules-servante/", "/methodologie/"]
+  },
+  "/guides/": {
+    "section": "hub",
+    "title": "Guides de rangement d’atelier",
+    "summary": "Mesurez la place disponible et vérifiez la compatibilité de vos modules avant de choisir une servante.",
+    "links": ["/guides/mesurer-emplacement-servante/", "/guides/compatibilite-modules-servante/", "/servantes-atelier/"]
+  },
+  "/guides/mesurer-emplacement-servante/": {
+    "section": "guide",
+    "title": "Mesurer l’emplacement d’une servante",
+    "summary": "Relevez la largeur du passage, la hauteur sous établi et la profondeur disponible, tiroir ouvert.",
+    "links": ["/guides/", "/servantes-atelier/compactes/"]
+  },
+  "/guides/compatibilite-modules-servante/": {
+    "section": "guide",
+    "title": "Vérifier la compatibilité des modules de servante",
+    "summary": "Comparez les dimensions intérieures du tiroir aux dimensions du module et vérifiez l’espace nécessaire pour le saisir.",
+    "links": ["/guides/", "/servantes-atelier/vides-ou-equipees/"]
+  },
+  "/methodologie/": {
+    "section": "trust",
+    "title": "Notre méthodologie",
+    "summary": "Les comparatifs s’appuieront sur des cotes datées et sourcées. Chaque compatibilité sera indiquée comme confirmée, mesurée, déduite ou non documentée.",
+    "links": ["/servantes-atelier/", "/transparence-affiliation/"]
+  },
+  "/transparence-affiliation/": {
+    "section": "trust",
+    "title": "Transparence sur l’affiliation",
+    "summary": "Après le lancement, certains liens vers des marchands pourront donner lieu à une commission. La sélection des références suivra les critères publiés dans notre méthodologie.",
+    "links": ["/methodologie/"]
+  }
+}

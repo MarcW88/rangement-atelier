@@ -4,12 +4,7 @@
     "guides": {
       "workflow": "guide",
       "cadence_days": 90,
-      "validator": "validate_guide_quality.py"
-    },
-    "comparatifs": {
-      "workflow": "comparison",
-      "cadence_days": 30,
-      "validator": "validate_comparisons.py"
+      "validator": "scripts/build_atelier.py --check --section guide"
     },
     "marques": {
       "workflow": "brand",
@@ -25,13 +20,15 @@
       "workflow": "deal",
       "cadence_days": 14,
       "validator": "validate_deal_workflow.py"
+    },
+    "servantes-atelier": {
+      "workflow": "comparison",
+      "cadence_days": 30,
+      "validator": "scripts/build_atelier.py --check --section comparison"
     }
   },
   "overrides": {
     "/guides/": {
-      "enabled": false
-    },
-    "/comparatifs/": {
       "enabled": false
     },
     "/marques/": {
@@ -41,6 +38,9 @@
       "enabled": false
     },
     "/bons-plans/": {
+      "enabled": false
+    },
+    "/servantes-atelier/": {
       "enabled": false
     }
   }
