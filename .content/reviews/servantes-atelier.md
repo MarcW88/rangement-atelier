@@ -23,3 +23,5 @@ La première version orientait le lecteur mais restait trop dépendante des page
 - **Contrôle final.** Rendu, liens, métadonnées et noindex contrôlés à nouveau. Les deux comparatifs liés restent en préparation.
 
 **Décision révisée** · V2 soumise à validation humaine.
+
+**Validation humaine** · V2 acceptée par Marc avant passage au premier comparatif.

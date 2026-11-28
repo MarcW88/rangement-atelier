@@ -22,12 +22,12 @@
   "/servantes-atelier/compactes/": {
     "section": "comparison",
     "title": "Servantes d’atelier compactes",
-    "summary": "Comparez la profondeur avec poignée, la hauteur avec roues et l’espace à prévoir devant la servante pour ouvrir ses tiroirs.",
+    "summary": "Comparez trois servantes selon la place sous l’établi, la profondeur disponible et l’espace devant le tiroir ouvert.",
     "links": [
       "/servantes-atelier/",
-      "/guides/mesurer-emplacement-servante/",
       "/methodologie/"
-    ]
+    ],
+    "article": "compactes"
   },
   "/servantes-atelier/vides-ou-equipees/": {
     "section": "comparison",
