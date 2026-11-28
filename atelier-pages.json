@@ -71,11 +71,11 @@
   "/methodologie/": {
     "section": "trust",
     "title": "Notre méthodologie",
-    "summary": "Les comparatifs s’appuieront sur des cotes datées et sourcées. Chaque compatibilité sera indiquée comme confirmée, mesurée, déduite ou non documentée.",
+    "summary": "Comment nous choisissons les références, traitons les cotes contradictoires et distinguons les données fabricant des calculs et exemples.",
     "links": [
-      "/servantes-atelier/",
-      "/transparence-affiliation/"
-    ]
+      "/guides/"
+    ],
+    "article": "methodologie"
   },
   "/transparence-affiliation/": {
     "section": "trust",

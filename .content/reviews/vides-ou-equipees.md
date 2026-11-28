@@ -35,3 +35,5 @@ Le calcul fictif de la version précédente laissait ouverte la question de la v
 - Revue de fond : rejoué le cas d’un seul module manquant et celui d’une liste d’outils à constituer. Le résultat est conditionnel à l’inventaire personnel, au contenu de l’offre et au coût livré. Aucune mise en ligne demandée.
 
 **Décision révisée** · Version approfondie soumise à validation humaine.
+
+**Validation humaine** · Version approfondie validée par Marc avant passage à la méthodologie.
