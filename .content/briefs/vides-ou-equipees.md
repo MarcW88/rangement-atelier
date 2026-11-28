@@ -23,3 +23,7 @@ Effectuer la vérification factuelle, puis passer par `humanizer`, `general-writ
 ## Brief confirmé
 
 Comparer des compositions à partir des outils nécessaires à une tâche. Les fiches [ROLL.6M3A](https://www.facom.fr/products/roll-6m3a-servante-roll-6-tiroirs-569-x-421-mm3-modules-par-tiroir) et [CM.118](https://www.facom.fr/products/cm-118-selection-tous-metiers-118-outils-servante-6-tiroirs) documentent la même famille de meubles avec des modalités d’achat différentes. La fiche de la TW1000 illustre la façon dont les consommables entrent dans le total de pièces. Les références exactes et les sources sont indiquées dans la page. Les prix livrés comparables et les offres Amazon ne sont pas confirmés. Le cas de coût est explicitement fictif.
+
+## Approfondissement des preuves
+
+Relevé documentaire du 28 novembre 2026. La CM.118 mentionne le meuble ROLL.6M3A dans sa nomenclature. Contorion présente le meuble EAN 3662424167942 à 546 € TTC et le MOD.S161-36 EAN 3662424066757 à 182 € TTC. Rubix affiche 2 187,23 € TTC pour la composition EAN 3662424086571. Les pages et fiches sont liées sur l’article. Il s’agit d’une comparaison d’affichages entre vendeurs. Les frais définitifs, le stock et l’offre Amazon ne sont pas confirmés. Le texte compare les deux modules de douilles par usages et distingue taille métrique et carré d’entraînement.

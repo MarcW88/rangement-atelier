@@ -24,3 +24,14 @@ La version précédente répétait la séquence du comparatif des compactes : ta
 - **Révision et anti-AI-slop.** Supprimé le tableau et la succession de fiches modèles. Les exemples Facom et Scheppach servent chacun à résoudre une question précise. Le principe de coût est formulé une seule fois, puis appliqué aux achats complémentaires.
 - **Vérification.** Recalculé les totaux 460 €, 455 € et 475 €, contrôlé les références et les liens des sources au fil du texte. Les sources fabricant et les hypothèses du cas fictif restent traçables.
 - **Décision révisée.** Prêt pour une nouvelle validation humaine de cette page en préproduction.
+
+## Reprise du fond
+
+Le calcul fictif de la version précédente laissait ouverte la question de la valeur des outils du lot. La nouvelle version relie la composition au meuble indiqué dans la nomenclature Facom, retrouve deux modules par leur référence et chiffre l’achat séparé du module 1/2″ avec le meuble seul.
+
+- Vérification de l’écart entre vendeurs : 2 187,23 − 546 = 1 641,23 €. Meuble plus module : 546 + 182 = 728 €. Écart avec la composition : 2 187,23 − 728 = 1 459,23 €. Cotes, prix TTC affichés et hypothèses précisés. Aucune conclusion sur une équivalence d’équipement entre la CM.118 et le meuble avec un seul module.
+- Factualité : 10 douilles 5,5 à 14 mm sur le module 1/4″, 10 et 13 mm confirmés sur les deux références, TT10 et TT15 dans le premier module. L’absence de clé dynamométrique porte sur la liste consultée. Aucun essai déclaré.
+- Révision et anti-AI-slop : enlevé les répétitions génériques sur le nombre de pièces. Chaque exemple part d’un besoin précis et change le devis. Les sources et les chiffres sont placés près des décisions correspondantes.
+- Revue de fond : rejoué le cas d’un seul module manquant et celui d’une liste d’outils à constituer. Le résultat est conditionnel à l’inventaire personnel, au contenu de l’offre et au coût livré. Aucune mise en ligne demandée.
+
+**Décision révisée** · Version approfondie soumise à validation humaine.
