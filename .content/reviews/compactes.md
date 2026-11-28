@@ -15,3 +15,5 @@
 | Revue de fond | Rejoué le garage de 440 mm et la niche de 680 mm. Le lecteur peut écarter deux modèles et identifier la mesure à demander pour la piste restante. Les offres Amazon et leurs caractéristiques restent à vérifier avant activation marchande. |
 
 **Décision** · Prêt pour validation humaine de la version documentaire.
+
+**Validation humaine** · Comparatif documentaire accepté par Marc avant passage à la page vide ou équipée.

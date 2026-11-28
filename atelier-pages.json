@@ -32,12 +32,12 @@
   "/servantes-atelier/vides-ou-equipees/": {
     "section": "comparison",
     "title": "Servante vide ou équipée",
-    "summary": "Comparez le coût complet, les outils livrés et la place nécessaire pour ranger ceux que vous possédez déjà.",
+    "summary": "Comparez les outils réellement livrés, les doublons et le coût des achats manquants pour choisir entre une servante vide et une équipée.",
     "links": [
       "/servantes-atelier/",
-      "/guides/compatibilite-modules-servante/",
       "/methodologie/"
-    ]
+    ],
+    "article": "vides-ou-equipees"
   },
   "/guides/": {
     "section": "hub",

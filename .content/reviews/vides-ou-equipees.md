@@ -1,0 +1,16 @@
+# Revue · Servante vide ou équipée
+
+| Étape | Application |
+| --- | --- |
+| Intention et frontière | Choisir une composition selon les tâches et l’inventaire existant. Le comparatif compactes examine les cotes extérieures et le guide modules traite des tiroirs. |
+| Recherche et preuves | Vérifié les deux fiches Facom et la composition Scheppach par référence. La page ROLL regroupe des variantes. L’inventaire Scheppach détaillé consulté correspond à la référence 5909304900 sur une offre B-Ware. Les prix et les conditions de vente de cette offre ne sont pas repris. |
+| Décision et rédaction | Distingue meuble seul, composition et consommables. Donne une méthode pour repérer les pièces utiles, puis calcule le supplément maximal à consacrer à l’équipée. |
+| Fact-check | Fiches : neuf modules sur trois tiroirs CM.118, modules 52 pièces en 1/4″ et 23 pièces en 1/2″, 160 cosses sur les 263 pièces annoncées pour la TW1000 selon les documents cités. Exemple fictif recalculé : 320 + 140 = 460, 420 + 35 = 455, supplément maximal 140 − 35 = 105, et 455 + 20 = 475. |
+| Maillage | Vérifié les liens vers la page compactes et le guide modules. Les sources fabricant sont regroupées en fin de page. |
+| Humanizer | Concrétisé les doublons avec les tailles de douilles et les carrés d’entraînement. |
+| General writing | Placé le calcul du seuil après l’inventaire pour que chaque coût ajouté corresponde à un besoin. |
+| Anti-AI-slop | Vérifié que chaque exemple modifie une décision. Écarté un classement des kits par nombre de pièces ou une recommandation universelle. |
+| SEO et QA | Titre, description, H1, canonical, hreflang, noindex, liens et génération contrôlés. Aucun essai déclaré ni prix d’offre repris. |
+| Revue de fond | Rejoué le cas où le supplément de l’équipée est inférieur au seuil, puis celui où un outil supplémentaire inverse le choix. Référence exacte et coût livré à vérifier avant achat. |
+
+**Décision** · Prêt pour validation humaine de la version documentaire.
