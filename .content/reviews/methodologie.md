@@ -12,3 +12,5 @@
 | SEO et QA | Vérifié titre, H1, description, canonique, hreflang, noindex, génération et liens internes. |
 
 **Décision** · Prêt pour validation humaine de la page.
+
+**Validation humaine** · Page validée par Marc avant passage à la transparence sur l’affiliation.

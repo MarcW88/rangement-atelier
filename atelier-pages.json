@@ -80,9 +80,10 @@
   "/transparence-affiliation/": {
     "section": "trust",
     "title": "Transparence sur l’affiliation",
-    "summary": "Après le lancement, certains liens vers des marchands pourront donner lieu à une commission. La sélection des références suivra les critères publiés dans notre méthodologie.",
+    "summary": "À quoi servent les liens du site, comment une commission peut être versée et comment repérer un lien affilié.",
     "links": [
-      "/methodologie/"
-    ]
+      "/servantes-atelier/"
+    ],
+    "article": "transparence-affiliation"
   }
 }

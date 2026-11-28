@@ -19,3 +19,9 @@ Confirmer le programme effectivement utilisé et les mentions à afficher avant 
 ## Révision avant publication
 
 Effectuer la vérification factuelle, puis passer par `humanizer`, `general-writing`, `anti-ai-slop` et `editorial-qa`. Appliquer le mode `PUBLISH_REVIEW` lorsque le workflow de la rubrique le prévoit.
+
+## Brief confirmé
+
+La page explique le statut des liens présents, la façon dont une commission pourrait être versée et le signalement prévu au niveau d’un futur lien. L’analyse du HTML généré confirme l’absence de liens affiliés. Les liens marchands observés documentent les prix. Aucun programme actif n’est revendiqué.
+
+Avant activation d’Amazon, vérifier l’adhésion du site, la [mention partenaire exigée par le contrat](https://partenaires.amazon.fr/help/operating/agreement) et [l’identification des liens à proximité](https://partenaires.amazon.fr/help/node/topic/GHQNZAU6669EZS98?language=fr_FR). Mettre à jour la page et les composants de liens au même changement. Sources consultées le 28 novembre 2026.
