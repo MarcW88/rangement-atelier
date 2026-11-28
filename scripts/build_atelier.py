@@ -26,14 +26,27 @@ def render(route, page, pages):
     description = escape(page["summary"], quote=True)
     canonical = escape(f"{ORIGIN}{route}", quote=True)
     nav = "\n      ".join(link(url, label, route) for url, label in NAVIGATION.items())
-    related = "\n        ".join(
-        f'<li>{link(url, pages[url]["title"], route)}</li>' for url in page["links"]
-    )
+    related = ""
+    if page["links"]:
+        links = "\n        ".join(
+            f'<li>{link(url, pages[url]["title"], route)}</li>' for url in page["links"]
+        )
+        related = f"""
+    <section aria-labelledby="related">
+      <h2 id="related">À consulter</h2>
+      <ul>
+        {links}
+      </ul>
+    </section>"""
     intro = f'<p class="intro">{description}</p>'
+    main_class = ' class="home-page"' if route == "/" else ""
     if "article" in page:
         source = ROOT / ".content" / "pages" / f'{page["article"]}.html'
         article = source.read_text(encoding="utf-8").strip()
-        intro = f'<article class="content-main">\n    {intro}\n{article}\n    </article>'
+        if route == "/":
+            intro = f"{intro}\n{article}"
+        else:
+            intro = f'<article class="content-main">\n    {intro}\n{article}\n    </article>'
     return f"""<!doctype html>
 <html lang="fr-FR">
 <head>
@@ -54,15 +67,9 @@ def render(route, page, pages):
       {nav}
     </nav>
   </header>
-  <main id="contenu">
+  <main id="contenu"{main_class}>
     <h1>{title}</h1>
-    {intro}
-    <section aria-labelledby="related">
-      <h2 id="related">À consulter</h2>
-      <ul>
-        {related}
-      </ul>
-    </section>
+    {intro}{related}
   </main>
   <footer>
     {link("/methodologie/", "Méthodologie", route)}

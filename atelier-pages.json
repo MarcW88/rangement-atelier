@@ -2,11 +2,8 @@
   "/": {
     "section": "home",
     "title": "Une servante adaptée à votre garage",
-    "summary": "Choisissez où ranger votre servante, vérifiez que les tiroirs s’ouvrent avec la voiture au garage et gardez les outils dont vous vous servez déjà.",
-    "links": [
-      "/servantes-atelier/",
-      "/methodologie/"
-    ],
+    "summary": "Sous l’établi, à côté de la voiture ou dans un coin du garage, choisissez une servante dont vous pourrez ouvrir les tiroirs et qui accueille les outils dont vous vous servez.",
+    "links": [],
     "article": "accueil"
   },
   "/servantes-atelier/": {

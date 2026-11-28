@@ -23,3 +23,7 @@ Effectuer la vérification factuelle, puis passer par `humanizer`, `general-writ
 ## Brief confirmé
 
 La page d’accueil présente le premier périmètre du site, les servantes pour un garage utilisé au quotidien. Elle oriente vers la mesure si le lecteur ne connaît pas ses cotes, vers les compactes s’il les connaît et vers vide ou équipée si l’arbitrage porte sur l’outillage. Le parcours complémentaire concerne les modules déjà possédés. Les descriptions se fondent sur le contenu réel des pages liées.
+
+## Structure revue après comparaison des sites de référence
+
+Les accueils bloc-notes-numerique, aspirateurs-chantier et stations-electriques-portables présentent le sujet, organisent les entrées par besoin, rapprochent quelques références, approfondissent un arbitrage propre au domaine, relient les guides et expliquent la méthode. L’accueil Atelier reprend cette profondeur de navigation. Le garage partagé, le tiroir ouvert et la réutilisation des modules déterminent l’ordre et le contenu des sections.
