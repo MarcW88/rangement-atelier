@@ -16,3 +16,11 @@
 **Décision** · Prêt pour validation humaine de la version documentaire.
 
 **Correction du rendu mobile** · Le premier contrôle a relevé un débordement du tableau à trois colonnes. Les cellules peuvent revenir à la ligne sur petit écran et le défilement éventuel est limité au tableau.
+
+## Reprise de la structure
+
+La version précédente répétait la séquence du comparatif des compactes : tableau des références, détail des modèles, exemple et sources regroupées. La structure suit maintenant la décision propre à la page. Le calcul du surcoût ouvre l’article. Deux situations le prolongent selon les outils déjà possédés, avec les preuves directement liées au passage qu’elles documentent.
+
+- **Révision et anti-AI-slop.** Supprimé le tableau et la succession de fiches modèles. Les exemples Facom et Scheppach servent chacun à résoudre une question précise. Le principe de coût est formulé une seule fois, puis appliqué aux achats complémentaires.
+- **Vérification.** Recalculé les totaux 460 €, 455 € et 475 €, contrôlé les références et les liens des sources au fil du texte. Les sources fabricant et les hypothèses du cas fictif restent traçables.
+- **Décision révisée.** Prêt pour une nouvelle validation humaine de cette page en préproduction.
