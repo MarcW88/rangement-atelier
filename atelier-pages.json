@@ -44,18 +44,17 @@
   "/guides/": {
     "section": "hub",
     "title": "Guides de rangement d’atelier",
-    "summary": "Deux vérifications avant de choisir : la place du meuble dans le garage et la place de vos modules d’outils dans ses tiroirs.",
+    "summary": "Avant de choisir une servante, vérifiez où elle pourra être utilisée et quels rangements vous pourrez garder.",
     "links": [
-      "/guides/mesurer-emplacement-servante/",
-      "/guides/compatibilite-modules-servante/",
       "/servantes-atelier/"
-    ]
+    ],
+    "article": "guides"
   },
   "/guides/mesurer-emplacement-servante/": {
     "section": "guide",
-    "title": "Mesurer la place pour une servante dans le garage",
+    "title": "Mesurer l’emplacement d’une servante",
     "article": "mesurer-emplacement-servante",
-    "summary": "Vérifiez si la servante passe par la porte, se range sous l’établi et peut s’ouvrir avec la voiture dans le garage.",
+    "summary": "Relevez la largeur du passage, la hauteur sous établi et la profondeur disponible, tiroir ouvert.",
     "links": [
       "/guides/",
       "/servantes-atelier/compactes/"
@@ -63,9 +62,9 @@
   },
   "/guides/compatibilite-modules-servante/": {
     "section": "guide",
-    "title": "Réutiliser ses modules d’outils dans les tiroirs d’une servante",
+    "title": "Vérifier la compatibilité des modules de servante",
     "article": "compatibilite-modules-servante",
-    "summary": "Comparez les cotes de vos plateaux de rangement et des tiroirs. Vérifiez que les outils rangés laissent le tiroir fermer.",
+    "summary": "Mesurez le tiroir et le module avec ses outils. Vérifiez que le plateau entre, que le tiroir ferme et que les outils restent accessibles.",
     "links": [
       "/guides/",
       "/servantes-atelier/vides-ou-equipees/"

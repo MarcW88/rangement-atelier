@@ -22,5 +22,3 @@ La première version a été renvoyée en réécriture. Elle indiquait les mesur
 **Décision éditoriale** · READY_FOR_HUMAN_VALIDATION pour cette page.
 
 **Validation humaine** · Version V2 acceptée dans le chat par Marc (« ok, on est bon. passe à la page suivante »).
-
-**Titre après retour utilisateur** · « Mesurer la place pour une servante dans le garage ». Le H1, le titre SEO et les liens générés reprennent ce libellé. Le contenu du guide et son URL sont conservés.
