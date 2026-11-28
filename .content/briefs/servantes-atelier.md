@@ -27,3 +27,7 @@ Recherche du 28 novembre 2026 sur le choix d’une servante en France. Les résu
 - [Guide SAMSE](https://www.samse.fr/guides/comment-choisir-une-servante-d-atelier.html) pour la pertinence des dimensions internes et du type d’outillage.
 - [Guide GFA Pro](https://gfapro.com/guides/choisir-servante-atelier) pour le lien entre choix vide/équipée et composition utile.
 - Les deux guides Atelier documentent la méthode de mesure et de vérification. Tous les montants utilisés ici constituent un exemple fictif.
+
+## Reprise après retour
+
+La page doit permettre de départager deux offres sans quitter le hub. Ajout d’un relevé comparatif avec statuts « à vérifier » et d’un cas où la fréquence d’accès au tiroir change la décision. Les conditions d’usage restent distinctes des prix et des caractéristiques propres aux modèles.

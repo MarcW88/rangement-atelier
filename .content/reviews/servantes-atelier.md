@@ -12,3 +12,14 @@
 | SEO et QA | H1, description, canonical, hreflang, noindex et liens vérifiés sur le rendu. Aucun classement de produits ni essai revendiqué. |
 
 **Décision** · Prêt pour validation humaine du hub. Les comparatifs feront l’objet de leurs propres validations.
+
+## Revue après réécriture
+
+La première version orientait le lecteur mais restait trop dépendante des pages filles. Le nouveau relevé associe cinq observations à une action et indique à quel moment mettre un modèle en attente. Le cas des deux servantes combine prix, rangement et ouverture dans un même arbitrage. Test refait pour les deux usages : accès quotidien avec voiture en place et bricolage ponctuel avec passage dégagé.
+
+- **Fact-check.** Les montants du premier exemple restent fictifs et les calculs sont inchangés. Le nouvel arbitrage est un scénario illustratif, sans cote produit ni promesse de prix.
+- **Humanizer et révision.** Titres remplacés par des questions concrètes. Le coffret de douilles reste fermé dans le cas où le lecteur le transporte encore, ce qui justifie de vérifier sa prise en main dans le tiroir.
+- **Anti-AI-slop.** Chaque entrée du relevé conduit à écarter, vérifier ou comparer. Le cas final traite une combinaison de contraintes plutôt que de résumer les critères.
+- **Contrôle final.** Rendu, liens, métadonnées et noindex contrôlés à nouveau. Les deux comparatifs liés restent en préparation.
+
+**Décision révisée** · V2 soumise à validation humaine.
