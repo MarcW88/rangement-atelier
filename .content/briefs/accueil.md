@@ -19,3 +19,7 @@ Reprendre uniquement les engagements éditoriaux que la page méthodologie docum
 ## Révision avant publication
 
 Effectuer la vérification factuelle, puis passer par `humanizer`, `general-writing`, `anti-ai-slop` et `editorial-qa`. Appliquer le mode `PUBLISH_REVIEW` lorsque le workflow de la rubrique le prévoit.
+
+## Brief confirmé
+
+La page d’accueil présente le premier périmètre du site, les servantes pour un garage utilisé au quotidien. Elle oriente vers la mesure si le lecteur ne connaît pas ses cotes, vers les compactes s’il les connaît et vers vide ou équipée si l’arbitrage porte sur l’outillage. Le parcours complémentaire concerne les modules déjà possédés. Les descriptions se fondent sur le contenu réel des pages liées.

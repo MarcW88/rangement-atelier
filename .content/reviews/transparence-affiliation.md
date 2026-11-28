@@ -11,3 +11,5 @@
 | SEO et QA | H1, description, canonical, hreflang, noindex et génération vérifiés. |
 
 **Décision** · Prêt pour validation humaine dans son état de préproduction. Toute activation d’un programme d’affiliation entraîne une mise à jour de cette page et du marquage des liens concernés.
+
+**Validation humaine** · Le « go » de Marc après la présentation de cette page a été interprété comme validation avant passage à l’accueil.

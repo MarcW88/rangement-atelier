@@ -1,14 +1,13 @@
 {
   "/": {
     "section": "home",
-    "title": "Rangement Atelier",
-    "summary": "Choisir une servante adaptée à la place disponible, aux outils à ranger et au budget.",
+    "title": "Une servante adaptée à votre garage",
+    "summary": "Choisissez où ranger votre servante, vérifiez que les tiroirs s’ouvrent avec la voiture au garage et gardez les outils dont vous vous servez déjà.",
     "links": [
       "/servantes-atelier/",
-      "/servantes-atelier/compactes/",
-      "/guides/mesurer-emplacement-servante/",
       "/methodologie/"
-    ]
+    ],
+    "article": "accueil"
   },
   "/servantes-atelier/": {
     "section": "hub",
