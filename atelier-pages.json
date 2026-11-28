@@ -3,56 +3,89 @@
     "section": "home",
     "title": "Rangement Atelier",
     "summary": "Choisir une servante adaptée à la place disponible, aux outils à ranger et au budget.",
-    "links": ["/servantes-atelier/", "/servantes-atelier/compactes/", "/guides/mesurer-emplacement-servante/", "/methodologie/"]
+    "links": [
+      "/servantes-atelier/",
+      "/servantes-atelier/compactes/",
+      "/guides/mesurer-emplacement-servante/",
+      "/methodologie/"
+    ]
   },
   "/servantes-atelier/": {
     "section": "hub",
     "title": "Choisir une servante d’atelier",
     "summary": "Commencez par mesurer votre espace, puis choisissez entre une servante vide et une servante équipée en fonction de vos outils et de votre budget.",
-    "links": ["/servantes-atelier/compactes/", "/servantes-atelier/vides-ou-equipees/", "/guides/mesurer-emplacement-servante/", "/guides/compatibilite-modules-servante/"]
+    "links": [
+      "/servantes-atelier/compactes/",
+      "/servantes-atelier/vides-ou-equipees/",
+      "/guides/mesurer-emplacement-servante/",
+      "/guides/compatibilite-modules-servante/"
+    ]
   },
   "/servantes-atelier/compactes/": {
     "section": "comparison",
     "title": "Servantes d’atelier compactes",
     "summary": "Comparez la profondeur avec poignée, la hauteur avec roues et l’espace à prévoir devant la servante pour ouvrir ses tiroirs.",
-    "links": ["/servantes-atelier/", "/guides/mesurer-emplacement-servante/", "/methodologie/"]
+    "links": [
+      "/servantes-atelier/",
+      "/guides/mesurer-emplacement-servante/",
+      "/methodologie/"
+    ]
   },
   "/servantes-atelier/vides-ou-equipees/": {
     "section": "comparison",
     "title": "Servante vide ou équipée",
     "summary": "Comparez le coût complet, les outils livrés et la place nécessaire pour ranger ceux que vous possédez déjà.",
-    "links": ["/servantes-atelier/", "/guides/compatibilite-modules-servante/", "/methodologie/"]
+    "links": [
+      "/servantes-atelier/",
+      "/guides/compatibilite-modules-servante/",
+      "/methodologie/"
+    ]
   },
   "/guides/": {
     "section": "hub",
     "title": "Guides de rangement d’atelier",
-    "summary": "Mesurez la place disponible et vérifiez la compatibilité de vos modules avant de choisir une servante.",
-    "links": ["/guides/mesurer-emplacement-servante/", "/guides/compatibilite-modules-servante/", "/servantes-atelier/"]
+    "summary": "Deux vérifications avant de choisir : la place du meuble dans le garage et la place de vos modules d’outils dans ses tiroirs.",
+    "links": [
+      "/guides/mesurer-emplacement-servante/",
+      "/guides/compatibilite-modules-servante/",
+      "/servantes-atelier/"
+    ]
   },
   "/guides/mesurer-emplacement-servante/": {
     "section": "guide",
-    "title": "Mesurer l’emplacement d’une servante",
+    "title": "Mesurer la place pour une servante dans le garage",
     "article": "mesurer-emplacement-servante",
-    "summary": "Relevez la largeur du passage, la hauteur sous établi et la profondeur disponible, tiroir ouvert.",
-    "links": ["/guides/", "/servantes-atelier/compactes/"]
+    "summary": "Vérifiez si la servante passe par la porte, se range sous l’établi et peut s’ouvrir avec la voiture dans le garage.",
+    "links": [
+      "/guides/",
+      "/servantes-atelier/compactes/"
+    ]
   },
   "/guides/compatibilite-modules-servante/": {
     "section": "guide",
-    "title": "Vérifier la compatibilité des modules de servante",
+    "title": "Réutiliser ses modules d’outils dans les tiroirs d’une servante",
     "article": "compatibilite-modules-servante",
-    "summary": "Mesurez le tiroir et le module avec ses outils. Vérifiez que le plateau entre, que le tiroir ferme et que les outils restent accessibles.",
-    "links": ["/guides/", "/servantes-atelier/vides-ou-equipees/"]
+    "summary": "Comparez les cotes de vos plateaux de rangement et des tiroirs. Vérifiez que les outils rangés laissent le tiroir fermer.",
+    "links": [
+      "/guides/",
+      "/servantes-atelier/vides-ou-equipees/"
+    ]
   },
   "/methodologie/": {
     "section": "trust",
     "title": "Notre méthodologie",
     "summary": "Les comparatifs s’appuieront sur des cotes datées et sourcées. Chaque compatibilité sera indiquée comme confirmée, mesurée, déduite ou non documentée.",
-    "links": ["/servantes-atelier/", "/transparence-affiliation/"]
+    "links": [
+      "/servantes-atelier/",
+      "/transparence-affiliation/"
+    ]
   },
   "/transparence-affiliation/": {
     "section": "trust",
     "title": "Transparence sur l’affiliation",
     "summary": "Après le lancement, certains liens vers des marchands pourront donner lieu à une commission. La sélection des références suivra les critères publiés dans notre méthodologie.",
-    "links": ["/methodologie/"]
+    "links": [
+      "/methodologie/"
+    ]
   }
 }

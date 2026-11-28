@@ -18,3 +18,5 @@
 | PUBLISH_REVIEW | Le validateur ciblé passe. Le guide de mesure et celui-ci répondent à deux tâches différentes. Le comparatif relié reste provisoire. |
 
 **Décision** · READY_FOR_HUMAN_VALIDATION. La route reste en `noindex,follow`.
+
+**Titre après retour utilisateur** · « Réutiliser ses modules d’outils dans les tiroirs d’une servante ». Le H1, le titre SEO et les liens générés reprennent ce libellé. Le contenu du guide et son URL sont conservés.
