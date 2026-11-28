@@ -14,3 +14,5 @@
 | Revue de fond | Rejoué le cas où le supplément de l’équipée est inférieur au seuil, puis celui où un outil supplémentaire inverse le choix. Référence exacte et coût livré à vérifier avant achat. |
 
 **Décision** · Prêt pour validation humaine de la version documentaire.
+
+**Correction du rendu mobile** · Le premier contrôle a relevé un débordement du tableau à trois colonnes. Les cellules peuvent revenir à la ligne sur petit écran et le défilement éventuel est limité au tableau.

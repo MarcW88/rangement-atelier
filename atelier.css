@@ -107,3 +107,13 @@ ul { padding-inline-start: 1.25rem; }
   border-left: 3px solid #275840;
   background: #e9e9d8;
 }
+
+.measurement-table { overflow-x: auto; }
+
+@media (max-width: 40rem) {
+  .measurement-table table { table-layout: fixed; }
+  .measurement-table th, .measurement-table td {
+    padding: 0.35rem;
+    overflow-wrap: anywhere;
+  }
+}
