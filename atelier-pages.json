@@ -39,7 +39,8 @@
   "/guides/compatibilite-modules-servante/": {
     "section": "guide",
     "title": "Vérifier la compatibilité des modules de servante",
-    "summary": "Comparez les dimensions intérieures du tiroir aux dimensions du module et vérifiez l’espace nécessaire pour le saisir.",
+    "article": "compatibilite-modules-servante",
+    "summary": "Mesurez le tiroir et le module avec ses outils. Vérifiez que le plateau entre, que le tiroir ferme et que les outils restent accessibles.",
     "links": ["/guides/", "/servantes-atelier/vides-ou-equipees/"]
   },
   "/methodologie/": {

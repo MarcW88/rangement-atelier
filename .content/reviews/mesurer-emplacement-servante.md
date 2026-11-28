@@ -20,3 +20,5 @@ La première version a été renvoyée en réécriture. Elle indiquait les mesur
 | PUBLISH_REVIEW | Le validateur ciblé passe. Rejoué le cas avec ouverture possible et accès latéral, ouverture possible et accès bloqué, puis ouverture impossible. Le guide donne une action dans chaque cas. Les pages voisines sont encore provisoires. Le contrôle du cluster couvre donc leur rôle et leur maillage. |
 
 **Décision éditoriale** · READY_FOR_HUMAN_VALIDATION pour cette page.
+
+**Validation humaine** · Version V2 acceptée dans le chat par Marc (« ok, on est bon. passe à la page suivante »).
