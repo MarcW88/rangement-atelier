@@ -70,9 +70,9 @@ Un PASS n'autorise jamais à retirer `noindex,follow` sans validation humaine et
 Lire selon disponibilité :
 
 - `AGENTS.md` ;
-- `atelier-pages.json` ;
+- `deal-workflow.config.yaml` ;
 - la page cible et les pages Bons plans voisines ;
-- `.content/reviews/<slug>.md` et les autres registres de deals pertinents ;
+- `.content/deals/<slug>.json` et les autres registres de deals pertinents ;
 - `references/promo-evidence.md` du `deal-content-workflow` ;
 - pages marques, produits, comparatifs, guides et usages nécessaires pour vérifier le contexte produit ;
 - données GSC, sémantiques ou historiques lorsqu'elles existent ;
@@ -162,7 +162,7 @@ Dernière QA générique : intention, valeur originale, factualité, naturel, SE
 
 # 4. Couche custom n°1 — intégrité de l'offre
 
-Les statuts autorisés restent ceux de `atelier-pages.json` :
+Les statuts autorisés restent ceux de `deal-workflow.config.yaml` :
 
 - `ACTIVE_VERIFIED`
 - `ACTIVE_STOCK_SENSITIVE`
@@ -172,7 +172,7 @@ Les statuts autorisés restent ceux de `atelier-pages.json` :
 - `UNVERIFIED`
 - `NOT_STARTED`
 
-Pour chaque offre mentionnée dans le HTML, vérifier qu'elle existe dans `.content/reviews/<slug>.md` et que son statut permet la formulation utilisée.
+Pour chaque offre mentionnée dans le HTML, vérifier qu'elle existe dans `.content/deals/<slug>.json` et que son statut permet la formulation utilisée.
 
 ## Offre active
 
@@ -226,7 +226,7 @@ Un prix inférieur n'est pas automatiquement une bonne affaire si la référence
 
 # 6. Couche custom n°3 — fraîcheur
 
-Appliquer `atelier-pages.json`.
+Appliquer `deal-workflow.config.yaml`.
 
 Repères actuels du dépôt :
 
@@ -394,7 +394,7 @@ Exécuter uniquement sur une version considérée terminée.
 Exécuter :
 
 ```bash
-python3 scripts/validate_editorial_reviews.py
+python3 validate_deal_workflow.py
 ```
 
 Le validateur machine vérifie uniquement les blockers détectables automatiquement : registres attendus, statuts, champs obligatoires, dates, preuves minimales, présence du HTML et conservation du `noindex`.
@@ -453,7 +453,7 @@ Conserver `noindex,follow` par défaut.
 
 Indexation uniquement après :
 
-1. aucun blocker dans `scripts/validate_editorial_reviews.py` ;
+1. aucun blocker dans `validate_deal_workflow.py` ;
 2. `PUBLISH_REVIEW` = `PASS — READY_FOR_HUMAN_VALIDATION` ;
 3. validation humaine explicite ;
 4. instruction explicite de rendre la page indexable.

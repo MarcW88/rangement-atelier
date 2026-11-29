@@ -6,7 +6,7 @@ project:
 content:
   scope:
     - "/comparatifs/"
-  source_of_truth: ".content/pages/"
+  source_of_truth: "comparison_content.py"
   content_type: "affiliate-comparison"
   mode: "auto"
 

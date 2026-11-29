@@ -31,7 +31,7 @@ Lire également selon pertinence :
 
 - page actuelle ;
 - comparatifs voisins ;
-- `atelier-pages.json` ;
+- `comparison-workflow.config.yaml` ;
 - données `.content/comparisons/` existantes ;
 - GSC / sémantique / historique ;
 - pages marques, usages et guides utiles ;
