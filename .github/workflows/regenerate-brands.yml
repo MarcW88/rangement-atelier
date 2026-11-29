@@ -1,36 +1,33 @@
+# Régénère depuis les générateurs Python, qui sont périmés : écrase le HTML actuel. Ne pas lancer sur des pages existantes.
 name: Regenerate brand cluster
 
 on:
-  push:
-    branches: [brand-content-all-pages, main]
-    paths:
-      - "brand_data.py"
-      - "brand_publication.py"
-      - "brand_render_common.py"
-      - "brand_render_pages.py"
-      - "brand_pages.py"
-      - "brand_reviewed_output.py"
-      - "brand_enriched_output.py"
-      - "brand_bespoke_output.py"
-      - "brand_hub_bespoke_output.py"
-      - "brand_light_update_output.py"
-      - "apply_brand_content.py"
-      - "generate_brand_metadata.py"
-      - "validate_brands.py"
-      - "brand-workflow.config.yaml"
-      - ".agents/skills/brand-content-workflow/**"
-      - ".agents/skills/brand-analysis-workflow/**"
-      - ".agents/skills/content-audit/**"
-      - ".agents/skills/evidence-based-reviews/**"
-      - ".github/workflows/regenerate-brands.yml"
-      - "_generate.py"
   workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Saisir REGENERATE pour confirmer la régénération'
+        required: true
+        type: string
 
 permissions:
   contents: write
 
 jobs:
+  confirm-regeneration:
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Require explicit regeneration confirmation
+        env:
+          CONFIRM: ${{ inputs.confirm }}
+        run: |
+          if [[ "$CONFIRM" != "REGENERATE" ]]; then
+            echo 'Confirmation requise : REGENERATE.' >&2
+            exit 1
+          fi
+
   build:
+    needs: confirm-regeneration
     if: ${{ vars.ATELIER_BRANDS_READY == 'true' }}
     runs-on: ubuntu-latest
     steps:

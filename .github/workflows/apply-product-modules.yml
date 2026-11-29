@@ -1,24 +1,33 @@
+# Régénère depuis les générateurs Python, qui sont périmés : écrase le HTML actuel. Ne pas lancer sur des pages existantes.
 name: Apply guarded product modules
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.content/products/**'
-      - 'product_cards.py'
-      - 'shop_content.py'
-      - 'apply_product_cards.py'
-      - 'validate_product_cards.py'
-      - 'assets/product-cards.css'
-      - 'assets/product-affiliate.js'
-      - '.github/workflows/apply-product-modules.yml'
   workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Saisir REGENERATE pour confirmer la régénération'
+        required: true
+        type: string
 
 permissions:
   contents: write
 
 jobs:
+  confirm-regeneration:
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Require explicit regeneration confirmation
+        env:
+          CONFIRM: ${{ inputs.confirm }}
+        run: |
+          if [[ "$CONFIRM" != "REGENERATE" ]]; then
+            echo 'Confirmation requise : REGENERATE.' >&2
+            exit 1
+          fi
+
   apply-and-validate:
+    needs: confirm-regeneration
     if: ${{ vars.ATELIER_APPLY_PRODUCT_MODULES_READY == 'true' }}
     runs-on: ubuntu-latest
     steps:
