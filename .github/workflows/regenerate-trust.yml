@@ -1,25 +1,33 @@
+# Régénère depuis les générateurs Python, qui sont périmés : écrase le HTML actuel. Ne pas lancer sur des pages existantes.
 name: Regenerate trust pages
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
-      - add-trust-content-workflow
-    paths:
-      - '.content/trust/**'
-      - '.agents/skills/trust-content-workflow/**'
-      - 'trust_content.py'
-      - 'apply_trust_content.py'
-      - 'validate_trust_workflow.py'
-      - 'trust-workflow.config.yaml'
-      - '.github/workflows/regenerate-trust.yml'
+    inputs:
+      confirm:
+        description: 'Saisir REGENERATE pour confirmer la régénération'
+        required: true
+        type: string
 
 permissions:
   contents: write
 
 jobs:
+  confirm-regeneration:
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Require explicit regeneration confirmation
+        env:
+          CONFIRM: ${{ inputs.confirm }}
+        run: |
+          if [[ "$CONFIRM" != "REGENERATE" ]]; then
+            echo 'Confirmation requise : REGENERATE.' >&2
+            exit 1
+          fi
+
   regenerate:
+    needs: confirm-regeneration
     if: ${{ vars.ATELIER_TRUST_READY == 'true' }}
     runs-on: ubuntu-latest
     steps:
