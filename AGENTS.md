@@ -6,6 +6,13 @@ Ce dépôt contient le site éditorial et d’affiliation rangement-atelier.fr.
 
 Les définitions dans `.agents/skills/` sont reprises à l’identique. Appliquer leurs méthodes au rangement d’atelier. Traiter les mentions de sites tiers, de café, de liseuses et de blocs-notes comme des exemples historiques. Pour les détails d’intégration, consulter `docs/migration-agents.md` avant d’exécuter un générateur.
 
+## Exécution éditoriale dans Atelier
+
+- Pour chaque nouvelle page ou révision, lire le workflow de contenu de la rubrique et son workflow d’analyse lorsqu’il existe. Utiliser le brief et les preuves propres à l’URL pour décider du plan. Pour un hub ou l’accueil, appliquer les étapes communes avec `content-and-copy`.
+- Exécuter les passes `fact-check`, `humanizer`, `general-writing` et `anti-ai-slop` séparément sur le texte de la page. Consigner une correction ou un constat précis pour chaque passe. Refaire le fact-check si une modification introduit un fait.
+- Après la revue de fond et avant de soumettre la page à validation humaine, enregistrer le brief, le rapport et son fichier de contrôles. La procédure et le format figurent dans [la revue éditoriale Atelier](docs/revue-editoriale.md).
+- Exécuter le générateur et les validateurs Atelier. Les générateurs hérités qui ciblent le site source restent soumis à leurs conditions d’activation. Pour un brouillon, conserver `noindex,follow`.
+
 ## Design
 
 Pour toute création, modification ou revue de l’interface :
