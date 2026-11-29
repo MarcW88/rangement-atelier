@@ -189,7 +189,7 @@ Règles :
 - ne pas transformer le guide en classement produit ;
 - pour `LIGHT_UPDATE`, ne pas réécrire par réflexe les passages que l'audit a demandé de préserver.
 
-Intégrer le contenu dans la **source de vérité du générateur** (`_generate.py` ou module explicitement chargé), puis régénérer. Ne pas éditer uniquement le HTML généré.
+Intégrer le contenu dans la **source de vérité du générateur** (`scripts/build_atelier.py` ou module explicitement chargé), puis régénérer. Ne pas éditer uniquement le HTML généré.
 
 ---
 

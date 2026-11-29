@@ -16,13 +16,11 @@ This registry centralizes product presentation so a product is configured once a
    - `MANUFACTURER_PUBLIC`: official public manufacturer imagery included at the owner’s explicit request, with `rights_checked: false`, `rights_status: not_verified_owner_requested_use`, HTTPS source/original URLs, attribution and rights context. This is provenance, not verified permission; never relabel it as authorized without evidence;
    - `AMAZON_CREATORS_API`: reserved for the future API integration. The image stays remote and must not be downloaded into the repo.
 8. Do not scrape Amazon product pages or copy Amazon-hosted images into the repository.
-9. Run `python apply_product_cards.py all`, then `python validate_product_cards.py all`.
+9. Preserve the verified image provenance in the registry. The project tests cover permission and provenance separately.
 
 ## Placement scope
 
-The approved scope is defined in `placements.json` and is guarded by `validate_product_cards.py`. Product modules currently appear only on selected decision-support pages across comparisons, usages and two decision-oriented guides. Brands, deals, hubs and informational guides remain excluded from automatic product-module insertion.
-
-Changing that scope is an explicit editorial decision: the validator fails if cards appear outside the approved routes.
+Automatic product placements are currently unconfigured. The inline link post-treatment uses the registry, affiliate configuration and inline placement file.
 
 ## Commerce rules
 

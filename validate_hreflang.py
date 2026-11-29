@@ -54,11 +54,6 @@ def main():
         if alternate_url != canonical_url:
             failures.append(f"{rel}: fr-FR href differs from canonical ({alternate_url!r} != {canonical_url!r})")
 
-    generator = (ROOT / "_generate.py").read_text(encoding="utf-8")
-    generator_line = '  <link rel="alternate" hreflang="fr-FR" href="https://rangement-atelier.fr{canonical}">'
-    if generator_line not in generator:
-        failures.append("_generate.py: fr-FR hreflang missing from global head template")
-
     if failures:
         print("FAIL — hreflang validation")
         for failure in failures:

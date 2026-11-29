@@ -16,4 +16,4 @@ python -m http.server 8000
 
 Ouvrir ensuite `http://localhost:8000/`. Les pages de préproduction sont en `noindex,follow` et le sitemap est vide.
 
-Les workflows **Validate Atelier preproduction** et **Visual design review** contrôlent les URL sur les pull requests. Les générateurs historiques restent en réserve. Voir [les chaînes utilisées pour la préproduction](docs/migration-agents.md#préproduction).
+Les workflows **Validate Atelier preproduction** et **Visual design review** contrôlent les URL sur les pull requests. Voir [les chaînes utilisées pour la préproduction](docs/migration-agents.md#préproduction).

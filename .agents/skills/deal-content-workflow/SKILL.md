@@ -31,10 +31,10 @@ Un bon plan n'est pas un prix barré. Une page `/bons-plans/` doit permettre au 
 Lire :
 
 - `AGENTS.md` ;
-- `deal-workflow.config.yaml` ;
+- `atelier-pages.json` ;
 - `references/promo-evidence.md` ;
 - page cible et pages sœurs pertinentes ;
-- `.content/deals/<slug>.json` ;
+- `.content/reviews/<slug>.md` ;
 - pages marques, produits, comparatifs, guides et usages nécessaires ;
 - sources actuelles de prix, disponibilité et caractéristiques produit.
 
@@ -63,7 +63,7 @@ Il n'y a pas d'audit préalable obligatoire, mais toutes les étapes de preuve, 
 
 # 2. Types de pages — grilles de risque, jamais templates
 
-Types définis dans `deal-workflow.config.yaml` :
+Types définis dans `atelier-pages.json` :
 
 - `LIVE_DEALS` : offres réellement intéressantes disponibles maintenant ;
 - `BRAND_DEALS` : promotions et baisses de prix d'une marque ou gamme ;
@@ -101,7 +101,7 @@ Un changement de prix ou de statut n'exige pas automatiquement une réécriture 
 
 ## 3.3 Preuve de l'offre — `fact-check` + registre deals
 
-Avant le plan et avant toute formulation promotionnelle, créer ou mettre à jour `.content/deals/<slug>.json`.
+Avant le plan et avant toute formulation promotionnelle, créer ou mettre à jour `.content/reviews/<slug>.md`.
 
 Le registre est la source de vérité pour :
 
@@ -198,7 +198,7 @@ Test obligatoire : **la page reste-t-elle utile si tous les liens affiliés disp
 
 # 4. Fraîcheur
 
-Appliquer `deal-workflow.config.yaml`.
+Appliquer `atelier-pages.json`.
 
 Repères du dépôt :
 
@@ -272,7 +272,7 @@ Interdictions :
 Après rédaction :
 
 1. réextraire les claims vérifiables ;
-2. comparer chaque offre avec `.content/deals/<slug>.json` ;
+2. comparer chaque offre avec `.content/reviews/<slug>.md` ;
 3. revalider prix, vendeur, disponibilité, prix de référence, date et statut ;
 4. recalculer les remises affichées ;
 5. vérifier que les formulations correspondent au niveau de preuve ;
@@ -352,7 +352,7 @@ Une fois le draft stable, appeler :
 
 Cette étape :
 
-- exécute `python3 validate_deal_workflow.py` ;
+- exécute `python3 scripts/validate_editorial_reviews.py` ;
 - recontrôle les offres, statuts, prix de référence et TTL ;
 - vérifie les preuves et l'intention ;
 - compare la structure aux pages sœurs ;
@@ -373,7 +373,7 @@ En cas de FAIL éditorial, utiliser le nouveau `CONTENT_HANDOFF` produit par l'a
 
 # 13. Persistance
 
-Conserver dans `.content/deals/<slug>.json` au minimum les éléments réellement utilisés :
+Conserver dans `.content/reviews/<slug>.md` au minimum les éléments réellement utilisés :
 
 - intention et rôle ;
 - type de page ;
@@ -399,7 +399,7 @@ Le workflow ne retire jamais `noindex` automatiquement.
 
 Indexation uniquement après :
 
-1. `validate_deal_workflow.py` sans blocker ;
+1. `scripts/validate_editorial_reviews.py` sans blocker ;
 2. `deal-analysis-workflow / PUBLISH_REVIEW` = `PASS — READY_FOR_HUMAN_VALIDATION` ;
 3. validation humaine explicite ;
 4. instruction explicite de rendre la page indexable.
@@ -418,7 +418,7 @@ seo-keyword + search-intent
         ↓
 seo-content-audit + content-refresh si nécessaire
         ↓
-fact-check + registre .content/deals
+fact-check + registre .content/reviews
         ↓
 preuve de prix / statut / fraîcheur
         ↓

@@ -41,16 +41,16 @@ Une page usage doit rester utile même si aucun produit précis ni lien affilié
 Lire avant toute production :
 
 - `AGENTS.md` et `DESIGN.md` ;
-- `usage-workflow.config.yaml` ;
+- `atelier-pages.json` ;
 - `.agents/skills/usage-analysis-workflow/SKILL.md` ;
 - l'audit de la page lorsqu'elle existe ;
-- la page cible et son fichier `.content/usages/<slug>.json` ;
+- la page cible et son fichier `.content/reviews/<slug>.md` ;
 - les autres pages `/usages/` pertinentes ;
 - les guides, comparatifs et pages marques susceptibles de répondre à une sous-question ;
 - les données sémantiques, GSC ou autres signaux disponibles ;
 - les sources nécessaires aux faits actuels.
 
-Créer ou mettre à jour `.content/usages/<slug>.json` **avant la rédaction**.
+Créer ou mettre à jour `.content/reviews/<slug>.md` **avant la rédaction**.
 
 Ne pas utiliser la mémoire du modèle pour combler un manque factuel.
 
@@ -226,7 +226,7 @@ Règles :
 - ne jamais inventer test, expérience personnelle, autonomie mesurée, prix ou avis utilisateur ;
 - ne pas transformer la page en comparatif produit ;
 - conserver l'état robots de brouillon défini par la politique du site ;
-- intégrer le contenu dans la vraie source de vérité (`usage_content.py` ou module explicitement relié à la génération), pas seulement dans le HTML généré.
+- intégrer le contenu dans la vraie source de vérité (fichier dans `.content/pages/` relié à `atelier-pages.json`), pas seulement dans le HTML généré.
 
 Pour `LIGHT_UPDATE`, ne pas réécrire par réflexe les passages que l'audit a demandé de préserver.
 

@@ -47,7 +47,7 @@ Lire selon disponibilité :
 
 - page cible ;
 - pages comparatives voisines ;
-- `comparison-workflow.config.yaml` ;
+- `atelier-pages.json` ;
 - données `.content/comparisons/` associées ;
 - GSC / analyse sémantique / historique si disponibles ;
 - SERP actuelle quand l'intention est incertaine ou susceptible d'avoir changé ;
@@ -241,7 +241,7 @@ Un `DEEP_REWRITE` passe au `comparison-content-workflow`.
 
 Après rédaction :
 
-1. exécuter `python3 validate_comparisons.py` ;
+1. exécuter `python3 scripts/validate_editorial_reviews.py` ;
 2. rejouer les skills pertinents ci-dessus sur la version finale ;
 3. comparer la structure aux pages sœurs ;
 4. vérifier que le verdict est cohérent avec les preuves et les limites ;

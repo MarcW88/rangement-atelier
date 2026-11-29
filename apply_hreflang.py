@@ -64,33 +64,14 @@ def ensure_page(path: Path) -> bool:
     return True
 
 
-def ensure_generator_template() -> bool:
-    path = ROOT / "_generate.py"
-    text = path.read_text(encoding="utf-8")
-    hreflang_line = '  <link rel="alternate" hreflang="fr-FR" href="https://rangement-atelier.fr{canonical}">'
-    if hreflang_line in text:
-        return False
-
-    canonical_line = '  <link rel="canonical" href="https://rangement-atelier.fr{canonical}">'
-    count = text.count(canonical_line)
-    if count != 1:
-        raise RuntimeError(f"_generate.py: expected one global canonical template line, found {count}")
-
-    text = text.replace(canonical_line, canonical_line + "\n" + hreflang_line, 1)
-    path.write_text(text, encoding="utf-8")
-    return True
-
-
 def main():
     changed = []
     for path in page_files():
         if ensure_page(path):
             changed.append(str(path.relative_to(ROOT)))
 
-    generator_changed = ensure_generator_template()
     print(f"hreflang fr-FR ensured on {sum(1 for _ in page_files())} pages")
     print(f"updated rendered pages: {len(changed)}")
-    print(f"updated _generate.py template: {'yes' if generator_changed else 'no'}")
 
 
 if __name__ == "__main__":
