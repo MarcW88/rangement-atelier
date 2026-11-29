@@ -11,7 +11,7 @@ Les définitions dans `.agents/skills/` sont reprises à l’identique. Applique
 - Pour chaque nouvelle page ou révision, lire le workflow de contenu de la rubrique et son workflow d’analyse lorsqu’il existe. Utiliser le brief et les preuves propres à l’URL pour décider du plan. Pour un hub ou l’accueil, appliquer les étapes communes avec `content-and-copy`.
 - Exécuter les passes `fact-check`, `humanizer`, `general-writing` et `anti-ai-slop` séparément sur le texte de la page. Consigner une correction ou un constat précis pour chaque passe. Refaire le fact-check si une modification introduit un fait.
 - Après la revue de fond et avant de soumettre la page à validation humaine, enregistrer le brief, le rapport et son fichier de contrôles. La procédure et le format figurent dans [la revue éditoriale Atelier](docs/revue-editoriale.md).
-- Exécuter le générateur et les validateurs Atelier. Les générateurs hérités qui ciblent le site source restent soumis à leurs conditions d’activation. Pour un brouillon, conserver `noindex,follow`.
+- Exécuter le générateur et les validateurs Atelier. Pour un brouillon, conserver `noindex,follow`.
 
 ## Design
 
@@ -67,7 +67,7 @@ Pour toute création ou réécriture sous `/usages/` :
 
 1. Utiliser `.agents/skills/usage-content-workflow/SKILL.md`.
 2. Utiliser `.agents/skills/jobs-to-be-done/SKILL.md` pendant la pré-analyse afin de partir des circonstances, du progrès recherché et du workflow réel plutôt que d’un persona générique ou d’une liste de fonctionnalités.
-3. Créer ou mettre à jour `.content/usages/<slug>.json` avant la rédaction ; ce fichier est la source de vérité du cadrage usage.
+3. Créer ou mettre à jour `.content/reviews/<slug>.md` avant la rédaction ; ce fichier est la source de vérité du cadrage usage.
 4. Respecter la frontière éditoriale : `/usages/` explique le besoin et les critères ; `/comparatifs/` classe les produits ; `/guides/` explique une technologie, un critère ou une procédure ; `/marques/` documente un écosystème ou un produit.
 5. Ne pas faire de scoring ou de ranking produit dans une page usage. Si un classement devient nécessaire, passer la main à `comparison-content-workflow`.
 6. Distinguer `OBSERVED`, `SUPPORTED`, `INFERRED`, `HYPOTHESIS` et `UNKNOWN`. Ne jamais présenter une motivation supposée comme un comportement utilisateur observé.
@@ -102,7 +102,7 @@ Ces deux fichiers sont des **orchestrateurs**. La méthodologie doit venir major
 14. `DEEP_REWRITE` est réservé aux problèmes réellement structurants : intention/role mal cadré, sélection inadéquate, recommandation injustifiable, faible valeur originale, obsolescence majeure ou architecture fortement industrialisée. L’absence de scoring complexe n’est jamais à elle seule un motif de `DEEP_REWRITE`.
 15. La page doit rester utile si tous les liens affiliés disparaissent et doit montrer les limites significatives des recommandations.
 16. Après rédaction, exécuter la chaîne définie dans `comparison-content-workflow`, puis `comparison-analysis-workflow` en mode `PUBLISH_REVIEW`.
-17. `validate_comparisons.py` contrôle uniquement les blockers détectables automatiquement. Scoring, poids et ranking sont optionnels ; lorsqu’ils existent, le validateur contrôle leur cohérence.
+17. `scripts/validate_editorial_reviews.py` contrôle uniquement les blockers détectables automatiquement. Scoring, poids et ranking sont optionnels ; lorsqu’ils existent, vérifier leur cohérence au cours de la revue.
 18. Le `PUBLISH_REVIEW` doit se terminer par `PASS — READY_FOR_HUMAN_VALIDATION` avant validation humaine.
 19. Ne retirer `noindex` qu’après validation humaine explicite **et** instruction explicite de rendre la page indexable.
 20. Aucun quota de mots, H2/H3, tableaux ou liens internes ne peut servir de proxy de qualité.
@@ -128,7 +128,7 @@ Les skills transversaux appelés par ces workflows (`content-audit`, `search-int
 8. Comparer la structure avec les pages sœurs : une architecture éditoriale répétée sans justification par l’intention ou les preuves est un signal de production industrialisée et peut imposer `DEEP_REWRITE`.
 9. Éviter tout métadiscours destiné à l’éditeur dans le texte utilisateur : SEO, GEO, hub, maillage, intention de recherche, architecture de page ou stratégie éditoriale.
 10. Après rédaction, exécuter la chaîne définie dans `brand-content-workflow`, puis `brand-analysis-workflow` en mode `PUBLISH_REVIEW`.
-11. `validate_brands.py` contrôle uniquement les blockers détectables automatiquement. Un PASS machine ne signifie jamais que la page est publiable.
+11. `scripts/validate_editorial_reviews.py` contrôle uniquement les blockers détectables automatiquement. Un PASS machine ne signifie jamais que la page est publiable.
 12. Le `PUBLISH_REVIEW` doit se terminer par `PASS — READY_FOR_HUMAN_VALIDATION`. Un seul blocker maintient la page en `noindex,follow`.
 13. Ne retirer `noindex` qu’après validation humaine explicite **et** instruction explicite de rendre la page indexable.
 14. Aucun quota de mots, H2/H3, tableaux ou liens internes ne peut servir de proxy de qualité.
@@ -148,7 +148,7 @@ Ces deux fichiers sont des **orchestrateurs**. La méthodologie doit venir major
 2. `deal-analysis-workflow` possède les trois modes `AUDIT`, `CLUSTER_AUDIT` et `PUBLISH_REVIEW`.
 3. L’audit décide `KEEP`, `LIGHT_UPDATE`, `DEEP_REWRITE`, `MERGE` ou `NOINDEX`.
 4. Un `CONTENT_HANDOFF` vers `deal-content-workflow` n’est généré que pour `LIGHT_UPDATE` ou `DEEP_REWRITE`. `KEEP` ne déclenche aucune rédaction ; `MERGE` et `NOINDEX` nécessitent une décision humaine avant action structurelle.
-5. Créer ou mettre à jour `.content/deals/<slug>.json` avant de modifier le texte : prix, disponibilité, statut, source et date de contrôle doivent être documentés.
+5. Créer ou mettre à jour `.content/reviews/<slug>.md` avant de modifier le texte : prix, disponibilité, statut, source et date de contrôle doivent être documentés.
 6. Distinguer strictement `ACTIVE_VERIFIED`, `ACTIVE_STOCK_SENSITIVE`, `PRICE_WATCH`, `EXPIRED`, `SOLD_OUT`, `UNVERIFIED` et `NOT_STARTED`. Le HTML ne peut jamais être plus affirmatif que le registre.
 7. Un prix barré marchand ne suffit jamais à prouver une remise. Documenter le prix de référence et sa base avant d’afficher une économie ou un pourcentage.
 8. Une offre qui dépasse son TTL ne peut plus être présentée comme active sans nouvelle vérification.
@@ -158,7 +158,7 @@ Ces deux fichiers sont des **orchestrateurs**. La méthodologie doit venir major
 12. Ne jamais inventer prix, disponibilité, réduction, durée, stock, compte à rebours ou notion de « meilleur prix ». Une donnée absente reste inconnue ou change de statut.
 13. Pour une page existante, `deal-content-workflow` doit respecter le niveau de changement décidé par l’audit et préserver la valeur listée dans le `CONTENT_HANDOFF`.
 14. Après rédaction/correction, exécuter la chaîne définie dans `deal-content-workflow`, puis `deal-analysis-workflow` en mode `PUBLISH_REVIEW`.
-15. `validate_deal_workflow.py` contrôle uniquement les blockers détectables automatiquement. Un PASS machine ne signifie jamais que la page est publiable.
+15. `scripts/validate_editorial_reviews.py` contrôle uniquement les blockers détectables automatiquement. Un PASS machine ne signifie jamais que la page est publiable.
 16. Le `PUBLISH_REVIEW` doit se terminer par `PASS — READY_FOR_HUMAN_VALIDATION` avant validation humaine.
 17. En cas de FAIL éditorial, générer un nouveau `CONTENT_HANDOFF` limité aux gates en échec plutôt que de relancer automatiquement une réécriture complète.
 18. Conserver `noindex,follow` jusqu’à validation humaine explicite **et** instruction explicite de rendre la page indexable.
@@ -169,13 +169,13 @@ Ces deux fichiers sont des **orchestrateurs**. La méthodologie doit venir major
 Pour toute création ou réécriture de `/methode-de-test/`, `/comment-nous-comparons/`, `/a-propos/`, `/contact/`, `/transparence-affiliation/` ou `/mentions-legales/` :
 
 1. Utiliser `.agents/skills/trust-content-workflow/SKILL.md`.
-2. Mettre à jour `.content/trust/<slug>.json` avant la rédaction ; ce registre est la source de vérité des claims institutionnels.
+2. Mettre à jour `.content/reviews/<slug>.md` avant la rédaction ; ce registre est la source de vérité des claims institutionnels.
 3. Ne jamais affirmer un test physique sans `DIRECT_OBSERVATION`, ni utiliser « notre équipe », « nos experts » ou équivalent sans preuve `OWNER_CONFIRMED`.
 4. Définir concrètement l’indépendance éditoriale au lieu d’utiliser un slogan absolu ; les commissions ne doivent jamais modifier un score ou un classement.
 5. Pour l’affiliation, expliquer qu’une transaction éligible peut générer une commission sans promettre un « même prix » ou une absence de coût non vérifiable.
 6. Les informations inconnues doivent rester `UNKNOWN` ou `NEEDS_OWNER_INPUT`, jamais être complétées par supposition.
 7. `/mentions-legales/` reste `LEGAL_PENDING` tant que les informations de l’éditeur, de l’hébergeur, des traitements de données et autres données légales n’ont pas été confirmées.
-8. Exécuter `fact-check`, `affiliate-value` lorsque pertinent, `natural-writing`, `humanizer`, `general-writing`, `anti-ai-slop`, `internal-linking-audit`, `editorial-qa`, puis `validate_trust_workflow.py`.
+8. Exécuter `fact-check`, `affiliate-value` lorsque pertinent, `natural-writing`, `humanizer`, `general-writing`, `anti-ai-slop`, `internal-linking-audit`, `editorial-qa`, puis `scripts/validate_editorial_reviews.py`.
 9. Conserver `noindex,follow` jusqu’à validation humaine explicite ; une validation éditoriale n’entraîne jamais automatiquement l’indexation.
 ## Maintenance mensuelle à la demande
 

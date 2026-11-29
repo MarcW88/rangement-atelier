@@ -9,17 +9,17 @@
     "marques": {
       "workflow": "brand",
       "cadence_days": 45,
-      "validator": "validate_brands.py"
+      "validator": "scripts/validate_editorial_reviews.py"
     },
     "usages": {
       "workflow": "usage",
       "cadence_days": 90,
-      "validator": "validate_usage_workflow.py"
+      "validator": "scripts/validate_editorial_reviews.py"
     },
     "bons-plans": {
       "workflow": "deal",
       "cadence_days": 14,
-      "validator": "validate_deal_workflow.py"
+      "validator": "scripts/validate_editorial_reviews.py"
     },
     "servantes-atelier": {
       "workflow": "comparison",

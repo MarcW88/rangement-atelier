@@ -1,32 +1,16 @@
 # Migration des agents vers rangement-atelier.fr
 
-Source Git : `44b6bb473f20878e01a91f4b6db2045d3079c945` dans `MarcW88/bloc-notes-numerique`. Le dossier `.agents/` est une copie intégrale. Les méthodes et leurs références d’origine sont conservées. Le contexte éditorial applicable est défini dans `AGENTS.md`.
+Source Git : `44b6bb473f20878e01a91f4b6db2045d3079c945` dans `MarcW88/bloc-notes-numerique`. Le dossier `.agents/` a été repris depuis ce dépôt. Les méthodes éditoriales sont conservées. Les références d’exécution sont alignées sur les fichiers présents dans Atelier. Le contexte éditorial applicable est défini dans `AGENTS.md`.
 
 ## GitHub Actions
 
-Les déclencheurs et les étapes d’origine sont repris. Les jobs qui dépendent du futur catalogue, de l’interface ou des pages éditoriales attendent une variable GitHub Actions de valeur `true` pour le périmètre correspondant.
+- **Validate Atelier preproduction** vérifie les neuf pages et leurs revues éditoriales sur le HTML commité.
+- **Visual design review** contrôle ces mêmes routes en desktop et mobile.
+- **Global hreflang** vérifie le balisage français sur les pages rendues.
+- **Generate editorial images** traite les demandes approuvées et vérifie les sources.
+- **Monthly content maintenance** prépare les URL à auditer.
 
-| Workflow | Exécution et dépendances | Activation |
-| --- | --- | --- |
-| regenerate-guides | `_generate.py`, modules de guides, cartes produits, indexation et validation éditoriale. Le générateur contient aussi l’ancien site. | `ATELIER_GUIDES_READY` après remplacement du contenu et des modèles intégrés |
-| validate-guide-workflow | Applique l’indexation et valide les guides HTML. | `ATELIER_GUIDES_READY` |
-| regenerate-comparisons | Rend les comparatifs, applique les cartes, génère les métadonnées et vérifie leur indexation. | `ATELIER_COMPARISONS_READY` après adaptation des pages et produits |
-| regenerate-brands | Rend les pages depuis `brand_pages.py` et `brand_data.py`, génère leurs métadonnées et les valide. | `ATELIER_BRANDS_READY` après adaptation des données marques |
-| regenerate-usages | Rend les usages, applique la présentation, les cartes et la politique d’indexation. | `ATELIER_USAGES_READY` après adaptation des usages |
-| validate-usage-workflow | Contrôle les routes, métadonnées et pages d’usages. | `ATELIER_USAGES_READY` |
-| regenerate-deals | Rend les bons plans, régénère leur indexation et contrôle les preuves commerciales. | `ATELIER_DEALS_READY` après adaptation des offres |
-| validate-deal-workflow | Compile les scripts, rend les pages et valide les bons plans. | `ATELIER_DEALS_READY` |
-| regenerate-trust | Génère les pages de confiance, puis vérifie leur contenu et les fichiers attendus. | `ATELIER_TRUST_READY` après rédaction des pages et métadonnées propres au site |
-| validate-trust-workflow | Vérifie les données et fichiers des pages de confiance. | `ATELIER_TRUST_READY` |
-| validate-publication-indexation | Contrôle les routes approuvées, les canoniques, le sitemap, robots.txt et la redirection issue du site source. | `ATELIER_PUBLICATION_INDEXATION_READY` après remplacement des routes et de la redirection |
-| apply-product-modules | Rend les modules éditoriaux et la boutique depuis le registre produit et les placements. | `ATELIER_APPLY_PRODUCT_MODULES_READY` après configuration du catalogue, des routes et de l’affiliation |
-| maintain-inline-affiliate-links | Insère et contrôle les CTA Amazon à partir des ASIN, des placements et du `tracking_id` dans `.content/products/affiliate.json`. | `ATELIER_INLINE_AFFILIATE_READY` après configuration du tag propre au site et d’au moins un placement |
-| visual-design-review | Lance Playwright sur l’accueil et les rubriques et conserve les résultats en artefacts GitHub Actions. | `ATELIER_VISUAL_DESIGN_REVIEW_READY` après création des pages et révision de DESIGN.md |
-| global-hreflang | Synchronise le hreflang fr-FR avec les canoniques et valide les pages HTML. | Automatique sur les chemins surveillés |
-| generate-editorial-images | Lit les demandes approuvées, appelle BFL si une image reste à générer, l’insère dans la page puis commit les modifications. | Secret `BFL_API_KEY` dans le dépôt cible pour les générations |
-| monthly-content-maintenance | Prépare la liste d’URLs et le passage vers les agents éditoriaux. Le workflow source est manuel. | Disponible via GitHub Actions. L’inventaire est vide jusqu’à la création des pages |
-
-Les scripts de génération historiques sont présents comme base de migration et contiennent encore des textes, slugs, marques, paramètres ou décisions d’indexation du site source. Avant de les exécuter sur le site cible, remplacer ces données et contrôler les changements sur une branche de travail. Les registres actifs de produits, placements et maintenance commencent vides. Le dépôt ne contient pas les pages publiées ni les demandes approuvées d’images du site source.
+Le rendu des pages Atelier s’effectue avec `python scripts/build_atelier.py`. Les routes et leur configuration sont définies dans `atelier-pages.json`, les contenus dans `.content/pages/`.
 
 ## Accès externes
 
@@ -124,4 +108,4 @@ Les scripts de génération historiques sont présents comme base de migration e
 | Maintenance | Deux comparatifs et deux guides routés vers les agents historiques par `maintenance.config.json`. | L’action prépare la file. L’audit se déroule dans le chat. |
 | BFL et Amazon | Contrôle BFL des demandes et déclencheur Atelier disponibles. Les modules marchands restent derrière leurs conditions d’activation. | Prévoir un emplacement d’image dans le rendu avant de soumettre une demande BFL. Fournir le registre produit, les placements et le tag marchand pour Amazon. |
 
-Les workflows historiques de génération et de validation éditoriale qui utilisent encore les anciennes données restent en réserve. Les contrôles actifs vérifient la préproduction et ne constituent pas un feu vert de publication.
+Le rendu de préproduction et les contrôles Atelier couvrent les routes existantes. Les contrôles actifs vérifient la préproduction et ne constituent pas un feu vert de publication.

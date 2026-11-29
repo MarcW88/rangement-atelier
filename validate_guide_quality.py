@@ -11,7 +11,6 @@ import html as html_lib
 import re
 from urllib.parse import urlsplit
 
-from publication_indexation import INDEXABLE_GUIDE_ROUTES
 
 ROOT = Path(__file__).resolve().parent
 GUIDES = ROOT / "guides"
@@ -58,10 +57,6 @@ def route_for_page(page: Path) -> str:
 
 def expected_canonical(page: Path) -> str:
     return f"{SITE_ORIGIN}{route_for_page(page)}"
-
-
-def expected_robots(route: str) -> str:
-    return "index,follow" if route in INDEXABLE_GUIDE_ROUTES else "noindex,follow"
 
 
 def local_target_exists(href: str) -> bool:
@@ -111,7 +106,7 @@ def inspect(page: Path):
         ",".join(part.strip().lower() for part in value.split(","))
         for value in robots
     ]
-    expected = expected_robots(route)
+    expected = "noindex,follow"
     if expected not in normalized_robots:
         issues.append(f"robots publication state mismatch: expected {expected}")
 
@@ -149,8 +144,8 @@ def inspect_hub() -> list[str]:
     page = GUIDES / "index.html"
     issues = []
     html = page.read_text(encoding="utf-8")
-    if '<meta name="robots" content="index,follow">' not in html:
-        issues.append("Guide hub expected index,follow")
+    if '<meta name="robots" content="noindex,follow">' not in html:
+        issues.append("Guide hub expected noindex,follow")
     canonical = CANONICAL_RE.findall(html)
     if canonical != [f"{SITE_ORIGIN}/guides/"]:
         issues.append("Guide hub canonical mismatch")

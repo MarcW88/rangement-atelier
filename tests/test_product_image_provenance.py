@@ -1,7 +1,7 @@
 """Keep public provenance distinct from verified image authorization."""
 import copy
 import unittest
-from validate_product_cards import validate_registry
+from scripts.validate_product_registry import validate_registry
 
 class ProductImageProvenanceTests(unittest.TestCase):
     def setUp(self):
