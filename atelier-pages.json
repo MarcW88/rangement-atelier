@@ -124,5 +124,16 @@
       "/methodologie/"
     ],
     "article": "caisses-empilables"
+  },
+  "/coffres-outils/caisses-a-roulettes/": {
+    "section": "comparison",
+    "title": "Caisses à outils à roulettes : Stanley, DeWalt et Milwaukee",
+    "summary": "Choisissez une caisse roulante selon votre trajet, les passages où il faut la porter et les coffrets que vous possédez déjà.",
+    "links": [
+      "/coffres-outils/caisses-empilables/",
+      "/coffres-outils/coffres-de-servante/",
+      "/methodologie/"
+    ],
+    "article": "caisses-a-roulettes"
   }
 }

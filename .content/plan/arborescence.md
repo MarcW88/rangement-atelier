@@ -10,7 +10,7 @@
 | /coffres-outils/ | HUB | — | — | render_command du site | HUB | — |
 | /coffres-outils/coffres-de-servante/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | FAIT | Comparer les coffres supérieurs selon la servante porteuse et la place restante. |
 | /coffres-outils/caisses-empilables/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | FAIT | Comparer les caisses selon le clipsage et l’accès aux outils dans une pile. |
-| /coffres-outils/caisses-a-roulettes/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
+| /coffres-outils/caisses-a-roulettes/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | FAIT | Comparer les caisses roulantes selon le trajet, le chargement et l’accès à destination. |
 | /etablis-atelier/ | HUB | — | — | render_command du site | HUB | — |
 | /etablis-atelier/pliants/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
 | /etablis-atelier/avec-rangement/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |

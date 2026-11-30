@@ -1,0 +1,19 @@
+{
+  "url": "/coffres-outils/caisses-a-roulettes/",
+  "sha256": "382fd18670325e4fc5eff32593db704ddf054007b654576b6858e3783cb35f2c",
+  "workflow": "comparison-content-workflow",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "Fiches de caisses roulantes, bases modulaires et comparatifs dans les résultats. Volumes et données GSC indisponibles. Centre cette URL sur le trajet entier et le chargement.",
+    "preuves": "Associe capacités, volumes, diamètres, modes d’accès et protection aux fiches. Sépare les capacités intérieures et supérieures de la base Milwaukee à tiroir.",
+    "brief_et_plan": "Intention, périmètre, critères et sources posés avant la rédaction. Réserve la compatibilité dans la pile au comparatif des caisses empilables.",
+    "redaction": "Démarre par le passage de la caisse roulante à la caisse portée. Ordonne les choix par cuve autonome puis base modulaire.",
+    "fact-check": "Relit les capacités et les caractéristiques par référence. Retire le total calculé à partir de deux zones et précise le périmètre des valeurs.",
+    "humanizer": "Vérifie les 39 patterns pour la prose, les titres et les transitions. Remplace la généralité finale par le lieu d’ouverture à mesurer.",
+    "general-writing": "Relit la consigne de pesée en situation de chargement. Donne un exemple qui additionne la masse de la caisse et celle des outils.",
+    "anti-ai-slop": "Recherche les généralisations et conseils interchangeables. Remplace la promesse de franchissement par un contrôle du contact avec le seuil.",
+    "maillage": "Contrôle H1, title, description et liens internes. Lie les comparatifs voisins et la méthodologie.",
+    "seo-et-qa": "Rendu à jour, canonical et hreflang auto-référents, robots noindex,follow. Conserve le rendu standard, un seul H1 et aucun schéma de note ou de test.",
+    "revue-finale": "Relit les données et le verdict sur le HTML généré. Valide les contrôles de rendu et de revue. Le comparatif documentaire est prêt pour validation humaine."
+  }
+}

@@ -1,0 +1,993 @@
+{
+  "workflow": "comparison-content-workflow",
+  "type": "USAGE",
+  "context": {
+    "usage-context": true
+  },
+  "steps": [
+    {
+      "name": "seo-keyword",
+      "status": "OK",
+      "checked": "Fiches de caisses roulantes, bases modulaires et comparatifs dans les résultats. Volumes et données GSC indisponibles.",
+      "corrected": "Centre cette URL sur le trajet entier et le chargement.",
+      "evidence": ".content/briefs/caisses-a-roulettes.md"
+    },
+    {
+      "name": "jobs-to-be-done",
+      "status": "OK",
+      "checked": "Emmener les outils jusqu’au poste de travail malgré les passages où il faut les porter.",
+      "corrected": "Utilise le seuil et le coffre de voiture pour distinguer roulant et porté.",
+      "evidence": ".content/pages/caisses-a-roulettes.html"
+    },
+    {
+      "name": "evidence-based-reviews",
+      "status": "OK",
+      "checked": "Quatre références avec caractéristiques documentées par les fabricants.",
+      "corrected": "Compare les modes de manutention sans prétendre avoir testé les roues.",
+      "evidence": ".content/briefs/caisses-a-roulettes.md"
+    },
+    {
+      "name": "evidence-register",
+      "status": "OK",
+      "checked": "Associe capacités, volumes, diamètres, modes d’accès et protection aux fiches.",
+      "corrected": "Sépare les capacités intérieures et supérieures de la base Milwaukee à tiroir.",
+      "evidence": ".content/briefs/caisses-a-roulettes.md"
+    },
+    {
+      "name": "affiliate-value",
+      "status": "OK",
+      "checked": "Le lecteur peut faire sa pesée, mesurer son trajet et vérifier un chariot séparé.",
+      "corrected": "Ramène le coût au nombre de modules réellement à acheter.",
+      "evidence": ".content/pages/caisses-a-roulettes.html"
+    },
+    {
+      "name": "comparison-decision",
+      "status": "OK",
+      "checked": "Considère le trajet, le parc existant et l’accès à destination.",
+      "corrected": "Donne un choix conditionnel entre cuve, base à couvercle et base à tiroir.",
+      "evidence": ".content/briefs/caisses-a-roulettes.md"
+    },
+    {
+      "name": "brief",
+      "status": "OK",
+      "checked": "Intention, périmètre, critères et sources posés avant la rédaction.",
+      "corrected": "Réserve la compatibilité dans la pile au comparatif des caisses empilables.",
+      "evidence": ".content/briefs/caisses-a-roulettes.md"
+    },
+    {
+      "name": "writing",
+      "status": "OK",
+      "checked": "Démarre par le passage de la caisse roulante à la caisse portée.",
+      "corrected": "Ordonne les choix par cuve autonome puis base modulaire.",
+      "evidence": ".content/pages/caisses-a-roulettes.html"
+    },
+    {
+      "name": "fact-check",
+      "status": "OK",
+      "checked": "Relit les capacités et les caractéristiques par référence.",
+      "corrected": "Retire le total calculé à partir de deux zones et précise le périmètre des valeurs.",
+      "evidence": ".content/briefs/caisses-a-roulettes.md",
+      "findings": {
+        "claim-01": {
+          "status": "ABSENT"
+        },
+        "claim-02": {
+          "status": "CORRIGÉ",
+          "avant": "Cela donne une capacité totale de 181 kg.",
+          "après": "Ces deux valeurs concernent des zones différentes. La fiche ne donne pas de capacité totale à partir de leur somme."
+        },
+        "claim-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les montages sont circonscrits à TSTAK et PACKOUT, avec vérification de référence pour une autre gamme."
+        },
+        "claim-04": {
+          "status": "ABSENT"
+        },
+        "claim-05": {
+          "status": "ABSENT"
+        },
+        "claim-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les diamètres de 180 et 228 mm sont attribués aux références documentées. Les 27 kg sont un exemple."
+        },
+        "claim-07": {
+          "status": "ABSENT"
+        },
+        "claim-08": {
+          "status": "CONSERVÉ",
+          "raison": "Les IP54 et IP65 ne s’appliquent qu’aux deux modèles cités."
+        },
+        "claim-09": {
+          "status": "CONSERVÉ",
+          "raison": "Le plateau amovible Stanley est recensé par le fabricant."
+        },
+        "claim-10": {
+          "status": "CONSERVÉ",
+          "raison": "Les deux bases PACKOUT sont distinguées par référence et type d’ouverture."
+        },
+        "claim-11": {
+          "status": "ABSENT"
+        },
+        "claim-12": {
+          "status": "ABSENT"
+        },
+        "claim-13": {
+          "status": "ABSENT"
+        },
+        "claim-14": {
+          "status": "ABSENT"
+        },
+        "source-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les fiches officielles des trois fabricants couvrent les chiffres et les composants cités."
+        },
+        "source-02": {
+          "status": "ABSENT"
+        },
+        "source-03": {
+          "status": "ABSENT"
+        },
+        "source-04": {
+          "status": "ABSENT"
+        },
+        "source-05": {
+          "status": "ABSENT"
+        },
+        "source-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les caractéristiques retenues sont ramenées à leurs fiches fabricants."
+        },
+        "review-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le registre relève les capacités, les roues, la protection et les modes d’ouverture."
+        },
+        "review-02": {
+          "status": "CONSERVÉ",
+          "raison": "Le brief sépare données fabricants, calcul de pesée et critères de trajet."
+        },
+        "review-03": {
+          "status": "CONSERVÉ",
+          "raison": "Chaque référence et conclusion conditionnelle dispose d’une fiche source."
+        },
+        "review-04": {
+          "status": "CONSERVÉ",
+          "raison": "Les valeurs confirmées sont attribuées et les capacités de manutention restent indéterminées."
+        },
+        "review-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le retrait du total de 181 kg suit la distinction des deux zones dans la fiche Milwaukee."
+        },
+        "review-06": {
+          "status": "CONSERVÉ",
+          "raison": "Le passage d’un seuil et la longueur intérieure utile sont à vérifier pour la situation réelle."
+        },
+        "experience-01": {
+          "status": "ABSENT"
+        },
+        "experience-02": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "humanizer",
+      "status": "OK",
+      "checked": "Vérifie les 39 patterns pour la prose, les titres et les transitions.",
+      "corrected": "Remplace la généralité finale par le lieu d’ouverture à mesurer.",
+      "evidence": ".content/pages/caisses-a-roulettes.html",
+      "findings": {
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "CONSERVÉ",
+          "raison": "Les termes coffre, base et tiroir restent distincts et stables."
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "CONSERVÉ",
+          "raison": "Le gras repère les références à vérifier sur les fiches."
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "CONSERVÉ",
+          "raison": "La casse des noms de gamme suit leurs fabricants."
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "CORRIGÉ",
+          "avant": "À l’arrivée, vérifiez l’espace devant le tiroir ou au-dessus du couvercle. Chaque projet a ses besoins.",
+          "après": "À l’endroit où vous laisserez la caisse pendant le travail, mesurez l’espace devant le tiroir ou au-dessus du couvercle."
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "pattern-25": {
+          "status": "ABSENT"
+        },
+        "pattern-26": {
+          "status": "ABSENT"
+        },
+        "pattern-27": {
+          "status": "ABSENT"
+        },
+        "pattern-28": {
+          "status": "ABSENT"
+        },
+        "pattern-29": {
+          "status": "CONSERVÉ",
+          "raison": "Le titre sur la fin du roulage annonce le changement de manutention qui détermine le choix."
+        },
+        "pattern-30": {
+          "status": "ABSENT"
+        },
+        "pattern-31": {
+          "status": "ABSENT"
+        },
+        "pattern-32": {
+          "status": "ABSENT"
+        },
+        "pattern-33": {
+          "status": "ABSENT"
+        },
+        "pattern-34": {
+          "status": "ABSENT"
+        },
+        "pattern-35": {
+          "status": "ABSENT"
+        },
+        "pattern-36": {
+          "status": "ABSENT"
+        },
+        "pattern-37": {
+          "status": "ABSENT"
+        },
+        "pattern-38": {
+          "status": "ABSENT"
+        },
+        "pattern-39": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "general-writing",
+      "status": "OK",
+      "checked": "Relit la consigne de pesée en situation de chargement.",
+      "corrected": "Donne un exemple qui additionne la masse de la caisse et celle des outils.",
+      "evidence": ".content/pages/caisses-a-roulettes.html",
+      "findings": {
+        "principle-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le registre atelier conserve roue, seuil, cuve, coffre et tiroir."
+        },
+        "principle-02": {
+          "status": "CONSERVÉ",
+          "raison": "Le texte s’adresse au lecteur qui déplace ses outils entre atelier et véhicule."
+        },
+        "principle-03": {
+          "status": "CONSERVÉ",
+          "raison": "La pesée est précisée sans réécrire le passage sur la manutention."
+        },
+        "principle-04": {
+          "status": "CONSERVÉ",
+          "raison": "L’ouverture donne immédiatement le chargement du véhicule comme contrainte."
+        },
+        "principle-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le choix reste près de l’emplacement ou du type d’ouverture qui le justifie."
+        },
+        "principle-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les masses fictives servent au calcul et ne sont attribuées à aucun produit."
+        },
+        "principle-07": {
+          "status": "CONSERVÉ",
+          "raison": "Les litres et les kilogrammes restent séparés."
+        },
+        "principle-08": {
+          "status": "CONSERVÉ",
+          "raison": "Le lecteur pèse, mesure et retire les modules selon son trajet."
+        },
+        "principle-09": {
+          "status": "CONSERVÉ",
+          "raison": "Les phrases donnent une caractéristique, une limite ou un contrôle."
+        },
+        "principle-10": {
+          "status": "CONSERVÉ",
+          "raison": "La pesée et sa limite sont séparées en phrases courtes."
+        },
+        "principle-11": {
+          "status": "CORRIGÉ",
+          "avant": "Pesez la caisse chargée.",
+          "après": "Pesez la caisse et les outils ensemble. Une caisse vide de 9 kg avec 18 kg d’outils laisse 27 kg à soulever au moment de la charger. Cet exemple sert à calculer la masse à déplacer, pas à fixer un poids de levage."
+        },
+        "principle-12": {
+          "status": "CONSERVÉ",
+          "raison": "Préserve les valeurs du catalogue et leurs unités."
+        },
+        "principle-13": {
+          "status": "CONSERVÉ",
+          "raison": "Incliner, saisir, peser et ouvrir décrivent les opérations."
+        },
+        "principle-14": {
+          "status": "CONSERVÉ",
+          "raison": "Les roues déplacent la caisse sur le plat et le lecteur doit encore la charger."
+        },
+        "principle-15": {
+          "status": "CONSERVÉ",
+          "raison": "La scène du coffre de voiture reste en ouverture."
+        },
+        "principle-16": {
+          "status": "CONSERVÉ",
+          "raison": "La structure trajet, cuve, base, mesures est conservée."
+        },
+        "word-rule-01": {
+          "status": "ABSENT"
+        },
+        "word-rule-02": {
+          "status": "ABSENT"
+        },
+        "word-rule-03": {
+          "status": "ABSENT"
+        },
+        "word-rule-04": {
+          "status": "ABSENT"
+        },
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "ABSENT"
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "CONSERVÉ",
+          "raison": "Le terme base n’est pas utilisé pour le coffre indépendant."
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "ABSENT"
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-01": {
+          "status": "CONSERVÉ",
+          "raison": "L’exemple précise la pesée sans changer la recommandation de départ."
+        },
+        "meaning-and-voice-02": {
+          "status": "CONSERVÉ",
+          "raison": "Conserve les termes pratiques de l’atelier et du véhicule."
+        },
+        "meaning-and-voice-03": {
+          "status": "CONSERVÉ",
+          "raison": "Le passage décisif entre rouler et soulever reste dans l’ouverture."
+        },
+        "meaning-and-voice-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le calcul de masse s’insère à l’endroit de la consigne de pesée."
+        },
+        "meaning-and-voice-05": {
+          "status": "CONSERVÉ",
+          "raison": "La situation du coffre à charger donne le contexte."
+        },
+        "meaning-and-voice-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les limites figurent près des chiffres qui pourraient être mal interprétés."
+        },
+        "meaning-and-voice-07": {
+          "status": "CONSERVÉ",
+          "raison": "Chaque section conserve son rôle dans le choix."
+        },
+        "meaning-and-voice-08": {
+          "status": "CONSERVÉ",
+          "raison": "Les deux masses et leur somme sont lisibles dans une phrase."
+        },
+        "clarity-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le texte donne une décision de format ou une cote à relever."
+        },
+        "clarity-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les litres Stanley, diamètres et masses restent identifiés par référence."
+        },
+        "clarity-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les consignes nomment l’objet et la personne qui le mesure."
+        },
+        "clarity-04": {
+          "status": "ABSENT"
+        },
+        "clarity-05": {
+          "status": "CONSERVÉ",
+          "raison": "La poignée se replie, le tiroir sort en façade et le lecteur vérifie le passage."
+        },
+        "slop-patterns-01": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-02": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-03": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-04": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-06": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-07": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-08": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-09": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-10": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-11": {
+          "status": "CONSERVÉ",
+          "raison": "Les trois cotes concernent le parcours de la même caisse."
+        },
+        "slop-patterns-12": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-13": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-14": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-15": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-16": {
+          "status": "CONSERVÉ",
+          "raison": "Les titres et liens sources ont été relus après les passes."
+        },
+        "slop-patterns-17": {
+          "status": "CONSERVÉ",
+          "raison": "La meta annonce les contraintes de trajet présentes dans la version finale."
+        },
+        "slop-patterns-18": {
+          "status": "CONSERVÉ",
+          "raison": "Les paragraphes de sélection terminent sur leur contrainte respective."
+        },
+        "slop-patterns-19": {
+          "status": "CONSERVÉ",
+          "raison": "L’intertitre de la base précise le cas d’un parc existant."
+        },
+        "slop-patterns-20": {
+          "status": "CONSERVÉ",
+          "raison": "La manutention mène au choix de format, puis aux mesures."
+        },
+        "final-read-01": {
+          "status": "CONSERVÉ",
+          "raison": "La cuve reçoit deux paragraphes, le tiroir une comparaison liée à la base."
+        },
+        "final-read-02": {
+          "status": "CONSERVÉ",
+          "raison": "La voix reste pratique et cohérente avec les comparatifs du dépôt."
+        },
+        "final-read-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les phrases ont été relues à partir des gestes de chargement et de mesure."
+        },
+        "final-read-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le texte final et les modifications sont disponibles dans le HTML source et la revue."
+        },
+        "final-read-05": {
+          "status": "ABSENT"
+        },
+        "final-read-06": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "anti-ai-slop",
+      "status": "OK",
+      "checked": "Recherche les généralisations et conseils interchangeables.",
+      "corrected": "Remplace la promesse de franchissement par un contrôle du contact avec le seuil.",
+      "evidence": ".content/pages/caisses-a-roulettes.html",
+      "findings": {
+        "review-rule-01": {
+          "status": "CONSERVÉ",
+          "raison": "L’analyse porte sur une généralisation à propos du franchissement des seuils."
+        },
+        "review-rule-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les références en gras et l’intertitre du tiroir rendent le choix repérable."
+        },
+        "review-rule-03": {
+          "status": "CONSERVÉ",
+          "raison": "Le poids relatif des sections suit la fréquence du trajet et du chargement."
+        },
+        "review-rule-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le constat pointe la phrase du brouillon qui généralise à tous les seuils."
+        },
+        "review-rule-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le remplacement donne la pièce du coffre à confronter à la marche."
+        },
+        "review-rule-06": {
+          "status": "CONSERVÉ",
+          "raison": "Le comparatif garde les limites des sources et le format du site."
+        },
+        "workflow-check-01": {
+          "status": "CONSERVÉ",
+          "raison": "L’acheteur doit trouver un format qui couvre le trajet entier."
+        },
+        "workflow-check-02": {
+          "status": "CONSERVÉ",
+          "raison": "Comparatif conditionnel de manutention et d’organisation."
+        },
+        "workflow-check-03": {
+          "status": "CONSERVÉ",
+          "raison": "Vérifie si l’article aide à choisir une cuve, une base ou un chariot."
+        },
+        "workflow-check-04": {
+          "status": "CONSERVÉ",
+          "raison": "Contrôle la prose et le parcours de décision."
+        },
+        "workflow-check-05": {
+          "status": "CONSERVÉ",
+          "raison": "La généralisation sur les roues a un effet sur le choix. Aucun score numérique ajouté."
+        },
+        "workflow-check-06": {
+          "status": "CONSERVÉ",
+          "raison": "Remplace la promesse par le contrôle du contact avec la marche."
+        },
+        "workflow-check-07": {
+          "status": "CONSERVÉ",
+          "raison": "Le comparatif généré est accompagné du brief, de la revue et de la trace."
+        },
+        "signal-01": {
+          "status": "ABSENT"
+        },
+        "signal-02": {
+          "status": "ABSENT"
+        },
+        "signal-03": {
+          "status": "ABSENT"
+        },
+        "signal-04": {
+          "status": "ABSENT"
+        },
+        "signal-05": {
+          "status": "ABSENT"
+        },
+        "signal-06": {
+          "status": "ABSENT"
+        },
+        "signal-07": {
+          "status": "ABSENT"
+        },
+        "signal-08": {
+          "status": "CORRIGÉ",
+          "avant": "Les plus grandes roues passent mieux tous les seuils.",
+          "après": "Pour un seuil haut, vérifiez aussi la partie du coffre qui pourrait toucher la marche quand vous inclinez la caisse."
+        },
+        "signal-09": {
+          "status": "ABSENT"
+        },
+        "signal-10": {
+          "status": "ABSENT"
+        },
+        "signal-11": {
+          "status": "ABSENT"
+        },
+        "signal-12": {
+          "status": "ABSENT"
+        },
+        "signal-13": {
+          "status": "ABSENT"
+        },
+        "signal-14": {
+          "status": "ABSENT"
+        },
+        "signal-15": {
+          "status": "ABSENT"
+        },
+        "signal-16": {
+          "status": "ABSENT"
+        },
+        "signal-17": {
+          "status": "ABSENT"
+        },
+        "signal-18": {
+          "status": "ABSENT"
+        },
+        "signal-19": {
+          "status": "ABSENT"
+        },
+        "signal-20": {
+          "status": "ABSENT"
+        },
+        "signal-21": {
+          "status": "ABSENT"
+        },
+        "signal-22": {
+          "status": "ABSENT"
+        },
+        "signal-23": {
+          "status": "ABSENT"
+        },
+        "signal-24": {
+          "status": "ABSENT"
+        },
+        "signal-25": {
+          "status": "ABSENT"
+        },
+        "signal-26": {
+          "status": "ABSENT"
+        },
+        "signal-27": {
+          "status": "ABSENT"
+        },
+        "signal-28": {
+          "status": "ABSENT"
+        },
+        "signal-29": {
+          "status": "ABSENT"
+        },
+        "signal-30": {
+          "status": "ABSENT"
+        },
+        "signal-31": {
+          "status": "ABSENT"
+        },
+        "signal-32": {
+          "status": "ABSENT"
+        },
+        "signal-33": {
+          "status": "ABSENT"
+        },
+        "signal-34": {
+          "status": "ABSENT"
+        },
+        "signal-35": {
+          "status": "ABSENT"
+        },
+        "signal-36": {
+          "status": "ABSENT"
+        },
+        "signal-37": {
+          "status": "ABSENT"
+        },
+        "signal-38": {
+          "status": "ABSENT"
+        },
+        "signal-39": {
+          "status": "ABSENT"
+        },
+        "signal-40": {
+          "status": "ABSENT"
+        },
+        "signal-41": {
+          "status": "ABSENT"
+        },
+        "signal-42": {
+          "status": "ABSENT"
+        },
+        "signal-43": {
+          "status": "ABSENT"
+        },
+        "signal-44": {
+          "status": "ABSENT"
+        },
+        "signal-45": {
+          "status": "ABSENT"
+        },
+        "signal-46": {
+          "status": "ABSENT"
+        },
+        "signal-47": {
+          "status": "ABSENT"
+        },
+        "signal-48": {
+          "status": "ABSENT"
+        },
+        "signal-49": {
+          "status": "ABSENT"
+        },
+        "signal-50": {
+          "status": "ABSENT"
+        },
+        "signal-51": {
+          "status": "ABSENT"
+        },
+        "signal-52": {
+          "status": "ABSENT"
+        },
+        "signal-53": {
+          "status": "ABSENT"
+        },
+        "signal-54": {
+          "status": "CONSERVÉ",
+          "raison": "Les titres séparent clairement les décisions de trajet et de rangement."
+        },
+        "signal-55": {
+          "status": "ABSENT"
+        },
+        "signal-56": {
+          "status": "CONSERVÉ",
+          "raison": "Le texte utilise les termes ordinaires du garage."
+        },
+        "signal-57": {
+          "status": "ABSENT"
+        },
+        "signal-58": {
+          "status": "ABSENT"
+        },
+        "signal-59": {
+          "status": "ABSENT"
+        },
+        "signal-60": {
+          "status": "ABSENT"
+        },
+        "signal-61": {
+          "status": "ABSENT"
+        },
+        "signal-62": {
+          "status": "ABSENT"
+        },
+        "remediation-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le poids à soulever et le contact avec la marche remplacent les bénéfices abstraits."
+        },
+        "remediation-02": {
+          "status": "ABSENT"
+        },
+        "remediation-03": {
+          "status": "CONSERVÉ",
+          "raison": "La fréquence de chargement et d’accès à la base détermine le format."
+        },
+        "remediation-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le tiroir est traité comme option du système PACKOUT et non comme fiche symétrique."
+        },
+        "remediation-05": {
+          "status": "CONSERVÉ",
+          "raison": "Les roues et la protection sont données en une phrase sur TSTAK."
+        },
+        "remediation-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les contraintes de levage et d’usage d’un tiroir sont développées."
+        },
+        "remediation-07": {
+          "status": "CONSERVÉ",
+          "raison": "Trajet, choix de format, puis mesures et devis."
+        },
+        "remediation-08": {
+          "status": "ABSENT"
+        },
+        "remediation-09": {
+          "status": "ABSENT"
+        },
+        "remediation-10": {
+          "status": "ABSENT"
+        },
+        "remediation-11": {
+          "status": "CONSERVÉ",
+          "raison": "La somme des capacités et la généralisation sur les roues ont été retirées."
+        },
+        "remediation-12": {
+          "status": "CONSERVÉ",
+          "raison": "Le registre rattache chaque valeur au fabricant et à la référence."
+        },
+        "remediation-13": {
+          "status": "CONSERVÉ",
+          "raison": "Le passage du seuil reste un contrôle local, sans promesse de franchissement."
+        },
+        "remediation-14": {
+          "status": "ABSENT"
+        },
+        "remediation-15": {
+          "status": "CONSERVÉ",
+          "raison": "L’exemple de pesée est une opération reproductible avant achat."
+        },
+        "remediation-16": {
+          "status": "ABSENT"
+        },
+        "remediation-17": {
+          "status": "ABSENT"
+        },
+        "remediation-18": {
+          "status": "ABSENT"
+        },
+        "remediation-19": {
+          "status": "ABSENT"
+        },
+        "remediation-20": {
+          "status": "ABSENT"
+        },
+        "remediation-21": {
+          "status": "ABSENT"
+        },
+        "remediation-22": {
+          "status": "ABSENT"
+        },
+        "remediation-23": {
+          "status": "ABSENT"
+        },
+        "remediation-24": {
+          "status": "CONSERVÉ",
+          "raison": "La structure est guidée par la manutention et non par des blocs produits identiques."
+        },
+        "remediation-25": {
+          "status": "CONSERVÉ",
+          "raison": "La base sous une pile reçoit le détail nécessaire à l’ouverture."
+        },
+        "remediation-26": {
+          "status": "CONSERVÉ",
+          "raison": "Les sections nomment les décisions du lecteur."
+        },
+        "remediation-27": {
+          "status": "ABSENT"
+        },
+        "remediation-28": {
+          "status": "CONSERVÉ",
+          "raison": "Le coffre de voiture, la marche et la pesée donnent des cas concrets."
+        },
+        "remediation-29": {
+          "status": "ABSENT"
+        },
+        "remediation-30": {
+          "status": "CONSERVÉ",
+          "raison": "Le vocabulaire des caisses roulantes est maintenu."
+        },
+        "remediation-31": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "seo-onpage",
+      "status": "OK",
+      "checked": "Contrôle H1, title, description et liens internes.",
+      "corrected": "Lie les comparatifs voisins et la méthodologie.",
+      "evidence": "coffres-outils/caisses-a-roulettes/index.html"
+    },
+    {
+      "name": "seo-technical",
+      "status": "OK",
+      "checked": "Rendu à jour, canonical et hreflang auto-référents, robots noindex,follow.",
+      "corrected": "Conserve le rendu standard, un seul H1 et aucun schéma de note ou de test.",
+      "evidence": "coffres-outils/caisses-a-roulettes/index.html"
+    },
+    {
+      "name": "editorial-qa",
+      "status": "OK",
+      "checked": "Vérifie les sources, les limites et l’utilité sans offre commerciale.",
+      "corrected": "Distingue accès dans la pile et transport sur le parcours.",
+      "evidence": ".content/reviews/caisses-a-roulettes.md"
+    },
+    {
+      "name": "PUBLISH_REVIEW",
+      "status": "OK",
+      "checked": "Relit les données et le verdict sur le HTML généré. Valide les contrôles de rendu et de revue.",
+      "corrected": "Le comparatif documentaire est prêt pour validation humaine.",
+      "evidence": ".content/reviews/caisses-a-roulettes.md",
+      "result": "PASS — READY_FOR_HUMAN_VALIDATION",
+      "rendered_html": "coffres-outils/caisses-a-roulettes/index.html",
+      "rendered_sha256": "d5ec8640ef4960eef2fb1613990d57ce0e3f65a740a647b520d1e008d7979b19"
+    }
+  ]
+}
