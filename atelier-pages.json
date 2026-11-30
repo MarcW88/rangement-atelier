@@ -145,5 +145,16 @@
       "/methodologie/"
     ],
     "article": "pliants"
+  },
+  "/etablis-atelier/avec-rangement/": {
+    "section": "comparison",
+    "title": "Établis avec rangement : tiroirs, panneau ou caissons",
+    "summary": "Comparez trois établis d’atelier selon les outils à ranger, le dégagement devant les tiroirs et la place sous le plateau.",
+    "links": [
+      "/etablis-atelier/pliants/",
+      "/coffres-outils/coffres-de-servante/",
+      "/methodologie/"
+    ],
+    "article": "avec-rangement"
   }
 }

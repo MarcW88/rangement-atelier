@@ -1,0 +1,983 @@
+{
+  "workflow": "comparison-content-workflow",
+  "type": "USAGE",
+  "context": {
+    "usage-context": true
+  },
+  "steps": [
+    {
+      "name": "seo-keyword",
+      "status": "OK",
+      "checked": "Fiches et comparateurs pour établi avec rangement. Volumes et GSC indisponibles.",
+      "corrected": "Centre cette page sur le poste fixe et ses espaces de rangement.",
+      "evidence": ".content/briefs/avec-rangement.md"
+    },
+    {
+      "name": "jobs-to-be-done",
+      "status": "OK",
+      "checked": "Libérer le plateau en gardant les outils à portée.",
+      "corrected": "Part de la fréquence de reprise, du volume des objets et du passage devant le meuble.",
+      "evidence": ".content/briefs/avec-rangement.md"
+    },
+    {
+      "name": "evidence-based-reviews",
+      "status": "OK",
+      "checked": "Trois références avec caractéristiques documentées.",
+      "corrected": "Les limites de fermeture et d’encombrement restent liées au garage.",
+      "evidence": ".content/briefs/avec-rangement.md"
+    },
+    {
+      "name": "evidence-register",
+      "status": "OK",
+      "checked": "Associe cotes, charge par tiroir, crochets et compatibilité aux fiches.",
+      "corrected": "Distingue caisson à ajouter et rangement intégré.",
+      "evidence": ".content/briefs/avec-rangement.md"
+    },
+    {
+      "name": "affiliate-value",
+      "status": "OK",
+      "checked": "Compare le coût du poste complet et l’option de compléter l’établi existant.",
+      "corrected": "Ajoute un calcul de dégagement avec tiroir ouvert.",
+      "evidence": ".content/pages/avec-rangement.html"
+    },
+    {
+      "name": "comparison-decision",
+      "status": "OK",
+      "checked": "Compare tiroir compact, panneau et espace sous le plateau.",
+      "corrected": "Conditionne le choix au format des outils et à l’espace accessible.",
+      "evidence": ".content/briefs/avec-rangement.md"
+    },
+    {
+      "name": "brief",
+      "status": "OK",
+      "checked": "Intention, périmètre, critères et sources posés avant la rédaction.",
+      "corrected": "Réserve le pliage et les panneaux indépendants aux autres comparatifs.",
+      "evidence": ".content/briefs/avec-rangement.md"
+    },
+    {
+      "name": "writing",
+      "status": "OK",
+      "checked": "Ouvre sur les outils qui occupent le plateau et associe chaque référence à une façon de ranger.",
+      "corrected": "Termine par les cotes utiles et le coût complet.",
+      "evidence": ".content/pages/avec-rangement.html"
+    },
+    {
+      "name": "fact-check",
+      "status": "OK",
+      "checked": "Relit les cotes, composants et capacités sur les fiches officielles.",
+      "corrected": "Rattache les 15 kg à chaque tiroir BROR.",
+      "evidence": ".content/briefs/avec-rangement.md",
+      "findings": {
+        "claim-01": {
+          "status": "ABSENT"
+        },
+        "claim-02": {
+          "status": "CORRIGÉ",
+          "avant": "IKEA annonce 15 kg de charge pour le meuble entier.",
+          "après": "IKEA annonce une charge maximale de 15 kg par tiroir."
+        },
+        "claim-03": {
+          "status": "ABSENT"
+        },
+        "claim-04": {
+          "status": "ABSENT"
+        },
+        "claim-05": {
+          "status": "ABSENT"
+        },
+        "claim-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les cotes extérieures BROR et tectake sont attribuées. Le dégagement en position ouverte est un exemple."
+        },
+        "claim-07": {
+          "status": "ABSENT"
+        },
+        "claim-08": {
+          "status": "CONSERVÉ",
+          "raison": "La fixation exigée dans la fiche BROR est conservée."
+        },
+        "claim-09": {
+          "status": "CONSERVÉ",
+          "raison": "Les 12 crochets tectake sont documentés et les caissons Stanley sont à ajouter séparément."
+        },
+        "claim-10": {
+          "status": "CONSERVÉ",
+          "raison": "Les fiches visent les références 704.943.00, 400855 et STST97998-1."
+        },
+        "claim-11": {
+          "status": "ABSENT"
+        },
+        "claim-12": {
+          "status": "ABSENT"
+        },
+        "claim-13": {
+          "status": "ABSENT"
+        },
+        "claim-14": {
+          "status": "ABSENT"
+        },
+        "source-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les trois fabricants fournissent les cotes et configurations citées."
+        },
+        "source-02": {
+          "status": "ABSENT"
+        },
+        "source-03": {
+          "status": "ABSENT"
+        },
+        "source-04": {
+          "status": "ABSENT"
+        },
+        "source-05": {
+          "status": "ABSENT"
+        },
+        "source-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les spécifications sont attribuées aux fiches primaires."
+        },
+        "review-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le registre relève dimensions, charge de tiroir, fixation, crochets et type de meuble."
+        },
+        "review-02": {
+          "status": "CONSERVÉ",
+          "raison": "Le calcul de 25 cm est un exemple, les cotes des modèles sont des données de fiche."
+        },
+        "review-03": {
+          "status": "CONSERVÉ",
+          "raison": "Chaque recommandation cite une fiche par référence."
+        },
+        "review-04": {
+          "status": "CONSERVÉ",
+          "raison": "L’encombrement ouvert et la hauteur utile du tiroir restent à vérifier."
+        },
+        "review-05": {
+          "status": "CONSERVÉ",
+          "raison": "La fiche IKEA limite les 15 kg à chaque tiroir."
+        },
+        "review-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les cotes utiles du tiroir et les dégagements sous traverse ne sont pas déduits des cotes hors tout."
+        },
+        "experience-01": {
+          "status": "ABSENT"
+        },
+        "experience-02": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "humanizer",
+      "status": "OK",
+      "checked": "Relit les patterns appliqués à la prose et aux titres.",
+      "corrected": "Remplace la généralité sur l’organisation par le contrôle de l’emplacement de la prise.",
+      "evidence": ".content/pages/avec-rangement.html",
+      "findings": {
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "CONSERVÉ",
+          "raison": "Tiroir, caisson, panneau et plateau gardent leur sens propre."
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "ABSENT"
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "CONSERVÉ",
+          "raison": "La casse des marques suit les références."
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "CORRIGÉ",
+          "avant": "L’organisation est un point important.",
+          "après": "Si votre prise électrique est derrière le futur panneau, repérez-la avant de placer le meuble."
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "pattern-25": {
+          "status": "ABSENT"
+        },
+        "pattern-26": {
+          "status": "ABSENT"
+        },
+        "pattern-27": {
+          "status": "ABSENT"
+        },
+        "pattern-28": {
+          "status": "ABSENT"
+        },
+        "pattern-29": {
+          "status": "ABSENT"
+        },
+        "pattern-30": {
+          "status": "ABSENT"
+        },
+        "pattern-31": {
+          "status": "ABSENT"
+        },
+        "pattern-32": {
+          "status": "ABSENT"
+        },
+        "pattern-33": {
+          "status": "ABSENT"
+        },
+        "pattern-34": {
+          "status": "CONSERVÉ",
+          "raison": "La question d’ouverture demande d’identifier ce qui reste sur le plateau."
+        },
+        "pattern-35": {
+          "status": "ABSENT"
+        },
+        "pattern-36": {
+          "status": "ABSENT"
+        },
+        "pattern-37": {
+          "status": "ABSENT"
+        },
+        "pattern-38": {
+          "status": "ABSENT"
+        },
+        "pattern-39": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "general-writing",
+      "status": "OK",
+      "checked": "Relit la consigne de dégagement avant ouverture du tiroir.",
+      "corrected": "Précise l’axe à mesurer entre le mur et la voiture.",
+      "evidence": ".content/pages/avec-rangement.html",
+      "findings": {
+        "principle-01": {
+          "status": "CONSERVÉ",
+          "raison": "Garde les termes de l’atelier comme traverse, coffret et côtes de passage."
+        },
+        "principle-02": {
+          "status": "CONSERVÉ",
+          "raison": "La mesure s’adresse à quelqu’un qui doit ouvrir un tiroir devant une voiture."
+        },
+        "principle-03": {
+          "status": "CONSERVÉ",
+          "raison": "Précise localement la consigne de mesure."
+        },
+        "principle-04": {
+          "status": "CONSERVÉ",
+          "raison": "L’ouverture part des clés, forets et machines déjà présents."
+        },
+        "principle-05": {
+          "status": "CONSERVÉ",
+          "raison": "Les données restent près du cas qu’elles permettent de décider."
+        },
+        "principle-06": {
+          "status": "CONSERVÉ",
+          "raison": "Le calcul de dégagement ne modifie aucune cote fabricant."
+        },
+        "principle-07": {
+          "status": "CONSERVÉ",
+          "raison": "La hauteur totale est distincte de celle du plan de travail."
+        },
+        "principle-08": {
+          "status": "CONSERVÉ",
+          "raison": "IKEA annonce sa charge et le lecteur mesure son espace."
+        },
+        "principle-09": {
+          "status": "CONSERVÉ",
+          "raison": "Les paragraphes détaillent l’objet à ranger et les conditions du choix."
+        },
+        "principle-10": {
+          "status": "CONSERVÉ",
+          "raison": "La consigne et l’exemple sont deux phrases distinctes."
+        },
+        "principle-11": {
+          "status": "CORRIGÉ",
+          "avant": "Prévoyez assez de place devant.",
+          "après": "Mesurez la distance entre le mur et la voiture à l’endroit où le tiroir s’ouvre."
+        },
+        "principle-12": {
+          "status": "CONSERVÉ",
+          "raison": "Conserve les dimensions du poste et l’exemple de tiroir avancé."
+        },
+        "principle-13": {
+          "status": "CONSERVÉ",
+          "raison": "Emploie mesurer, ouvrir, décrocher et glisser."
+        },
+        "principle-14": {
+          "status": "CONSERVÉ",
+          "raison": "Le déplacement du tiroir réduit l’espace qui reste devant."
+        },
+        "principle-15": {
+          "status": "CONSERVÉ",
+          "raison": "Le cas de la voiture reste concret."
+        },
+        "principle-16": {
+          "status": "CONSERVÉ",
+          "raison": "Les sections outils, formats, cotes et sources sont conservées."
+        },
+        "word-rule-01": {
+          "status": "ABSENT"
+        },
+        "word-rule-02": {
+          "status": "ABSENT"
+        },
+        "word-rule-03": {
+          "status": "ABSENT"
+        },
+        "word-rule-04": {
+          "status": "ABSENT"
+        },
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "ABSENT"
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "ABSENT"
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "ABSENT"
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-01": {
+          "status": "CONSERVÉ",
+          "raison": "La correction précise le point de relevé sans changer l’exemple."
+        },
+        "meaning-and-voice-02": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-03": {
+          "status": "CONSERVÉ",
+          "raison": "La phrase sur la hauteur libre sous les traverses reste telle quelle."
+        },
+        "meaning-and-voice-04": {
+          "status": "CONSERVÉ",
+          "raison": "La correction de mesure est limitée à une consigne."
+        },
+        "meaning-and-voice-05": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-06": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-07": {
+          "status": "CONSERVÉ",
+          "raison": "La comparaison par format reste distincte du relevé de cotes."
+        },
+        "meaning-and-voice-08": {
+          "status": "ABSENT"
+        },
+        "clarity-01": {
+          "status": "CONSERVÉ",
+          "raison": "Un choix ou une vérification suit chaque référence."
+        },
+        "clarity-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les cotes tectake sont explicitement approximatives."
+        },
+        "clarity-03": {
+          "status": "CONSERVÉ",
+          "raison": "Le lecteur mesure là où le tiroir s’ouvre."
+        },
+        "clarity-04": {
+          "status": "ABSENT"
+        },
+        "clarity-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le tiroir avance et l’opérateur conserve l’espace restant."
+        },
+        "slop-patterns-01": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-02": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-03": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-04": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-06": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-07": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-08": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-09": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-10": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-11": {
+          "status": "CONSERVÉ",
+          "raison": "Les trois chiffres de l’exemple appartiennent au même axe de passage."
+        },
+        "slop-patterns-12": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-13": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-14": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-15": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-16": {
+          "status": "CONSERVÉ",
+          "raison": "Les titres et liens de référence ont été relus après rendu."
+        },
+        "slop-patterns-17": {
+          "status": "CONSERVÉ",
+          "raison": "La description reprend les critères du texte final."
+        },
+        "slop-patterns-18": {
+          "status": "CONSERVÉ",
+          "raison": "Le dernier paragraphe donne l’option de conserver le plateau existant."
+        },
+        "slop-patterns-19": {
+          "status": "CONSERVÉ",
+          "raison": "Les titres nomment chaque choix de rangement."
+        },
+        "slop-patterns-20": {
+          "status": "CONSERVÉ",
+          "raison": "Le texte passe de la configuration aux mesures avant achat."
+        },
+        "final-read-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les cas sont distingués par les outils à ranger et le dégagement."
+        },
+        "final-read-02": {
+          "status": "CONSERVÉ",
+          "raison": "La voix reste pratique et cohérente avec l’atelier."
+        },
+        "final-read-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les consignes ont été relues en suivant les gestes du lecteur."
+        },
+        "final-read-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le HTML source et la revue contiennent le texte et les changements."
+        },
+        "final-read-05": {
+          "status": "ABSENT"
+        },
+        "final-read-06": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "anti-ai-slop",
+      "status": "OK",
+      "checked": "Recherche les verdicts universels et les conseils interchangeables.",
+      "corrected": "Conditionne le panneau aux outils repris souvent et à la place au-dessus du plateau.",
+      "evidence": ".content/pages/avec-rangement.html",
+      "findings": {
+        "review-rule-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le constat vise une recommandation universelle, sans déduction sur l’origine du texte."
+        },
+        "review-rule-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les intertitres repèrent les trois types de rangement."
+        },
+        "review-rule-03": {
+          "status": "CONSERVÉ",
+          "raison": "La priorité est l’accès aux outils utilisés le plus souvent."
+        },
+        "review-rule-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le constat pointe le verdict initial sur tous les ateliers."
+        },
+        "review-rule-05": {
+          "status": "CONSERVÉ",
+          "raison": "La correction donne une condition liée au panneau et au plateau."
+        },
+        "review-rule-06": {
+          "status": "CONSERVÉ",
+          "raison": "Conserve le français, les preuves et les limites du format."
+        },
+        "workflow-check-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le lecteur doit libérer le plateau et accéder aux outils rangés."
+        },
+        "workflow-check-02": {
+          "status": "CONSERVÉ",
+          "raison": "Comparatif conditionnel de postes fixes."
+        },
+        "workflow-check-03": {
+          "status": "CONSERVÉ",
+          "raison": "Vérifie que chaque configuration débouche sur une mesure ou un arbitrage."
+        },
+        "workflow-check-04": {
+          "status": "CONSERVÉ",
+          "raison": "Contrôle la prose et la progression par outils et modes d’accès."
+        },
+        "workflow-check-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le verdict universel aurait masqué le besoin de mesurer le dégagement."
+        },
+        "workflow-check-06": {
+          "status": "CONSERVÉ",
+          "raison": "Remplace la recommandation globale par une condition d’usage."
+        },
+        "workflow-check-07": {
+          "status": "CONSERVÉ",
+          "raison": "Le comparatif est accompagné de la revue et du brief."
+        },
+        "signal-01": {
+          "status": "ABSENT"
+        },
+        "signal-02": {
+          "status": "ABSENT"
+        },
+        "signal-03": {
+          "status": "ABSENT"
+        },
+        "signal-04": {
+          "status": "ABSENT"
+        },
+        "signal-05": {
+          "status": "CORRIGÉ",
+          "avant": "Ce format est la solution idéale pour tous les ateliers.",
+          "après": "Examinez ce format si vos outils les plus utilisés peuvent rester suspendus sans gêner le travail sur le plateau."
+        },
+        "signal-06": {
+          "status": "ABSENT"
+        },
+        "signal-07": {
+          "status": "ABSENT"
+        },
+        "signal-08": {
+          "status": "ABSENT"
+        },
+        "signal-09": {
+          "status": "ABSENT"
+        },
+        "signal-10": {
+          "status": "ABSENT"
+        },
+        "signal-11": {
+          "status": "ABSENT"
+        },
+        "signal-12": {
+          "status": "ABSENT"
+        },
+        "signal-13": {
+          "status": "ABSENT"
+        },
+        "signal-14": {
+          "status": "ABSENT"
+        },
+        "signal-15": {
+          "status": "ABSENT"
+        },
+        "signal-16": {
+          "status": "ABSENT"
+        },
+        "signal-17": {
+          "status": "ABSENT"
+        },
+        "signal-18": {
+          "status": "ABSENT"
+        },
+        "signal-19": {
+          "status": "ABSENT"
+        },
+        "signal-20": {
+          "status": "ABSENT"
+        },
+        "signal-21": {
+          "status": "ABSENT"
+        },
+        "signal-22": {
+          "status": "ABSENT"
+        },
+        "signal-23": {
+          "status": "ABSENT"
+        },
+        "signal-24": {
+          "status": "ABSENT"
+        },
+        "signal-25": {
+          "status": "ABSENT"
+        },
+        "signal-26": {
+          "status": "ABSENT"
+        },
+        "signal-27": {
+          "status": "ABSENT"
+        },
+        "signal-28": {
+          "status": "ABSENT"
+        },
+        "signal-29": {
+          "status": "ABSENT"
+        },
+        "signal-30": {
+          "status": "ABSENT"
+        },
+        "signal-31": {
+          "status": "ABSENT"
+        },
+        "signal-32": {
+          "status": "ABSENT"
+        },
+        "signal-33": {
+          "status": "ABSENT"
+        },
+        "signal-34": {
+          "status": "ABSENT"
+        },
+        "signal-35": {
+          "status": "ABSENT"
+        },
+        "signal-36": {
+          "status": "ABSENT"
+        },
+        "signal-37": {
+          "status": "ABSENT"
+        },
+        "signal-38": {
+          "status": "ABSENT"
+        },
+        "signal-39": {
+          "status": "ABSENT"
+        },
+        "signal-40": {
+          "status": "ABSENT"
+        },
+        "signal-41": {
+          "status": "ABSENT"
+        },
+        "signal-42": {
+          "status": "ABSENT"
+        },
+        "signal-43": {
+          "status": "ABSENT"
+        },
+        "signal-44": {
+          "status": "ABSENT"
+        },
+        "signal-45": {
+          "status": "ABSENT"
+        },
+        "signal-46": {
+          "status": "ABSENT"
+        },
+        "signal-47": {
+          "status": "ABSENT"
+        },
+        "signal-48": {
+          "status": "ABSENT"
+        },
+        "signal-49": {
+          "status": "ABSENT"
+        },
+        "signal-50": {
+          "status": "ABSENT"
+        },
+        "signal-51": {
+          "status": "ABSENT"
+        },
+        "signal-52": {
+          "status": "ABSENT"
+        },
+        "signal-53": {
+          "status": "ABSENT"
+        },
+        "signal-54": {
+          "status": "CONSERVÉ",
+          "raison": "Les intertitres facilitent l’accès au modèle concerné."
+        },
+        "signal-55": {
+          "status": "ABSENT"
+        },
+        "signal-56": {
+          "status": "CONSERVÉ",
+          "raison": "Les termes courants désignent précisément les espaces à mesurer."
+        },
+        "signal-57": {
+          "status": "ABSENT"
+        },
+        "signal-58": {
+          "status": "ABSENT"
+        },
+        "signal-59": {
+          "status": "ABSENT"
+        },
+        "signal-60": {
+          "status": "ABSENT"
+        },
+        "signal-61": {
+          "status": "ABSENT"
+        },
+        "signal-62": {
+          "status": "ABSENT"
+        },
+        "remediation-01": {
+          "status": "CONSERVÉ",
+          "raison": "La place de 25 cm devant le tiroir rend concret le dégagement."
+        },
+        "remediation-02": {
+          "status": "ABSENT"
+        },
+        "remediation-03": {
+          "status": "CONSERVÉ",
+          "raison": "La fréquence de reprise des outils décide s’ils vont au mur ou sous le plateau."
+        },
+        "remediation-04": {
+          "status": "CONSERVÉ",
+          "raison": "Les trois situations décrivent des contraintes différentes."
+        },
+        "remediation-05": {
+          "status": "ABSENT"
+        },
+        "remediation-06": {
+          "status": "ABSENT"
+        },
+        "remediation-07": {
+          "status": "CONSERVÉ",
+          "raison": "Objets à ranger, configuration, mesures, puis coût."
+        },
+        "remediation-08": {
+          "status": "ABSENT"
+        },
+        "remediation-09": {
+          "status": "ABSENT"
+        },
+        "remediation-10": {
+          "status": "ABSENT"
+        },
+        "remediation-11": {
+          "status": "CONSERVÉ",
+          "raison": "La charge du BROR est limitée à chaque tiroir."
+        },
+        "remediation-12": {
+          "status": "CONSERVÉ",
+          "raison": "Les trois fiches sont identifiées par référence dans le brief."
+        },
+        "remediation-13": {
+          "status": "CONSERVÉ",
+          "raison": "La cote intérieure reste à relever sur le tiroir tectake."
+        },
+        "remediation-14": {
+          "status": "ABSENT"
+        },
+        "remediation-15": {
+          "status": "CONSERVÉ",
+          "raison": "La mesure du véhicule au mur permet de tester le scénario illustré."
+        },
+        "remediation-16": {
+          "status": "ABSENT"
+        },
+        "remediation-17": {
+          "status": "ABSENT"
+        },
+        "remediation-18": {
+          "status": "ABSENT"
+        },
+        "remediation-19": {
+          "status": "ABSENT"
+        },
+        "remediation-20": {
+          "status": "ABSENT"
+        },
+        "remediation-21": {
+          "status": "ABSENT"
+        },
+        "remediation-22": {
+          "status": "ABSENT"
+        },
+        "remediation-23": {
+          "status": "ABSENT"
+        },
+        "remediation-24": {
+          "status": "CONSERVÉ",
+          "raison": "L’article est organisé selon l’accès au rangement."
+        },
+        "remediation-25": {
+          "status": "ABSENT"
+        },
+        "remediation-26": {
+          "status": "CONSERVÉ",
+          "raison": "Les sections nomment les choix et mesures."
+        },
+        "remediation-27": {
+          "status": "ABSENT"
+        },
+        "remediation-28": {
+          "status": "CONSERVÉ",
+          "raison": "Le véhicule et l’ouverture du tiroir donnent un exemple calculable."
+        },
+        "remediation-29": {
+          "status": "ABSENT"
+        },
+        "remediation-30": {
+          "status": "CONSERVÉ",
+          "raison": "Le vocabulaire des établis avec rangement est repris directement."
+        },
+        "remediation-31": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "seo-onpage",
+      "status": "OK",
+      "checked": "Vérifie title, description, H1 et liens internes.",
+      "corrected": "Lie les établis pliants, les coffres de servante et la méthodologie.",
+      "evidence": "etablis-atelier/avec-rangement/index.html"
+    },
+    {
+      "name": "seo-technical",
+      "status": "OK",
+      "checked": "Rendu à jour, canonical et hreflang auto-référents.",
+      "corrected": "Garde noindex,follow et un seul H1.",
+      "evidence": "etablis-atelier/avec-rangement/index.html"
+    },
+    {
+      "name": "editorial-qa",
+      "status": "OK",
+      "checked": "Vérifie les preuves et le chemin de décision sans lien commercial.",
+      "corrected": "Le choix reste distinct de celui d’un établi pliant ou d’un panneau indépendant.",
+      "evidence": ".content/reviews/avec-rangement.md"
+    },
+    {
+      "name": "PUBLISH_REVIEW",
+      "status": "OK",
+      "checked": "Relit les conclusions sur les sources et le rendu généré.",
+      "corrected": "Le comparatif documentaire est prêt pour validation humaine.",
+      "evidence": ".content/reviews/avec-rangement.md",
+      "result": "PASS — READY_FOR_HUMAN_VALIDATION",
+      "rendered_html": "etablis-atelier/avec-rangement/index.html",
+      "rendered_sha256": "1477cb887b2e2391c470bde0c7f8ad2e726af9fbf51150854e7c50c38d882311"
+    }
+  ]
+}
