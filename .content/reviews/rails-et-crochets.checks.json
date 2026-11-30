@@ -1,0 +1,19 @@
+{
+  "url": "/rangement-mural/rails-et-crochets/",
+  "sha256": "87413c0738eee95d72bb99aa42c839b0816147278edf1ffac2403c189d31ddb5",
+  "workflow": "comparison-content-workflow",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "SERP de kits, rails et crochets individuels Angle rail de garage et accès individuel",
+    "preuves": "Vérifie diamètres, charges et pièces incluses Écarte la charge Mottez en l’absence de conditions de montage",
+    "brief_et_plan": "Intention et critères posés avant la rédaction Distingue rails, panneaux et bacs",
+    "redaction": "Ouvre sur le point de prise du manche Ajoute un contrôle en situation réelle",
+    "fact-check": "Relit les charges dans les fiches Attribue 25 kg au rail Toolflex et 5 kg à la pince",
+    "humanizer": "Relit les formulations générales Remplace la généralité par le comptage des supports utilisables",
+    "general-writing": "Relit les consignes de mesure Précise le point saillant et le mouvement de retrait",
+    "anti-ai-slop": "Relit le verdict Gardena Précise le cas de deux types d’appui sur une rangée",
+    "maillage": "Titre, méta et H1 vérifiés Relie panneaux, établis et méthodologie",
+    "seo-et-qa": "Rendu canonique et hreflang vérifiés Garde noindex,follow",
+    "revue-finale": "Relit les sources et le rendu Prêt pour validation humaine"
+  }
+}
