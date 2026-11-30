@@ -1,0 +1,124 @@
+{
+  "workflow": "comparison-content-workflow",
+  "type": "USAGE",
+  "context": {
+    "usage-context": true
+  },
+  "steps": [
+    {
+      "name": "seo-keyword",
+      "status": "OK",
+      "checked": "SERP française à intention d’achat et de comparaison. Le choix du meuble commence après la décision d’acheter vide. GSC et volumes indisponibles.",
+      "corrected": "Ciblage confirmé sur la comparaison de modèles vendus vides.",
+      "evidence": "SERP française et brief"
+    },
+    {
+      "name": "jobs-to-be-done",
+      "status": "OK",
+      "checked": "Ranger l’outillage déjà possédé et pouvoir ouvrir le tiroir une fois rangé.",
+      "corrected": "Transforme le besoin en fond, hauteur libre, course et charge du tiroir.",
+      "evidence": "Exemples des deux coffrets dans le HTML"
+    },
+    {
+      "name": "evidence-based-reviews",
+      "status": "OK",
+      "checked": "Notices et fiches des trois références, avec le distributeur Facom pour confirmer la variante vendue vide. Dimensions et inconnues détaillées dans le brief.",
+      "corrected": "Présente la comparaison comme documentaire et chaque verdict comme une présélection.",
+      "evidence": "Registre dans le brief"
+    },
+    {
+      "name": "evidence-register",
+      "status": "OK",
+      "checked": "Trois variantes identifiées et données rapprochées des fiches officielles.",
+      "corrected": "Écarte les mesures divergentes sur roues Arebos et hauteur hors tout Einhell.",
+      "evidence": "Registre dans le brief"
+    },
+    {
+      "name": "affiliate-value",
+      "status": "OK",
+      "checked": "Utilité sans lien marchand et coût de l’aménagement réellement nécessaire.",
+      "corrected": "Comparaison des devis livrés avec les seuls inserts à remplacer.",
+      "evidence": "Corps de la page, avant Sources des cotes"
+    },
+    {
+      "name": "comparison-decision",
+      "status": "OK",
+      "checked": "Différencie outils plats, coffret haut et fonds profonds.",
+      "corrected": "Présélection conditionnelle, avec dimensions à demander par modèle.",
+      "evidence": "Tableau et cas pratiques"
+    },
+    {
+      "name": "brief",
+      "status": "OK",
+      "checked": "Plan construit autour du jeu d’outils existant, avec deux exemples de coffrets qui changent la présélection.",
+      "corrected": "Centres de décision et exclusions établis avant rédaction.",
+      "evidence": ".content/briefs/vides.md"
+    },
+    {
+      "name": "writing",
+      "status": "OK",
+      "checked": "Tableau de présélection puis application aux formats 350 × 320 × 45 mm et 400 × 250 × 140 mm. Les mesures au passage du meuble restent à vérifier.",
+      "corrected": "Utilise une grille de cotes et des exemples calculés.",
+      "evidence": ".content/pages/vides.html"
+    },
+    {
+      "name": "fact-check",
+      "status": "OK",
+      "checked": "Sur la Facom, 569 − 350 = 219 mm et 421 − 320 = 101 mm. La charge Einhell est totale. Ni dimensions au sol déduites de l’emballage ni prix annoncés.",
+      "corrected": "Précise hauteur annoncée contre hauteur libre au passage et retire toute comparaison des charges agrégées.",
+      "evidence": "Sources et calculs consignés"
+    },
+    {
+      "name": "humanizer",
+      "status": "OK",
+      "checked": "Ouverture sur le coffret qui bloque le tiroir. Remplace la formule abstraite sur la polyvalence par le geste concret de prélever des outils avec l’ouverture individuelle.",
+      "corrected": "Le cas du coffret donne une conséquence concrète avant les caractéristiques.",
+      "evidence": ".content/pages/vides.html"
+    },
+    {
+      "name": "general-writing",
+      "status": "OK",
+      "checked": "Le tableau distingue le fond et la hauteur. Chaque exemple décrit d’abord ce qui élimine le produit, puis la mesure qui manque.",
+      "corrected": "Sépare compatibilité au fond et vérification de fermeture.",
+      "evidence": "Tableau et paragraphes des cas pratiques"
+    },
+    {
+      "name": "anti-ai-slop",
+      "status": "OK",
+      "checked": "Écarte les trois fiches symétriques et le podium. Deux exemples produisent des arbitrages différents : profondeur du module, puis hauteur du coffret.",
+      "corrected": "Supprime le verdict répété et construit des exemples aux résultats différents.",
+      "evidence": "Rapport, contrôle du cluster"
+    },
+    {
+      "name": "seo-onpage",
+      "status": "OK",
+      "checked": "Title/H1, meta, URL et ancres propres au comparatif.",
+      "corrected": "Ancres contextuelles vers le guide modules et le comparatif compactes. Liens de rubrique vers le hub servantes et la comparaison vide ou équipée.",
+      "evidence": "HTML généré"
+    },
+    {
+      "name": "seo-technical",
+      "status": "OK",
+      "checked": "Titre et H1 explicites, meta-description spécifique, canonique, hreflang fr-FR et noindex,follow vérifiés au rendu. Image NOT_NEEDED : le tableau et les exemples portent la décision.",
+      "corrected": "Conserve la canonique, le hreflang et l’état de préproduction.",
+      "evidence": "build_atelier.py --check et validate_hreflang.py"
+    },
+    {
+      "name": "editorial-qa",
+      "status": "OK",
+      "checked": "Valeur hors affiliation, limites d’usage, tableau avec caption et en-têtes associés, image NOT_NEEDED.",
+      "corrected": "Confirme la distinction entre présélection et compatibilité réelle.",
+      "evidence": "HTML généré et rapport"
+    },
+    {
+      "name": "PUBLISH_REVIEW",
+      "status": "OK",
+      "checked": "Arbitrages conditionnels rattachés aux cotes. La page reste utile sans lien marchand. Aucun essai physique, prix, stock ni ASIN annoncé.",
+      "corrected": "Aucun blocage pour la validation humaine. Pas de modification de l’état d’indexation.",
+      "evidence": "Rapport, registre de preuves et HTML généré",
+      "result": "PASS — READY_FOR_HUMAN_VALIDATION",
+      "rendered_html": "servantes-atelier/vides/index.html",
+      "rendered_sha256": "55a2a52f5413a214b6e0144e7a2d27bd409e04fcf63487f3c830ed68a3b4188d"
+    }
+  ]
+}
