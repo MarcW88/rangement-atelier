@@ -1,8 +1,8 @@
-# Direction visuelle — bloc-notes-numeriques.fr
+# Direction visuelle — rangement-atelier.fr
 
 ## Positionnement
 
-Le site doit ressembler à un média éditorial spécialisé dans le papier numérique : calme, précis, utile et légèrement premium.
+Le site doit ressembler à un média éditorial spécialisé dans le rangement d’atelier : calme, précis, utile et légèrement premium.
 
 Il ne doit pas ressembler à :
 
@@ -14,13 +14,13 @@ Il ne doit pas ressembler à :
 
 ## Public et objectif
 
-Le lecteur cherche à choisir un bloc-notes numérique adapté à un usage concret : travail, études, réunions, annotation de PDF, lecture ou dessin.
+Le lecteur cherche à ranger ses outils avec la place disponible dans son garage ou son atelier. Il veut vérifier l’encombrement réel, l’accès aux tiroirs et les outils qu’il peut conserver.
 
 L’interface doit l’aider à comprendre les compromis entre les produits avant de l’envoyer vers un marchand.
 
 ## Principes visuels
 
-- Direction éditoriale inspirée du papier, de l’écriture et de l’encre électronique.
+- Direction éditoriale inspirée de la précision des fiches et schémas d’atelier.
 - Mise en page lisible, avec une densité d’information maîtrisée.
 - Hiérarchie typographique nette et rythme moins mécanique qu’une succession de cartes.
 - Espaces blancs généreux, sans vider artificiellement les pages.

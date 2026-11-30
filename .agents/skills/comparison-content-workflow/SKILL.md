@@ -1,8 +1,7 @@
 ---
 name: comparison-content-workflow
-description: Workflow unique de création et de réécriture des pages /comparatifs/ de bloc-notes-numeriques.fr. Orchestre principalement des skills GitHub externes pour l'intention, l'audit, la preuve, le brief, la rédaction, l'on-page et l'édition. La logique custom est limitée à la décision comparative et au contrôle du cluster.
+description: Workflow unique de création et de réécriture des pages /comparatifs/ du site défini dans site-profile.md. Orchestre principalement des skills GitHub externes pour l'intention, l'audit, la preuve, le brief, la rédaction, l'on-page et l'édition. La logique custom est limitée à la décision comparative et au contrôle du cluster.
 metadata:
-  adapted_for: bloc-notes-numeriques.fr
   orchestration_target: ">=80% existing GitHub skills"
   custom_scope: "orchestration + comparison decision logic"
 ---
@@ -31,8 +30,8 @@ Lire également selon pertinence :
 
 - page actuelle ;
 - comparatifs voisins ;
-- `comparison-workflow.config.yaml` ;
-- données `.content/comparisons/` existantes ;
+- le champ `config` de la rubrique dans `editorial-execution.json` ;
+- données dans le dossier `data_dir` de la rubrique défini dans `editorial-execution.json` existantes ;
 - GSC / sémantique / historique ;
 - pages marques, usages et guides utiles ;
 - sources actuelles nécessaires.
@@ -57,7 +56,7 @@ Le SERP et les données disponibles priment sur une intuition de template.
 
 ## 2.2 `jobs-to-be-done` — Wondel.ai, lorsque pertinent
 
-Pour les pages liées à un contexte réel (`étudiant`, `professionnel`, PDF, mobilité, etc.), traduire le besoin en contraintes et critères de décision.
+Pour les pages liées à un contexte réel, traduire le besoin en contraintes et critères de décision. Consulter la section « Exemples de référence » de `site-profile.md`.
 
 Ne pas inventer de motivations utilisateur non documentées.
 
@@ -229,7 +228,7 @@ Vérifier notamment :
 - « avantages / limites / pour qui » cloné ;
 - conclusion qui répète le classement ;
 - structure identique à un autre comparatif ;
-- généralités applicables à n'importe quelle tablette E Ink.
+- généralités applicables à n’importe quel produit de la catégorie.
 
 ## 5.5 `seo-onpage` — Rampstack
 
@@ -247,7 +246,7 @@ Dernière QA générique : intention, valeur, factualité, naturel et utilité s
 
 # 6. Persistance
 
-`.content/comparisons/<slug>.json` est un support méthodologique, **pas un formulaire obligatoire**.
+`<slug>.json` dans le dossier `data_dir` de la rubrique défini dans `editorial-execution.json` est un support méthodologique, **pas un formulaire obligatoire**.
 
 Conserver seulement les champs réellement utilisés, par exemple :
 

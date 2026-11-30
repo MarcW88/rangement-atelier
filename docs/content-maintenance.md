@@ -1,6 +1,6 @@
 # Maintenance mensuelle depuis le chat
 
-Commande utilisateur : **« Lance la maintenance mensuelle de bloc-notes-numerique »**.
+Commande utilisateur : **« Lance la maintenance mensuelle de rangement-atelier »**.
 
 Sans API IA ni service supplémentaire : Actions prépare une file ; l'agent du chat exécute les skills du dépôt. Une Action verte signifie seulement « dossier préparé », jamais « contenu audité ». Pas de cron : lancement à la demande.
 

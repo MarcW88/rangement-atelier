@@ -1,8 +1,7 @@
 ---
 name: usage-analysis-workflow
-description: Workflow unique d'analyse des pages /usages/ de bloc-notes-numeriques.fr. Audite une page ou le cluster, vérifie JTBD, rôle éditorial, cannibalisation avec comparatifs/guides, preuves, valeur affiliée, AI-slop et SEO, puis décide KEEP, LIGHT_UPDATE, DEEP_REWRITE, MERGE ou NOINDEX. En mode PUBLISH_REVIEW, sert de gate final avant validation humaine.
+description: Workflow unique d'analyse des pages /usages/ du site défini dans site-profile.md. Audite une page ou le cluster, vérifie JTBD, rôle éditorial, cannibalisation avec comparatifs/guides, preuves, valeur affiliée, AI-slop et SEO, puis décide KEEP, LIGHT_UPDATE, DEEP_REWRITE, MERGE ou NOINDEX. En mode PUBLISH_REVIEW, sert de gate final avant validation humaine.
 metadata:
-  adapted_for: bloc-notes-numeriques.fr
   orchestration_target: ">=80% existing skills"
 ---
 
@@ -68,8 +67,8 @@ Un PASS n'autorise jamais l'indexation ou le merge automatiquement.
 Lire avant l'analyse :
 
 - `AGENTS.md` et, si nécessaire, `DESIGN.md` ;
-- `usage-workflow.config.yaml` ;
-- la page cible et son fichier `.content/usages/<slug>.json` lorsqu'il existe ;
+- le champ `config` de la rubrique dans `editorial-execution.json` ;
+- la page cible et son fichier `<slug>.json` dans le dossier `data_dir` de la rubrique défini dans `editorial-execution.json` lorsqu'il existe ;
 - les pages `/usages/` proches ;
 - les comparatifs, guides et pages marques qui répondent à des sous-questions voisines ;
 - les données historiques disponibles : analyse sémantique, GSC, logs ou autres signaux pertinents ;
@@ -175,11 +174,11 @@ Vérifier :
 - progrès recherché ;
 - frictions qui changent réellement selon le job ;
 - critères dérivés de ces frictions ;
-- alternatives raisonnables au bloc-notes E Ink ;
+- alternatives raisonnables, notamment celles indiquées dans la section « Alternatives hors thématique » de `site-profile.md` ;
 - contre-indications ;
 - prochaine décision logique.
 
-Une page n'est pas justifiée uniquement parce qu'un mot-clé combine `bloc-notes numérique + étudiant/professionnel/dessin/etc.`.
+Une page n’est pas justifiée uniquement parce qu’un mot-clé combine une catégorie du site et un public ou un usage.
 
 ### Signaux d'échec
 
@@ -187,7 +186,7 @@ Une page n'est pas justifiée uniquement parce qu'un mot-clé combine `bloc-note
 - même raisonnement applicable à toutes les pages usage ;
 - critères dérivés des specs disponibles plutôt que du job ;
 - page utile uniquement comme liste de produits ;
-- absence de cas où le bloc-notes numérique est un mauvais choix.
+- absence de cas où la solution couverte par le site est un mauvais choix.
 
 ---
 
@@ -209,8 +208,7 @@ Une page usage peut citer des familles ou des exemples, mais elle ne doit pas cr
 
 Exemples à contrôler explicitement :
 
-- `/usages/prise-de-notes-etudiant/` vs `/comparatifs/bloc-notes-numerique-etudiant/` ;
-- `/usages/prise-de-notes-professionnelle/` vs `/comparatifs/bloc-notes-numerique-professionnel/`.
+- comparer les couples usage et comparatif donnés dans la section « Frontières éditoriales » de `site-profile.md`.
 
 ## `/usages/` vs `/guides/`
 
@@ -218,7 +216,7 @@ La page usage doit rester centrée sur le **job complet**. Une sous-question tec
 
 Exemple à contrôler explicitement :
 
-- `/usages/annotation-pdf/` vs `/guides/annoter-pdf-tablette-e-ink/`.
+- comparer les couples usage et guide donnés dans la section « Frontières éditoriales » de `site-profile.md`.
 
 ### Test pratique
 
@@ -344,7 +342,7 @@ Exécuter uniquement sur une version considérée terminée.
 Exécuter :
 
 ```bash
-python3 validate_usage_workflow.py
+Exécuter le `validate_command` de la rubrique dans `editorial-execution.json`
 ```
 
 Le PASS machine est un plancher structurel, jamais une validation JTBD ou éditoriale.
@@ -357,7 +355,7 @@ Réexécuter au minimum :
 - job et circonstances réellement visibles ;
 - critères reliés aux frictions du job ;
 - hypothèses utilisateur signalées comme telles ;
-- alternatives hors E Ink considérées lorsqu'elles sont pertinentes ;
+- alternatives de la section « Alternatives hors thématique » de `site-profile.md` considérées lorsqu’elles sont pertinentes ;
 - contre-indications honnêtes ;
 - absence de ranking produit déguisé ;
 - séparation claire avec comparatifs et guides ;

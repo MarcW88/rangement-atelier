@@ -26,4 +26,4 @@ La page d’accueil présente le premier périmètre du site, les servantes pour
 
 ## Structure revue après comparaison des sites de référence
 
-Les accueils bloc-notes-numerique, aspirateurs-chantier et stations-electriques-portables présentent le sujet, organisent les entrées par besoin, rapprochent quelques références, approfondissent un arbitrage propre au domaine, relient les guides et expliquent la méthode. L’accueil Atelier reprend cette profondeur de navigation. Le garage partagé, le tiroir ouvert et la réutilisation des modules déterminent l’ordre et le contenu des sections.
+L’accueil oriente vers les choix de rangement d’Atelier : place disponible, outils à ranger et coût de la configuration.

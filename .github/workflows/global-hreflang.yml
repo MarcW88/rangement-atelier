@@ -33,12 +33,20 @@ jobs:
         run: python apply_hreflang.py
       - name: Validate hreflang
         run: python validate_hreflang.py
+      - uses: actions/checkout@v5
+        with:
+          repository: MarcW88/site-agents
+          ref: refs/tags/v1.5.0
+          path: .site-agents-checker
+          persist-credentials: false
+
       - name: Commit normalized head tags
         run: |
           if git diff --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          find . -name index.html -not -path './.git/*' -print0 | xargs -0 git add --
+          git add -u -- '*.html'
           git commit -m "seo: add self-referencing fr-FR hreflang sitewide"
           git pull --rebase origin main
+          python3 .site-agents-checker/scripts/check-execution.py --post-merge --base "$(git rev-parse FETCH_HEAD)" --summary "$GITHUB_STEP_SUMMARY"
           git push origin HEAD:main
