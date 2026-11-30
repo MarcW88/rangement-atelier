@@ -4,9 +4,9 @@
 | /equipements/ | HUB | — | — | render_command du site | HUB | Hub des familles d’équipements, dont les URL se trouvent à la racine |
 | /servantes-atelier/ | HUB | — | — | render_command du site | HUB | — |
 | /servantes-atelier/compactes/ | comparison | comparison-analysis-workflow | comparison-content-workflow | AUDIT puis contenu | FAIT | — |
-| /servantes-atelier/vides-ou-equipees/ | — | — | — | AUDIT puis contenu | DOUBLON | slug apparenté avec /servantes-atelier/vides/ ; slug apparenté avec /servantes-atelier/equipees/ |
-| /servantes-atelier/vides/ | — | — | — | création | DOUBLON | slug apparenté avec /servantes-atelier/vides-ou-equipees/ |
-| /servantes-atelier/equipees/ | — | — | — | création | DOUBLON | slug apparenté avec /servantes-atelier/vides-ou-equipees/ |
+| /servantes-atelier/vides-ou-equipees/ | comparison | comparison-analysis-workflow | comparison-content-workflow | AUDIT puis contenu | FAIT | Aider à choisir entre une servante vide et une servante équipée. |
+| /servantes-atelier/vides/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | Comparer les modèles vendus vides. |
+| /servantes-atelier/equipees/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | Comparer les modèles vendus avec leurs outils. |
 | /coffres-outils/ | HUB | — | — | render_command du site | HUB | — |
 | /coffres-outils/coffres-de-servante/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
 | /coffres-outils/caisses-empilables/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
@@ -25,12 +25,7 @@
 | /organisation-tiroirs/modules-outils/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
 | /organisation-tiroirs/mousses-a-decouper/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
 | /organisation-tiroirs/separateurs/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
-| /comparatifs/ | HUB | — | — | render_command du site | HUB | — |
-| /comparatifs/servante-atelier-vide/ | — | — | — | création | DOUBLON | Intention d’achat proche de /servantes-atelier/vides/. Choisir l’URL principale ou définir deux périmètres distincts. |
-| /comparatifs/servante-atelier-equipee/ | — | — | — | création | DOUBLON | Intention d’achat proche de /servantes-atelier/equipees/. Choisir l’URL principale ou définir deux périmètres distincts. |
-| /comparatifs/coffres-outils-empilables/ | — | — | — | création | DOUBLON | Intention d’achat proche de /coffres-outils/caisses-empilables/. Choisir l’URL principale ou définir deux périmètres distincts. |
-| /comparatifs/etabli-pliant/ | — | — | — | création | DOUBLON | Intention d’achat proche de /etablis-atelier/pliants/. Choisir l’URL principale ou définir deux périmètres distincts. |
-| /comparatifs/panneau-perfore-atelier/ | — | — | — | création | DOUBLON | Intention d’achat proche de /rangement-mural/panneaux-perfores/. Choisir l’URL principale ou définir deux périmètres distincts. |
+| /comparatifs/ | HUB | — | — | render_command du site | HUB | Oriente vers les comparatifs publiés dans les pages familles. |
 | /usages/ | HUB | — | — | render_command du site | HUB | — |
 | /usages/petit-garage/ | usage | usage-analysis-workflow | usage-content-workflow | création | À FAIRE | — |
 | /usages/atelier-mecanique-auto/ | usage | usage-analysis-workflow | usage-content-workflow | création | À FAIRE | — |
@@ -48,7 +43,7 @@
 | /guides/organiser-tiroirs-servante/ | guide | guide-analysis-workflow | guide-content-workflow | création | À FAIRE | — |
 | /guides/amenager-petit-garage/ | guide | guide-analysis-workflow | guide-content-workflow | création | À FAIRE | — |
 | /guides/choisir-hauteur-etabli/ | guide | guide-analysis-workflow | guide-content-workflow | création | À FAIRE | — |
-| /boutique/ | — | — | — | création | À TRANCHER | Catalogue filtrable. Aucun workflow catalogue dans page-types.json. |
-| /bons-plans/ | deal | deal-analysis-workflow | deal-content-workflow | création | À FAIRE | À lancer après la mise en service de la boutique. |
+| /boutique/ | — | — | — | — | REPORTÉ | Chantier dédié au catalogue filtrable. |
+| /bons-plans/ | deal | deal-analysis-workflow | deal-content-workflow | création | REPORTÉ | À lancer après la mise en service de la boutique. |
 | /methodologie/ | trust | — | trust-content-workflow | AUDIT puis contenu | FAIT | — |
 | /transparence-affiliation/ | trust | — | trust-content-workflow | AUDIT puis contenu | FAIT | — |
