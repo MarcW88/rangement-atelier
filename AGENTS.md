@@ -4,6 +4,8 @@ Les pages Atelier sont produites par scripts/build_atelier.py. Modifier ses sour
 
 Lire site-profile.md avant toute tâche éditoriale.
 
+Pour toute arborescence ou liste de pages, utiliser .agents/skills/arborescence-router/SKILL.md.
+
 Ce dépôt contient le site éditorial et d’affiliation rangement-atelier.fr.
 
 ## Périmètre du site
