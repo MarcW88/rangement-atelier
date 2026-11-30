@@ -33,7 +33,17 @@
   "comparison": {
     "active": true,
     "paths": [
-      "servantes-atelier/*/index.html"
+      "servantes-atelier/*/index.html",
+      "coffres-outils/coffres-de-servante/index.html",
+      "coffres-outils/caisses-empilables/index.html",
+      "coffres-outils/caisses-a-roulettes/index.html",
+      "etablis-atelier/pliants/index.html",
+      "etablis-atelier/avec-rangement/index.html",
+      "rangement-mural/panneaux-perfores/index.html",
+      "rangement-mural/rails-et-crochets/index.html",
+      "rangement-mural/bacs-muraux/index.html",
+      "armoires-atelier/metalliques/index.html",
+      "armoires-atelier/murales/index.html"
     ],
     "source_paths": [
       ".content/pages/compactes.html",
