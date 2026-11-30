@@ -57,7 +57,8 @@
       ".content/pages/caisses-empilables.html",
       ".content/pages/caisses-a-roulettes.html",
       ".content/pages/pliants.html",
-      ".content/pages/avec-rangement.html"
+      ".content/pages/avec-rangement.html",
+      ".content/pages/panneaux-perfores.html"
     ],
     "source_of_truth": "generator",
     "render_command": "python scripts/build_atelier.py",

@@ -156,5 +156,15 @@
       "/methodologie/"
     ],
     "article": "avec-rangement"
+  },
+  "/rangement-mural/panneaux-perfores/": {
+    "section": "comparison",
+    "title": "Panneaux perforés d’atelier : IKEA, wolfcraft et Facom",
+    "summary": "Comparez trois panneaux porte-outils selon la place au mur, la compatibilité des crochets et les charges annoncées.",
+    "links": [
+      "/etablis-atelier/avec-rangement/",
+      "/methodologie/"
+    ],
+    "article": "panneaux-perfores"
   }
 }
