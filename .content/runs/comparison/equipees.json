@@ -1,0 +1,124 @@
+{
+  "workflow": "comparison-content-workflow",
+  "type": "USAGE",
+  "context": {
+    "usage-context": true
+  },
+  "steps": [
+    {
+      "name": "seo-keyword",
+      "status": "OK",
+      "checked": "SERP d’achat avec fiches marchandes et comparatifs. Périmètre limité au choix d’un lot équipé. Aucun chiffre GSC ou volume revendiqué.",
+      "corrected": "Cible le choix du lot équipé et ses déclinaisons d’achat.",
+      "evidence": "SERP et brief"
+    },
+    {
+      "name": "jobs-to-be-done",
+      "status": "OK",
+      "checked": "Partir des premières tâches, de l’outillage possédé et des dépendances pneumatiques.",
+      "corrected": "Traduit le besoin en liste de tailles et achats à budgéter.",
+      "evidence": "Grille des travaux et devis"
+    },
+    {
+      "name": "evidence-based-reviews",
+      "status": "OK",
+      "checked": "Références exactes vérifiées. Catalogue Scheppach p. 192–193, composition Facom CM.118 et nomenclature KS Tools 823.7337F avec 714.0337.",
+      "corrected": "Limite les conclusions aux données documentaires.",
+      "evidence": "Brief, registre des preuves"
+    },
+    {
+      "name": "evidence-register",
+      "status": "OK",
+      "checked": "Associe chaque constat à sa fiche de composition.",
+      "corrected": "Le total annoncé reste distinct du nombre d’outils à main.",
+      "evidence": "Registre dans le brief"
+    },
+    {
+      "name": "affiliate-value",
+      "status": "OK",
+      "checked": "Le contenu reste utile sans lien ni prix marchand.",
+      "corrected": "Donne un calcul du devis livré avec dépenses manquantes.",
+      "evidence": "Dernière section de décision"
+    },
+    {
+      "name": "comparison-decision",
+      "status": "OK",
+      "checked": "Vérifie les usages distincts et les conditions du choix.",
+      "corrected": "Le modèle à examiner dépend de l’outillage et des tâches.",
+      "evidence": "Grille et trois cas"
+    },
+    {
+      "name": "brief",
+      "status": "OK",
+      "checked": "Critères arrêtés avant la rédaction : outils par tâche, consommables, espace libre et achats à prévoir.",
+      "corrected": "Structure mise au service de l’arbitrage.",
+      "evidence": ".content/briefs/equipees.md"
+    },
+    {
+      "name": "writing",
+      "status": "OK",
+      "checked": "Départ sur le lot de cosses, puis grille par usage, conséquences sur les achats et comparaison des devis livrés.",
+      "corrected": "Compose la page autour des travaux et des achats à prévoir.",
+      "evidence": ".content/pages/equipees.html"
+    },
+    {
+      "name": "fact-check",
+      "status": "OK",
+      "checked": "Vérifie les 160 pièces du lot de sertissage, les trois tiroirs garnis sur six et la clé pneumatique 3/4. Ne déduit aucun total d’outils à main par soustraction.",
+      "corrected": "Précise que les 160 pièces sont annoncées dans l’ensemble de sertissage et que la clé KS Tools est pneumatique.",
+      "evidence": "Nomenclatures Scheppach et KS Tools"
+    },
+    {
+      "name": "humanizer",
+      "status": "OK",
+      "checked": "Remplace la phrase générale sur le total par l’exemple de la douille manquante face aux cosses inutilisées.",
+      "corrected": "Donne une conséquence concrète à la composition chiffrée.",
+      "evidence": "Ouverture"
+    },
+    {
+      "name": "general-writing",
+      "status": "OK",
+      "checked": "Précise l’endroit où mesurer la hauteur libre du coffret Facom pour vérifier la fermeture.",
+      "corrected": "Explicite le test de la fermeture.",
+      "evidence": "Paragraphe Facom"
+    },
+    {
+      "name": "anti-ai-slop",
+      "status": "OK",
+      "checked": "Remplace la promesse générique d’achats évités par une comparaison du prix du lot avec les tailles à acheter séparément.",
+      "corrected": "Décrit une action et un arbitrage chiffrable pour le lecteur.",
+      "evidence": "Paragraphe KS Tools"
+    },
+    {
+      "name": "seo-onpage",
+      "status": "OK",
+      "checked": "Contrôle du title, H1, meta, maillage et URL.",
+      "corrected": "Lien contextuel vers la page des modèles vides. Liens vers le hub, le choix vide ou équipée et le guide de compatibilité.",
+      "evidence": "HTML généré"
+    },
+    {
+      "name": "seo-technical",
+      "status": "OK",
+      "checked": "Titre, description et H1 spécifiques. Canonique, hreflang, noindex,follow et en-têtes sémantiques du tableau. Image NOT_NEEDED : la nomenclature est la preuve utile.",
+      "corrected": "Vérifie la structure sémantique et l’indexation.",
+      "evidence": "build_atelier.py --check et validate_hreflang.py"
+    },
+    {
+      "name": "editorial-qa",
+      "status": "OK",
+      "checked": "Nomenclatures traçables, distinction des pages voisines et image NOT_NEEDED.",
+      "corrected": "Confirme que chaque recommandation est rattachée à une tâche et à une preuve.",
+      "evidence": "Rapport et HTML généré"
+    },
+    {
+      "name": "PUBLISH_REVIEW",
+      "status": "OK",
+      "checked": "Arbitrages conditionnés au travail prévu et aux documents fabricants. Aucune durée de vie, aucun prix, aucun stock et aucun test physique affirmés.",
+      "corrected": "Aucun blocage pour la validation humaine. Préproduction conservée.",
+      "evidence": "Revue, HTML rendu et sources",
+      "result": "PASS — READY_FOR_HUMAN_VALIDATION",
+      "rendered_html": "servantes-atelier/equipees/index.html",
+      "rendered_sha256": "cdb7079dfa538125f6ad34cb92ebd5807fe164ffabe93b439d69d613bdbf017e"
+    }
+  ]
+}
