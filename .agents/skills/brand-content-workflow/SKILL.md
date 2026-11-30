@@ -1,12 +1,13 @@
 ---
 name: brand-content-workflow
-description: Workflow unique de rédaction et de refonte des pages /marques/ de bloc-notes-numeriques.fr. Orchestre majoritairement des skills GitHub existants pour produire un contenu d'affiliation e-commerce utile, sourcé, fact-checké, non templatisé et sans faux test. La structure éditoriale doit découler de l'intention et des preuves, jamais du seul type de page.
+description: Workflow unique de rédaction et de refonte des pages /marques/ du site défini dans site-profile.md. Orchestre majoritairement des skills GitHub existants pour produire un contenu d'affiliation e-commerce utile, sourcé, fact-checké, non templatisé et sans faux test. La structure éditoriale doit découler de l'intention et des preuves, jamais du seul type de page.
 metadata:
-  adapted_for: bloc-notes-numeriques.fr
   orchestration_target: ">=80% existing skills"
 ---
 
 # Brand Content Workflow
+
+Lire `site-profile.md` pour le périmètre éditorial du site, ses rubriques actives et ses sources prioritaires.
 
 ## Rôle
 
@@ -27,10 +28,10 @@ Le but n'est pas de produire un texte « SEO complet », mais une page d'affilia
 Lire :
 
 - `AGENTS.md` ;
-- `brand-workflow.config.yaml` ;
+- le champ `config` de la rubrique dans `editorial-execution.json` ;
 - URL cible et contenu existant le cas échéant ;
 - pages sœurs pertinentes ;
-- `.content/brands/` et `.content/reviews/` ;
+- le dossier `data_dir` de la rubrique dans `editorial-execution.json` et le dossier des revues défini par le site ;
 - données GSC, sémantiques ou historiques disponibles ;
 - sources actuelles nécessaires à la vérification.
 
@@ -235,7 +236,7 @@ Utiliser dans cet ordre :
 
 `humanizer` orchestre déjà les passes associées `better-usage`, `academic-voice`, `writing-cadence` et `non-autoregressive-writing-pass` lorsque nécessaire. Ne pas les exécuter une deuxième fois par réflexe.
 
-Pour les pages marques françaises, ne pas utiliser `natural-writing` comme étape obligatoire : ce skill est spécifique au néerlandais et reste présent pour les workflows qui en dépendent encore.
+Pour les pages marques françaises, `natural-writing` reste facultatif. Il est disponible pour les workflows qui en dépendent.
 
 La finition doit pouvoir modifier la structure si elle apparaît mécanique, mais **elle ne peut ajouter aucun fait qui n'existe pas dans les preuves**.
 
@@ -293,7 +294,7 @@ Une fois le draft stable, appeler :
 
 Cette étape :
 
-- exécute `python3 validate_brands.py` ;
+- exécute le `validate_command` de la rubrique dans `editorial-execution.json` ;
 - recontrôle les preuves et l'intention ;
 - compare la structure aux pages sœurs ;
 - cherche l'industrialisation éditoriale ;
@@ -311,7 +312,7 @@ Sinon :
 
 # 12. Persistance
 
-Conserver dans `.content/brands/` ou `.content/reviews/` selon le cas :
+Conserver dans le dossier `data_dir` de la rubrique défini dans `editorial-execution.json` ou le dossier des revues défini par le site selon le cas :
 
 - cadrage de l'intention ;
 - research/evidence brief ;
@@ -333,7 +334,7 @@ Le workflow n'est jamais autorisé à retirer le `noindex` automatiquement.
 
 Conditions cumulatives avant une future indexation :
 
-1. `validate_brands.py` sans blocker ;
+1. le `validate_command` de la rubrique dans `editorial-execution.json` sans blocker ;
 2. `brand-analysis-workflow` / `PUBLISH_REVIEW` = `PASS — READY_FOR_HUMAN_VALIDATION` ;
 3. validation humaine explicite ;
 4. instruction explicite de rendre la page indexable.

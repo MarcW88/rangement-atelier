@@ -50,24 +50,24 @@ Le modèle peut être changé en modifiant `BFL_API_URL` dans `.github/workflows
 
 Utiliser `.agents/skills/editorial-image-planner/SKILL.md`, puis copier `.content/image-requests/_template.json` vers un fichier comme :
 
-`.content/image-requests/prise-de-notes-reunion-editorial.json`
+`.content/image-requests/mesurer-emplacement-servante-editorial.json`
 
 Exemple :
 
 ```json
 {
-  "id": "prise-de-notes-reunion-editorial",
-  "page": "usages/prise-de-notes-reunion/index.html",
+  "id": "mesurer-emplacement-servante-editorial",
+  "page": "guides/mesurer-emplacement-servante/index.html",
   "slot": "editorial",
   "required": true,
-  "reason": "Montrer un contexte réel de réunion sans prétendre représenter un produit précis.",
+  "reason": "Illustrer la mesure d’un emplacement sous un établi, sans représenter un produit précis.",
   "allow_ai_generation": true,
   "truth_risk": "LOW",
   "status": "PENDING",
-  "marker": "<!-- EDITORIAL_IMAGE:prise-de-notes-reunion-editorial -->",
-  "output_path": "assets/generated/prise-de-notes-reunion-editorial.png",
-  "prompt": "Photorealistic editorial photograph of a professional taking handwritten notes on a generic unbranded E Ink tablet during a small meeting, realistic office, natural window light, candid documentary framing, realistic proportions and materials, blank or non-readable screen content, no visible logo or watermark",
-  "alt": "Prise de notes sur une tablette E Ink générique pendant une réunion",
+  "marker": "<!-- EDITORIAL_IMAGE:mesurer-emplacement-servante-editorial -->",
+  "output_path": "assets/generated/mesurer-emplacement-servante-editorial.png",
+  "prompt": "Editorial photograph of a tape measure under a generic garage workbench, realistic proportions and materials, natural light, no visible logo or watermark",
+  "alt": "Mètre ruban sous un établi de garage",
   "caption": "",
   "width": 1024,
   "height": 672,
@@ -80,7 +80,7 @@ Exemple :
 Le marqueur doit aussi exister dans la source de vérité qui génère la page :
 
 ```html
-<!-- EDITORIAL_IMAGE:prise-de-notes-reunion-editorial -->
+<!-- EDITORIAL_IMAGE:mesurer-emplacement-servante-editorial -->
 ```
 
 ## Exécution

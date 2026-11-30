@@ -1,5 +1,5 @@
 {
-  "name": "bloc-notes-numerique-visual-review",
+  "name": "rangement-atelier-visual-review",
   "private": true,
   "scripts": {
     "visual:install": "playwright install chromium",

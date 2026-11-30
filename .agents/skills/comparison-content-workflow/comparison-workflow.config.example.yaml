@@ -1,12 +1,12 @@
 project:
   name: "example-site"
-  domain: "https://example.com"
+  domain: "https://example.invalid"
   language: "fr"
 
 content:
   scope:
     - "/comparatifs/"
-  source_of_truth: "comparison_content.py"
+  source_of_truth: "html" # Correspond au champ de la rubrique dans editorial-execution.json.
   content_type: "affiliate-comparison"
   mode: "auto"
 

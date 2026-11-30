@@ -1,10 +1,14 @@
 # Instructions du dépôt
 
+Les pages Atelier sont produites par scripts/build_atelier.py. Modifier ses sources, puis lancer le render_command de la rubrique (editorial-execution.json) avant PUBLISH_REVIEW, et calculer rendered_sha256 sur le HTML obtenu. Ne jamais modifier à la main un HTML généré par build_atelier.py.
+
+Lire site-profile.md avant toute tâche éditoriale.
+
 Ce dépôt contient le site éditorial et d’affiliation rangement-atelier.fr.
 
 ## Périmètre du site
 
-Les définitions dans `.agents/skills/` sont reprises à l’identique. Appliquer leurs méthodes au rangement d’atelier. Traiter les mentions de sites tiers, de café, de liseuses et de blocs-notes comme des exemples historiques. Pour les détails d’intégration, consulter `docs/migration-agents.md` avant d’exécuter un générateur.
+Appliquer les méthodes du socle synchronisé au rangement d’atelier. Pour les détails d’intégration, consulter `docs/migration-agents.md` avant d’exécuter un générateur.
 
 ## Exécution éditoriale dans Atelier
 
@@ -47,7 +51,7 @@ Ces deux fichiers sont des **orchestrateurs**. La méthodologie doit venir major
 2. `guide-analysis-workflow` possède les trois modes `AUDIT`, `CLUSTER_AUDIT` et `PUBLISH_REVIEW`.
 3. Les types `CHOICE`, `EXPLAINER` et `HOW_TO` sont des grilles de risques, jamais des templates éditoriaux. Un guide peut être hybride.
 4. Le plan final est construit après l’intention, les preuves et le périmètre. Aucun type de guide n’impose un ordre de sections, un nombre de H2/H3, un tableau, une FAQ, une checklist ou un nombre d’étapes.
-5. Respecter les frontières : `/guides/` explique ou rend une tâche faisable ; `/usages/` traite un job et ses circonstances ; `/comparatifs/` choisit entre des produits ; `/marques/` documente un écosystème, une gamme ou un produit.
+5. Respecter les frontières : `/guides/` explique ou rend une tâche faisable ; `/usages/` traite un job et ses circonstances ; les pages comparatives de `/servantes-atelier/` aident à choisir entre des produits ; `/marques/` documente un écosystème, une gamme ou un produit.
 6. Pour un `CHOICE`, aider à arbitrer sans fabriquer un podium produit. Pour un `EXPLAINER`, relier mécanisme et conséquence pratique. Pour un `HOW_TO`, publier uniquement des étapes vérifiables et distinguer les versions/plateformes lorsque nécessaire.
 7. Adapter la fraîcheur au risque : logiciel, cloud, abonnement, compatibilité, prix, génération produit et procédures doivent être vérifiés actuellement ; un mécanisme stable n’a pas besoin d’une récence artificielle mais doit rester exact.
 8. Ne jamais remplir un trou de preuve avec la connaissance du modèle. Une information inconnue reste inconnue, est qualifiée ou est retirée.
@@ -68,16 +72,16 @@ Pour toute création ou réécriture sous `/usages/` :
 1. Utiliser `.agents/skills/usage-content-workflow/SKILL.md`.
 2. Utiliser `.agents/skills/jobs-to-be-done/SKILL.md` pendant la pré-analyse afin de partir des circonstances, du progrès recherché et du workflow réel plutôt que d’un persona générique ou d’une liste de fonctionnalités.
 3. Créer ou mettre à jour `.content/reviews/<slug>.md` avant la rédaction ; ce fichier est la source de vérité du cadrage usage.
-4. Respecter la frontière éditoriale : `/usages/` explique le besoin et les critères ; `/comparatifs/` classe les produits ; `/guides/` explique une technologie, un critère ou une procédure ; `/marques/` documente un écosystème ou un produit.
+4. Respecter la frontière éditoriale : `/usages/` explique le besoin et les critères ; les pages comparatives de `/servantes-atelier/` classent les produits ; `/guides/` explique une technologie, un critère ou une procédure ; `/marques/` documente un écosystème ou un produit.
 5. Ne pas faire de scoring ou de ranking produit dans une page usage. Si un classement devient nécessaire, passer la main à `comparison-content-workflow`.
 6. Distinguer `OBSERVED`, `SUPPORTED`, `INFERRED`, `HYPOTHESIS` et `UNKNOWN`. Ne jamais présenter une motivation supposée comme un comportement utilisateur observé.
-7. Considérer les alternatives hors E Ink et les situations où le bloc-notes numérique n’est pas le bon outil.
+7. Considérer les alternatives à la servante et les situations où elle n’est pas adaptée au rangement recherché.
 8. Conserver `noindex,follow` jusqu’à validation humaine explicite.
 9. Après rédaction, exécuter la chaîne de QA définie dans `usage-content-workflow`, y compris le contrôle anti-cannibalisation avec les comparatifs et guides proches.
 
 ## Production éditoriale — Comparatifs
 
-Pour toute URL sous `/comparatifs/`, il n’existe que deux workflows comparison à choisir :
+Pour toute page de type comparison définie dans `atelier-pages.json`, il n’existe que deux workflows comparison à choisir :
 
 1. **Analyser / auditer** : `.agents/skills/comparison-analysis-workflow/SKILL.md`.
 2. **Créer / réécrire** : `.agents/skills/comparison-content-workflow/SKILL.md`.
@@ -166,7 +170,7 @@ Ces deux fichiers sont des **orchestrateurs**. La méthodologie doit venir major
 
 ## Production éditoriale — Pages de confiance du site
 
-Pour toute création ou réécriture de `/methode-de-test/`, `/comment-nous-comparons/`, `/a-propos/`, `/contact/`, `/transparence-affiliation/` ou `/mentions-legales/` :
+Pour toute création ou réécriture d’une page de confiance (actuellement `/methodologie/` et `/transparence-affiliation/`) :
 
 1. Utiliser `.agents/skills/trust-content-workflow/SKILL.md`.
 2. Mettre à jour `.content/reviews/<slug>.md` avant la rédaction ; ce registre est la source de vérité des claims institutionnels.

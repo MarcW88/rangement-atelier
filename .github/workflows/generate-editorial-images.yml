@@ -82,15 +82,23 @@ jobs:
           BFL_POLL_INTERVAL: '1'
         run: python scripts/generate_bfl_images.py
 
+      - uses: actions/checkout@v5
+        with:
+          repository: MarcW88/site-agents
+          ref: refs/tags/v1.4.0
+          path: .site-agents-checker
+          persist-credentials: false
+
       - name: Commit generated assets and page integration
         shell: bash
         run: |
           git config user.name "Marc Williame"
           git config user.email "146358493+MarcW88@users.noreply.github.com"
-          git add -A
+          git add -A -- . ":(exclude).site-agents-checker"
           if git diff --cached --quiet; then
             echo "No generated changes to commit"
           else
             git commit -m "chore(images): generate approved editorial images"
+            python3 .site-agents-checker/scripts/check-execution.py --post-merge --base HEAD^ --summary "$GITHUB_STEP_SUMMARY"
             git push origin HEAD:${{ github.ref_name }}
           fi

@@ -2,7 +2,7 @@
 """Import a real product photo from a verified image URL into assets/products/.
 
 Usage:
-  python scripts/import_product_image.py boox-note-air5-c https://example.com/photo.jpg
+  python scripts/import_product_image.py IDENTIFIANT_PRODUIT https://example.com/photo.jpg
 Requires Pillow and an internet-connected environment.
 Does not modify the registry unless the download, decoding and conversion succeed.
 """

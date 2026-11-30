@@ -1,9 +1,8 @@
 ---
 name: editorial-image-planner
-description: Décide si une page de bloc-notes-numeriques.fr a réellement besoin d'une image éditoriale générée, puis crée une requête compatible avec l'automatisation BFL. À utiliser après la rédaction et avant la publication.
+description: Décide si une page du site défini dans site-profile.md a réellement besoin d'une image éditoriale générée, puis crée une requête compatible avec l'automatisation BFL. À utiliser après la rédaction et avant la publication.
 license: MIT
 metadata:
-  adapted_for: bloc-notes-numeriques.fr
   generator: Black Forest Labs FLUX API
   default_model: FLUX.2 Pro Preview
 ---
@@ -14,7 +13,7 @@ metadata:
 
 Ajouter des images uniquement lorsqu'elles améliorent réellement la page. Une image générée n'est jamais un quota SEO, un remplissage décoratif ou une preuve produit.
 
-Le workflow de génération est piloté par les fichiers `.content/image-requests/*.json`. Le moteur ne génère que les requêtes explicitement marquées `required: true`, `allow_ai_generation: true` et `status: PENDING` ou `REGENERATE`.
+Le workflow de génération est piloté par les fichiers JSON du dossier de demandes d’images défini par le site. Le moteur ne génère que les requêtes explicitement marquées `required: true`, `allow_ai_generation: true` et `status: PENDING` ou `REGENERATE`.
 
 ## 1. Décision : image nécessaire ou non
 
@@ -55,7 +54,7 @@ Dans ces cas, conserver éventuellement la requête avec `status: BLOCKED` afin 
 Privilégier les scènes génériques, plausibles et éditoriales :
 
 - prise de notes pendant une réunion ;
-- étudiant utilisant un appareil E Ink générique dans un contexte de cours ;
+- une scène d’usage pertinente choisie dans la section « Exemples de référence » de `site-profile.md` ;
 - lecture et annotation de documents sans interface ou marque identifiable ;
 - bureau, bibliothèque, déplacement, travail nomade ;
 - geste d'écriture ou contexte d'organisation documentaire.
@@ -64,9 +63,9 @@ Le rendu doit être photoréaliste et sobre : lumière naturelle, matériaux pla
 
 ## 4. Créer la requête
 
-Copier `.content/image-requests/_template.json` vers :
+Copier le modèle de demande d’image du site vers :
 
-`.content/image-requests/<slug>-<slot>.json`
+`<slug>-<slot>.json` dans le dossier de demandes du site
 
 Renseigner au minimum :
 

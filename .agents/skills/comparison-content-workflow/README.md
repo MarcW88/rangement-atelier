@@ -8,11 +8,11 @@ Le cœur n'est plus uniquement éditorial. Il impose : intention, univers produi
 
 ## Fichier obligatoire par comparatif
 
-Créer `.content/comparisons/<slug>.json` à partir de la méthode du projet.
+Créer `<slug>.json` dans le dossier `data_dir` de la rubrique défini dans `editorial-execution.json` à partir de la méthode du projet.
 
 ## Utilisation recommandée
 
-> Applique `comparison-content-workflow` à `/comparatifs/meilleur-bloc-notes-numerique/`.
+> Applique `comparison-content-workflow` à une URL de comparatif tirée de la section « Exemples de référence » de `site-profile.md`.
 > Définis les critères et poids avant de scorer.
 > Utilise uniquement des sources vérifiées.
 > Ne tiens jamais compte des commissions dans le classement.

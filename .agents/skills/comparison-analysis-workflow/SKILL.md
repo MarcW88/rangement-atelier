@@ -1,8 +1,7 @@
 ---
 name: comparison-analysis-workflow
-description: Workflow unique d'analyse des pages /comparatifs/ de bloc-notes-numeriques.fr. Orchestre principalement des skills GitHub externes pour l'intention, l'audit, les preuves, l'on-page et la qualité éditoriale, puis ajoute seulement les contrôles spécifiques à une comparaison. Décisions: KEEP, LIGHT_UPDATE, DEEP_REWRITE, MERGE ou NOINDEX. En PUBLISH_REVIEW, sert de gate final avant validation humaine.
+description: Workflow unique d'analyse des pages /comparatifs/ du site défini dans site-profile.md. Orchestre principalement des skills GitHub externes pour l'intention, l'audit, les preuves, l'on-page et la qualité éditoriale, puis ajoute seulement les contrôles spécifiques à une comparaison. Décisions: KEEP, LIGHT_UPDATE, DEEP_REWRITE, MERGE ou NOINDEX. En PUBLISH_REVIEW, sert de gate final avant validation humaine.
 metadata:
-  adapted_for: bloc-notes-numeriques.fr
   orchestration_target: ">=80% existing GitHub skills"
   custom_scope: "orchestration + comparison sanity + cluster similarity"
 ---
@@ -47,8 +46,8 @@ Lire selon disponibilité :
 
 - page cible ;
 - pages comparatives voisines ;
-- `comparison-workflow.config.yaml` ;
-- données `.content/comparisons/` associées ;
+- le champ `config` de la rubrique dans `editorial-execution.json` ;
+- données dans le dossier `data_dir` de la rubrique défini dans `editorial-execution.json` associées ;
 - GSC / analyse sémantique / historique si disponibles ;
 - SERP actuelle quand l'intention est incertaine ou susceptible d'avoir changé ;
 - pages marques, usages et guides nécessaires au contexte ;
@@ -80,7 +79,7 @@ Si GSC ou données sémantiques existent, elles priment sur une supposition.
 
 ## 3.3 `jobs-to-be-done` — Wondel.ai
 
-Utiliser pour les comparatifs où le contexte change réellement la décision : étudiant, professionnel, PDF, mobilité, budget d'usage, etc.
+Utiliser pour les comparatifs où le contexte change réellement la décision. Consulter la section « Exemples de référence » de `site-profile.md`.
 
 Ne pas l'utiliser pour inventer un persona. Il sert à comprendre le travail à accomplir et les contraintes qui peuvent faire préférer un produit à un autre.
 
@@ -189,7 +188,7 @@ Chercher notamment :
 - mêmes produits et mêmes arguments sous plusieurs intentions ;
 - même verdict simplement repondéré ;
 - transitions ou conclusions recyclées ;
-- différence éditoriale trop faible entre `meilleur`, `étudiant`, `professionnel`, `tablette E Ink`, etc.
+- différence éditoriale trop faible entre les déclinaisons de comparatifs indiquées dans la section « Exemples de référence » de `site-profile.md`.
 
 Les composants visuels partagés sont normaux. Le problème apparaît lorsque **la pensée éditoriale** est clonée.
 
@@ -241,7 +240,7 @@ Un `DEEP_REWRITE` passe au `comparison-content-workflow`.
 
 Après rédaction :
 
-1. exécuter `python3 validate_comparisons.py` ;
+1. exécuter le `validate_command` de la rubrique dans `editorial-execution.json` ;
 2. rejouer les skills pertinents ci-dessus sur la version finale ;
 3. comparer la structure aux pages sœurs ;
 4. vérifier que le verdict est cohérent avec les preuves et les limites ;

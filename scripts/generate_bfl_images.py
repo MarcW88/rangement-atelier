@@ -275,7 +275,7 @@ def json_request(url: str, api_key: str, *, payload: dict[str, Any] | None = Non
 
 
 def download_binary(url: str, timeout: int = 120) -> bytes:
-    request = urllib.request.Request(url, headers={"User-Agent": "bloc-notes-numeriques-image-bot/1.0"})
+    request = urllib.request.Request(url, headers={"User-Agent": "rangement-atelier-image-bot/1.0"})
     try:
         with urllib.request.urlopen(request, timeout=timeout) as response:
             data = response.read()
