@@ -5,7 +5,7 @@
 | /servantes-atelier/ | HUB | — | — | render_command du site | HUB | — |
 | /servantes-atelier/compactes/ | comparison | comparison-analysis-workflow | comparison-content-workflow | AUDIT puis contenu | FAIT | — |
 | /servantes-atelier/vides-ou-equipees/ | comparison | comparison-analysis-workflow | comparison-content-workflow | AUDIT puis contenu | FAIT | Aider à choisir entre une servante vide et une servante équipée. |
-| /servantes-atelier/vides/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | Comparer les modèles vendus vides. |
+| /servantes-atelier/vides/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | FAIT | Comparer les modèles vendus vides. |
 | /servantes-atelier/equipees/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | Comparer les modèles vendus avec leurs outils. |
 | /coffres-outils/ | HUB | — | — | render_command du site | HUB | — |
 | /coffres-outils/coffres-de-servante/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
