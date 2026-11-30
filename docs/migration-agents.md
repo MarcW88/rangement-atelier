@@ -1,6 +1,6 @@
 # Migration des agents vers rangement-atelier.fr
 
-Socle synchronisé : `MarcW88/site-agents@v1.5.1`. Les règles de rendu et de validation du site sont dans `editorial-execution.json`.
+Socle synchronisé : `MarcW88/site-agents@v1.5.2`. Les règles de rendu et de validation du site sont dans `editorial-execution.json`.
 
 ## GitHub Actions
 
