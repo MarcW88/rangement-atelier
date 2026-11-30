@@ -1,0 +1,19 @@
+{
+  "url": "/etablis-atelier/avec-rangement/",
+  "sha256": "89a92977c1bc1b9cd1a3a8e84fba37294fa92f359bb67e36efc917cff07da96f",
+  "workflow": "comparison-content-workflow",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "Fiches et comparateurs pour établi avec rangement. Volumes et GSC indisponibles. Centre cette page sur le poste fixe et ses espaces de rangement.",
+    "preuves": "Associe cotes, charge par tiroir, crochets et compatibilité aux fiches. Distingue caisson à ajouter et rangement intégré.",
+    "brief_et_plan": "Intention, périmètre, critères et sources posés avant la rédaction. Réserve le pliage et les panneaux indépendants aux autres comparatifs.",
+    "redaction": "Ouvre sur les outils qui occupent le plateau et associe chaque référence à une façon de ranger. Termine par les cotes utiles et le coût complet.",
+    "fact-check": "Relit les cotes, composants et capacités sur les fiches officielles. Rattache les 15 kg à chaque tiroir BROR.",
+    "humanizer": "Relit les patterns appliqués à la prose et aux titres. Remplace la généralité sur l’organisation par le contrôle de l’emplacement de la prise.",
+    "general-writing": "Relit la consigne de dégagement avant ouverture du tiroir. Précise l’axe à mesurer entre le mur et la voiture.",
+    "anti-ai-slop": "Recherche les verdicts universels et les conseils interchangeables. Conditionne le panneau aux outils repris souvent et à la place au-dessus du plateau.",
+    "maillage": "Vérifie title, description, H1 et liens internes. Lie les établis pliants, les coffres de servante et la méthodologie.",
+    "seo-et-qa": "Rendu à jour, canonical et hreflang auto-référents. Garde noindex,follow et un seul H1.",
+    "revue-finale": "Relit les conclusions sur les sources et le rendu généré. Le comparatif documentaire est prêt pour validation humaine."
+  }
+}

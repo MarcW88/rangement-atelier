@@ -13,7 +13,7 @@
 | /coffres-outils/caisses-a-roulettes/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | FAIT | Comparer les caisses roulantes selon le trajet, le chargement et l’accès à destination. |
 | /etablis-atelier/ | HUB | — | — | render_command du site | HUB | — |
 | /etablis-atelier/pliants/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | FAIT | Comparer les établis pliants selon la prise de la pièce et la place de rangement. |
-| /etablis-atelier/avec-rangement/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
+| /etablis-atelier/avec-rangement/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | FAIT | Comparer les rangements intégrés ou ajoutés selon les outils et le dégagement. |
 | /rangement-mural/ | HUB | — | — | render_command du site | HUB | — |
 | /rangement-mural/panneaux-perfores/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
 | /rangement-mural/rails-et-crochets/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
