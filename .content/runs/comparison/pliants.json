@@ -1,0 +1,993 @@
+{
+  "workflow": "comparison-content-workflow",
+  "type": "USAGE",
+  "context": {
+    "usage-context": true
+  },
+  "steps": [
+    {
+      "name": "seo-keyword",
+      "status": "OK",
+      "checked": "Fiches, catalogues et comparatifs dans les résultats. Volumes et données GSC indisponibles.",
+      "corrected": "Centre cette URL sur le pliage et le maintien de la pièce.",
+      "evidence": ".content/briefs/pliants.md"
+    },
+    {
+      "name": "jobs-to-be-done",
+      "status": "OK",
+      "checked": "Travailler puis libérer la place de la voiture.",
+      "corrected": "Met le geste et la place fermée avant la charge maximale.",
+      "evidence": ".content/pages/pliants.html"
+    },
+    {
+      "name": "evidence-based-reviews",
+      "status": "OK",
+      "checked": "Quatre modèles documentés. Les cotes sont attribuées aux documents des fabricants.",
+      "corrected": "Écarte les inférences de rigidité latérale et les chronos de pliage.",
+      "evidence": ".content/briefs/pliants.md"
+    },
+    {
+      "name": "evidence-register",
+      "status": "OK",
+      "checked": "Associe hauteurs, ouvertures et charges à chaque référence.",
+      "corrected": "Sépare les deux chiffres de charge annoncés pour le Stanley.",
+      "evidence": ".content/briefs/pliants.md"
+    },
+    {
+      "name": "affiliate-value",
+      "status": "OK",
+      "checked": "Le lecteur peut faire un essai d’emprise et mesurer sa pièce sans acheter.",
+      "corrected": "Le devis inclut les accessoires de serrage manquants.",
+      "evidence": ".content/pages/pliants.html"
+    },
+    {
+      "name": "comparison-decision",
+      "status": "OK",
+      "checked": "Compare le geste, la hauteur, le mode de serrage et la place.",
+      "corrected": "Différencie étau intégré, plateau inclinable et plateau pour serre-joints.",
+      "evidence": ".content/briefs/pliants.md"
+    },
+    {
+      "name": "brief",
+      "status": "OK",
+      "checked": "Intention, périmètre, critères et sources posés avant la rédaction.",
+      "corrected": "Réserve le rangement d’outils sous le plateau à l’autre URL.",
+      "evidence": ".content/briefs/pliants.md"
+    },
+    {
+      "name": "writing",
+      "status": "OK",
+      "checked": "Ouvre par deux gestes et associe chaque référence à sa hauteur et à son type de serrage.",
+      "corrected": "Le tableau apporte une lecture rapide et l’article développe les prises et cotes.",
+      "evidence": ".content/pages/pliants.html"
+    },
+    {
+      "name": "fact-check",
+      "status": "OK",
+      "checked": "Relit les cotes et charges sans mélanger leurs périmètres.",
+      "corrected": "Distingue les ouvertures de 110 et 410 mm du modèle wolfcraft.",
+      "evidence": ".content/briefs/pliants.md",
+      "findings": {
+        "claim-01": {
+          "status": "ABSENT"
+        },
+        "claim-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les charges Bosch et wolfcraft sont des maxima annoncés. Les deux valeurs Stanley gardent leurs libellés différents."
+        },
+        "claim-03": {
+          "status": "CONSERVÉ",
+          "raison": "Le passage sur Stanley précise que l’ouverture des trous doit être vérifiée pour le serre-joint utilisé."
+        },
+        "claim-04": {
+          "status": "ABSENT"
+        },
+        "claim-05": {
+          "status": "ABSENT"
+        },
+        "claim-06": {
+          "status": "CORRIGÉ",
+          "avant": "Le MASTER 650 ERGO accepte les pièces jusqu’à 410 mm entre ses deux plateaux.",
+          "après": "Sur le MASTER 650 ERGO, wolfcraft indique 110 mm entre les plateaux et jusqu’à 410 mm entre les mors en serrage horizontal."
+        },
+        "claim-07": {
+          "status": "ABSENT"
+        },
+        "claim-08": {
+          "status": "CONSERVÉ",
+          "raison": "Le texte renvoie à la notice pour les conditions admissibles avec plateau incliné."
+        },
+        "claim-09": {
+          "status": "ABSENT"
+        },
+        "claim-10": {
+          "status": "CONSERVÉ",
+          "raison": "Les références WM825-XJ, FMST1-75672 et 6870000 sont distinctes."
+        },
+        "claim-11": {
+          "status": "ABSENT"
+        },
+        "claim-12": {
+          "status": "ABSENT"
+        },
+        "claim-13": {
+          "status": "ABSENT"
+        },
+        "claim-14": {
+          "status": "ABSENT"
+        },
+        "source-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les sources sont les fabricants, dont la notice Bosch et le catalogue wolfcraft."
+        },
+        "source-02": {
+          "status": "ABSENT"
+        },
+        "source-03": {
+          "status": "ABSENT"
+        },
+        "source-04": {
+          "status": "ABSENT"
+        },
+        "source-05": {
+          "status": "ABSENT"
+        },
+        "source-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les valeurs d’encombrement et de charge sont affectées à la référence précise de leur fiche."
+        },
+        "review-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le registre relève les hauteurs, systèmes de serrage, masses, portée et charges."
+        },
+        "review-02": {
+          "status": "CONSERVÉ",
+          "raison": "Le brief sépare données fabricants, marge de serrage illustrative et recommandations conditionnelles."
+        },
+        "review-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les quatre références ont une fiche ou une notice liée."
+        },
+        "review-04": {
+          "status": "CONSERVÉ",
+          "raison": "Les valeurs non comparables de Stanley restent visibles au lecteur."
+        },
+        "review-05": {
+          "status": "CONSERVÉ",
+          "raison": "La correction reprend l’écart entre plateaux et entre mors dans la fiche wolfcraft."
+        },
+        "review-06": {
+          "status": "CONSERVÉ",
+          "raison": "L’accès à la niche et la correspondance avec le serre-joint restent des mesures à faire."
+        },
+        "experience-01": {
+          "status": "ABSENT"
+        },
+        "experience-02": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "humanizer",
+      "status": "OK",
+      "checked": "Relit les 39 patterns pour la prose, les titres et les transitions.",
+      "corrected": "Remplace le rappel générique par la hauteur à mesurer sous le rebord.",
+      "evidence": ".content/pages/pliants.html",
+      "findings": {
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "CONSERVÉ",
+          "raison": "Plateau, mâchoire et mors gardent leur sens propre."
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "CONSERVÉ",
+          "raison": "Le gras aide à retrouver les quatre produits dans les explications."
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "CONSERVÉ",
+          "raison": "La casse des noms de modèles reprend les références."
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "CORRIGÉ",
+          "avant": "Ce paramètre mérite une attention particulière.",
+          "après": "Pour le ranger debout dans cette niche, relevez aussi la hauteur libre sous son rebord."
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "pattern-25": {
+          "status": "ABSENT"
+        },
+        "pattern-26": {
+          "status": "ABSENT"
+        },
+        "pattern-27": {
+          "status": "ABSENT"
+        },
+        "pattern-28": {
+          "status": "ABSENT"
+        },
+        "pattern-29": {
+          "status": "ABSENT"
+        },
+        "pattern-30": {
+          "status": "ABSENT"
+        },
+        "pattern-31": {
+          "status": "ABSENT"
+        },
+        "pattern-32": {
+          "status": "ABSENT"
+        },
+        "pattern-33": {
+          "status": "ABSENT"
+        },
+        "pattern-34": {
+          "status": "CONSERVÉ",
+          "raison": "La question d’ouverture annonce le choix concret entre serrer et poser."
+        },
+        "pattern-35": {
+          "status": "ABSENT"
+        },
+        "pattern-36": {
+          "status": "ABSENT"
+        },
+        "pattern-37": {
+          "status": "ABSENT"
+        },
+        "pattern-38": {
+          "status": "ABSENT"
+        },
+        "pattern-39": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "general-writing",
+      "status": "OK",
+      "checked": "Relit la consigne en situation de travail avec une pièce longue.",
+      "corrected": "Ajoute le marquage de l’emprise et la vérification de circulation.",
+      "evidence": ".content/pages/pliants.html",
+      "findings": {
+        "principle-01": {
+          "status": "CONSERVÉ",
+          "raison": "Conserve les termes chant, mâchoire et serre-joint."
+        },
+        "principle-02": {
+          "status": "CONSERVÉ",
+          "raison": "L’arbitrage s’adresse à quelqu’un qui doit rendre sa place à la voiture après usage."
+        },
+        "principle-03": {
+          "status": "CONSERVÉ",
+          "raison": "Le repère au sol précise localement la consigne de mesure."
+        },
+        "principle-04": {
+          "status": "CONSERVÉ",
+          "raison": "L’ouverture associe directement le geste au type de serrage."
+        },
+        "principle-05": {
+          "status": "CONSERVÉ",
+          "raison": "Les limites suivent les caractéristiques auxquelles elles s’appliquent."
+        },
+        "principle-06": {
+          "status": "CONSERVÉ",
+          "raison": "La pièce de 95 mm est un scénario et ne change pas la donnée de 110 mm."
+        },
+        "principle-07": {
+          "status": "CONSERVÉ",
+          "raison": "La cote de l’ouverture reste distincte de la capacité à retenir la pièce."
+        },
+        "principle-08": {
+          "status": "CONSERVÉ",
+          "raison": "Les verbes serrer, poser et mesurer ont des sujets et objets explicites."
+        },
+        "principle-09": {
+          "status": "CONSERVÉ",
+          "raison": "Les sections apportent une décision de geste, de modèle ou d’emplacement."
+        },
+        "principle-10": {
+          "status": "CONSERVÉ",
+          "raison": "Les deux opérations de gabarit sont décrites en deux phrases."
+        },
+        "principle-11": {
+          "status": "CORRIGÉ",
+          "avant": "Vérifiez la profondeur ouverte. Mesurez aussi la place qui reste pour faire le tour d’une pièce longue et déployer les pieds.",
+          "après": "Marquez au sol l’emprise des pieds dépliés. Posez ensuite la pièce la plus longue à la hauteur de travail pour vérifier que vous pouvez circuler autour."
+        },
+        "principle-12": {
+          "status": "CONSERVÉ",
+          "raison": "Préserve les hauteurs, les charges et les unités."
+        },
+        "principle-13": {
+          "status": "CONSERVÉ",
+          "raison": "Mesurer, marquer et déployer décrivent les opérations."
+        },
+        "principle-14": {
+          "status": "CONSERVÉ",
+          "raison": "Les mors prennent une pièce et les pieds définissent une emprise."
+        },
+        "principle-15": {
+          "status": "CONSERVÉ",
+          "raison": "Le ponçage du chant et le cadre donnent deux gestes différents."
+        },
+        "principle-16": {
+          "status": "CONSERVÉ",
+          "raison": "La structure geste, tableau, serrage, rangement est conservée."
+        },
+        "word-rule-01": {
+          "status": "ABSENT"
+        },
+        "word-rule-02": {
+          "status": "ABSENT"
+        },
+        "word-rule-03": {
+          "status": "ABSENT"
+        },
+        "word-rule-04": {
+          "status": "ABSENT"
+        },
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "ABSENT"
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "CONSERVÉ",
+          "raison": "Les noms des éléments sont réutilisés avec la même acception."
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "ABSENT"
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-01": {
+          "status": "CONSERVÉ",
+          "raison": "L’essai d’emprise détaille le geste voulu sans modifier la recommandation."
+        },
+        "meaning-and-voice-02": {
+          "status": "CONSERVÉ",
+          "raison": "Le vocabulaire des pièces et des outils reste concret."
+        },
+        "meaning-and-voice-03": {
+          "status": "CONSERVÉ",
+          "raison": "Le choix entre serrer et poser reste dans l’ouverture."
+        },
+        "meaning-and-voice-04": {
+          "status": "CONSERVÉ",
+          "raison": "L’intervention se limite au paragraphe sur la place de travail."
+        },
+        "meaning-and-voice-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le retour de la voiture donne le contexte de pliage."
+        },
+        "meaning-and-voice-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les limites de hauteur suivent le choix du modèle."
+        },
+        "meaning-and-voice-07": {
+          "status": "CONSERVÉ",
+          "raison": "Le tableau et les deux exemples conservent leurs rôles."
+        },
+        "meaning-and-voice-08": {
+          "status": "CONSERVÉ",
+          "raison": "L’emprise et le débattement de la pièce s’expliquent par des gestes séparés."
+        },
+        "clarity-01": {
+          "status": "CONSERVÉ",
+          "raison": "Chaque paragraphe sert le choix ou une vérification d’achat."
+        },
+        "clarity-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les cotes de rangement restent écrites dans le même ordre."
+        },
+        "clarity-03": {
+          "status": "CONSERVÉ",
+          "raison": "Le lecteur marque l’emprise et place la pièce pour vérifier la circulation."
+        },
+        "clarity-04": {
+          "status": "ABSENT"
+        },
+        "clarity-05": {
+          "status": "CONSERVÉ",
+          "raison": "Les mâchoires serrent, le plateau s’incline et le fabricant annonce une cote."
+        },
+        "slop-patterns-01": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-02": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-03": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-04": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-06": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-07": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-08": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-09": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-10": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-11": {
+          "status": "CONSERVÉ",
+          "raison": "Les trois cotes repliées appartiennent au même modèle."
+        },
+        "slop-patterns-12": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-13": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-14": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-15": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-16": {
+          "status": "CONSERVÉ",
+          "raison": "Les titres et la légende du tableau ont été relus sur le rendu."
+        },
+        "slop-patterns-17": {
+          "status": "CONSERVÉ",
+          "raison": "La meta annonce les trois critères traités."
+        },
+        "slop-patterns-18": {
+          "status": "CONSERVÉ",
+          "raison": "Le passage sur la charge Stanley se termine par le contrôle à effectuer."
+        },
+        "slop-patterns-19": {
+          "status": "CONSERVÉ",
+          "raison": "Les intitulés annoncent un choix ou une mesure."
+        },
+        "slop-patterns-20": {
+          "status": "CONSERVÉ",
+          "raison": "Le texte passe de la prise de la pièce à la place nécessaire pour l’établi."
+        },
+        "final-read-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le tableau donne les caractéristiques d’un coup d’œil, puis le texte arbitre par problème."
+        },
+        "final-read-02": {
+          "status": "CONSERVÉ",
+          "raison": "La voix reste dans le registre du garage et de l’atelier."
+        },
+        "final-read-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les phrases ont été relues en suivant les gestes annoncés."
+        },
+        "final-read-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le HTML source et la revue contiennent le texte et le résultat des modifications."
+        },
+        "final-read-05": {
+          "status": "ABSENT"
+        },
+        "final-read-06": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "anti-ai-slop",
+      "status": "OK",
+      "checked": "Recherche les généralisations et verdicts interchangeables.",
+      "corrected": "Conditionne le choix du Stanley aux points de serrage et aux serre-joints utilisés.",
+      "evidence": ".content/pages/pliants.html",
+      "findings": {
+        "review-rule-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le signal identifié est une recommandation indifférenciée pour les charges lourdes."
+        },
+        "review-rule-02": {
+          "status": "CONSERVÉ",
+          "raison": "Le tableau rapproche des critères utiles à une décision réelle."
+        },
+        "review-rule-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les arbitrages reçoivent plus d’espace que les descriptions du produit."
+        },
+        "review-rule-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le constat pointe le verdict du brouillon sur toutes les charges lourdes."
+        },
+        "review-rule-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le remplacement donne la condition de choix liée aux serre-joints."
+        },
+        "review-rule-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les limites documentaires et la langue du site sont maintenues."
+        },
+        "workflow-check-01": {
+          "status": "CONSERVÉ",
+          "raison": "Choisir un établi pliant que l’on peut ranger après son geste principal."
+        },
+        "workflow-check-02": {
+          "status": "CONSERVÉ",
+          "raison": "Comparatif conditionnel centré sur les gestes et l’encombrement."
+        },
+        "workflow-check-03": {
+          "status": "CONSERVÉ",
+          "raison": "Contrôle la séparation entre surface, serrage et charge annoncée."
+        },
+        "workflow-check-04": {
+          "status": "CONSERVÉ",
+          "raison": "Contrôle le texte et la structure, dont l’utilité du tableau."
+        },
+        "workflow-check-05": {
+          "status": "CONSERVÉ",
+          "raison": "L’exagération peut affecter le choix. Aucun score numérique ajouté."
+        },
+        "workflow-check-06": {
+          "status": "CONSERVÉ",
+          "raison": "Remplace le verdict global par un cas d’usage vérifiable."
+        },
+        "workflow-check-07": {
+          "status": "CONSERVÉ",
+          "raison": "La revue accompagne le HTML et la trace."
+        },
+        "signal-01": {
+          "status": "ABSENT"
+        },
+        "signal-02": {
+          "status": "ABSENT"
+        },
+        "signal-03": {
+          "status": "ABSENT"
+        },
+        "signal-04": {
+          "status": "ABSENT"
+        },
+        "signal-05": {
+          "status": "CORRIGÉ",
+          "avant": "Ce modèle est idéal pour toutes les charges lourdes.",
+          "après": "Retenez ce plateau pour sa surface et ses points de serrage si vous utilisez déjà des serre-joints adaptés."
+        },
+        "signal-06": {
+          "status": "ABSENT"
+        },
+        "signal-07": {
+          "status": "ABSENT"
+        },
+        "signal-08": {
+          "status": "ABSENT"
+        },
+        "signal-09": {
+          "status": "ABSENT"
+        },
+        "signal-10": {
+          "status": "ABSENT"
+        },
+        "signal-11": {
+          "status": "ABSENT"
+        },
+        "signal-12": {
+          "status": "ABSENT"
+        },
+        "signal-13": {
+          "status": "ABSENT"
+        },
+        "signal-14": {
+          "status": "ABSENT"
+        },
+        "signal-15": {
+          "status": "ABSENT"
+        },
+        "signal-16": {
+          "status": "ABSENT"
+        },
+        "signal-17": {
+          "status": "ABSENT"
+        },
+        "signal-18": {
+          "status": "ABSENT"
+        },
+        "signal-19": {
+          "status": "ABSENT"
+        },
+        "signal-20": {
+          "status": "ABSENT"
+        },
+        "signal-21": {
+          "status": "ABSENT"
+        },
+        "signal-22": {
+          "status": "ABSENT"
+        },
+        "signal-23": {
+          "status": "ABSENT"
+        },
+        "signal-24": {
+          "status": "ABSENT"
+        },
+        "signal-25": {
+          "status": "ABSENT"
+        },
+        "signal-26": {
+          "status": "ABSENT"
+        },
+        "signal-27": {
+          "status": "ABSENT"
+        },
+        "signal-28": {
+          "status": "ABSENT"
+        },
+        "signal-29": {
+          "status": "ABSENT"
+        },
+        "signal-30": {
+          "status": "ABSENT"
+        },
+        "signal-31": {
+          "status": "ABSENT"
+        },
+        "signal-32": {
+          "status": "ABSENT"
+        },
+        "signal-33": {
+          "status": "ABSENT"
+        },
+        "signal-34": {
+          "status": "ABSENT"
+        },
+        "signal-35": {
+          "status": "ABSENT"
+        },
+        "signal-36": {
+          "status": "ABSENT"
+        },
+        "signal-37": {
+          "status": "ABSENT"
+        },
+        "signal-38": {
+          "status": "ABSENT"
+        },
+        "signal-39": {
+          "status": "ABSENT"
+        },
+        "signal-40": {
+          "status": "ABSENT"
+        },
+        "signal-41": {
+          "status": "ABSENT"
+        },
+        "signal-42": {
+          "status": "ABSENT"
+        },
+        "signal-43": {
+          "status": "ABSENT"
+        },
+        "signal-44": {
+          "status": "ABSENT"
+        },
+        "signal-45": {
+          "status": "ABSENT"
+        },
+        "signal-46": {
+          "status": "ABSENT"
+        },
+        "signal-47": {
+          "status": "ABSENT"
+        },
+        "signal-48": {
+          "status": "ABSENT"
+        },
+        "signal-49": {
+          "status": "ABSENT"
+        },
+        "signal-50": {
+          "status": "ABSENT"
+        },
+        "signal-51": {
+          "status": "ABSENT"
+        },
+        "signal-52": {
+          "status": "ABSENT"
+        },
+        "signal-53": {
+          "status": "ABSENT"
+        },
+        "signal-54": {
+          "status": "CONSERVÉ",
+          "raison": "La légende et les en-têtes identifient les variables comparées."
+        },
+        "signal-55": {
+          "status": "ABSENT"
+        },
+        "signal-56": {
+          "status": "CONSERVÉ",
+          "raison": "Le vocabulaire du ponçage et du serrage accompagne les cotes."
+        },
+        "signal-57": {
+          "status": "ABSENT"
+        },
+        "signal-58": {
+          "status": "ABSENT"
+        },
+        "signal-59": {
+          "status": "ABSENT"
+        },
+        "signal-60": {
+          "status": "ABSENT"
+        },
+        "signal-61": {
+          "status": "ABSENT"
+        },
+        "signal-62": {
+          "status": "ABSENT"
+        },
+        "remediation-01": {
+          "status": "CONSERVÉ",
+          "raison": "La marge de serrage et la cote de niche remplacent des promesses générales."
+        },
+        "remediation-02": {
+          "status": "ABSENT"
+        },
+        "remediation-03": {
+          "status": "CONSERVÉ",
+          "raison": "Priorité au geste et à l’emplacement plutôt qu’à un classement par charge."
+        },
+        "remediation-04": {
+          "status": "CONSERVÉ",
+          "raison": "Les paragraphes développent les dimensions et charges seulement quand elles changent le verdict."
+        },
+        "remediation-05": {
+          "status": "CONSERVÉ",
+          "raison": "La hauteur fixe du Bosch est traitée brièvement."
+        },
+        "remediation-06": {
+          "status": "CONSERVÉ",
+          "raison": "L’écart entre ouvertures et les deux charges Stanley sont explicités."
+        },
+        "remediation-07": {
+          "status": "CONSERVÉ",
+          "raison": "Geste, modèle, prise de pièce, rangement."
+        },
+        "remediation-08": {
+          "status": "ABSENT"
+        },
+        "remediation-09": {
+          "status": "ABSENT"
+        },
+        "remediation-10": {
+          "status": "ABSENT"
+        },
+        "remediation-11": {
+          "status": "CONSERVÉ",
+          "raison": "La compatibilité de serrage n’est pas déduite de chiffres qui ne mesurent pas la même chose."
+        },
+        "remediation-12": {
+          "status": "CONSERVÉ",
+          "raison": "Le brief relie les cotes à la fiche, à la notice ou au catalogue."
+        },
+        "remediation-13": {
+          "status": "CONSERVÉ",
+          "raison": "Les 450 kg ne sont pas un verdict d’usage et la condition réelle reste à confirmer."
+        },
+        "remediation-14": {
+          "status": "ABSENT"
+        },
+        "remediation-15": {
+          "status": "CONSERVÉ",
+          "raison": "L’exemple des 95 mm sert à vérifier l’ouverture, puis la prise reste à contrôler."
+        },
+        "remediation-16": {
+          "status": "ABSENT"
+        },
+        "remediation-17": {
+          "status": "ABSENT"
+        },
+        "remediation-18": {
+          "status": "ABSENT"
+        },
+        "remediation-19": {
+          "status": "ABSENT"
+        },
+        "remediation-20": {
+          "status": "ABSENT"
+        },
+        "remediation-21": {
+          "status": "ABSENT"
+        },
+        "remediation-22": {
+          "status": "ABSENT"
+        },
+        "remediation-23": {
+          "status": "ABSENT"
+        },
+        "remediation-24": {
+          "status": "CONSERVÉ",
+          "raison": "La structure est pilotée par les opérations, avec un tableau de repères communs."
+        },
+        "remediation-25": {
+          "status": "CONSERVÉ",
+          "raison": "La séparation entre les ouvertures wolfcraft et entre les charges Stanley reçoit l’espace nécessaire."
+        },
+        "remediation-26": {
+          "status": "CONSERVÉ",
+          "raison": "Les sections nomment les vérifications."
+        },
+        "remediation-27": {
+          "status": "ABSENT"
+        },
+        "remediation-28": {
+          "status": "CONSERVÉ",
+          "raison": "Les exemples de 95 et 200 mm montrent un cas de choix."
+        },
+        "remediation-29": {
+          "status": "ABSENT"
+        },
+        "remediation-30": {
+          "status": "CONSERVÉ",
+          "raison": "Le vocabulaire établis pliants, mors et serre-joints est conservé."
+        },
+        "remediation-31": {
+          "status": "CONSERVÉ",
+          "raison": "Le tableau rend utiles les différences de hauteur et de serrage sur une seule lecture."
+        }
+      }
+    },
+    {
+      "name": "seo-onpage",
+      "status": "OK",
+      "checked": "Contrôle H1, title, description et liens internes.",
+      "corrected": "Ajoute le guide de mesures et la méthodologie.",
+      "evidence": "etablis-atelier/pliants/index.html"
+    },
+    {
+      "name": "seo-technical",
+      "status": "OK",
+      "checked": "Rendu à jour, canonical et hreflang auto-référents, robots noindex,follow.",
+      "corrected": "Tableau avec légende, en-têtes et style responsive existant.",
+      "evidence": "etablis-atelier/pliants/index.html"
+    },
+    {
+      "name": "editorial-qa",
+      "status": "OK",
+      "checked": "Vérifie les sources, les limites et l’utilité sans offre commerciale.",
+      "corrected": "Distingue un pliant pour travailler du meuble utilisé pour ranger les outils.",
+      "evidence": ".content/reviews/pliants.md"
+    },
+    {
+      "name": "PUBLISH_REVIEW",
+      "status": "OK",
+      "checked": "Relit les recommandations contre les sources et contrôle le HTML généré.",
+      "corrected": "Le comparatif documentaire est prêt pour validation humaine.",
+      "evidence": ".content/reviews/pliants.md",
+      "result": "PASS — READY_FOR_HUMAN_VALIDATION",
+      "rendered_html": "etablis-atelier/pliants/index.html",
+      "rendered_sha256": "c71536187afcf1dec78df79269b6b509e2b5ad739c6acc6587d9e7cdb1060ef1"
+    }
+  ]
+}
