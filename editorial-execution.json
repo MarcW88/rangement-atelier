@@ -1,15 +1,14 @@
 {
+  "shared_source_paths": [
+    "atelier-pages.json",
+    "scripts/build_atelier.py"
+  ],
   "guide": {
     "active": true,
     "paths": [
-      "guides/mesurer-emplacement-servante/index.html",
-      "guides/compatibilite-modules-servante/index.html"
+      "guides/*/index.html"
     ],
     "source_paths": [
-      "guides/mesurer-emplacement-servante/index.html",
-      "guides/compatibilite-modules-servante/index.html",
-      "atelier-pages.json",
-      "scripts/build_atelier.py",
       ".content/pages/mesurer-emplacement-servante.html",
       ".content/pages/compatibilite-modules-servante.html"
     ],
@@ -24,9 +23,7 @@
     "paths": [
       "usages/*.html"
     ],
-    "source_paths": [
-      "usages/*.html"
-    ],
+    "source_paths": [],
     "source_of_truth": "generator",
     "render_command": "python scripts/build_atelier.py",
     "config": null,
@@ -36,14 +33,9 @@
   "comparison": {
     "active": true,
     "paths": [
-      "servantes-atelier/compactes/index.html",
-      "servantes-atelier/vides-ou-equipees/index.html"
+      "servantes-atelier/*/index.html"
     ],
     "source_paths": [
-      "servantes-atelier/compactes/index.html",
-      "servantes-atelier/vides-ou-equipees/index.html",
-      "atelier-pages.json",
-      "scripts/build_atelier.py",
       ".content/pages/compactes.html",
       ".content/pages/vides-ou-equipees.html"
     ],
@@ -58,9 +50,7 @@
     "paths": [
       "marques/*.html"
     ],
-    "source_paths": [
-      "marques/*.html"
-    ],
+    "source_paths": [],
     "source_of_truth": "generator",
     "render_command": "python scripts/build_atelier.py",
     "config": null,
@@ -72,9 +62,7 @@
     "paths": [
       "bons-plans/*.html"
     ],
-    "source_paths": [
-      "bons-plans/*.html"
-    ],
+    "source_paths": [],
     "source_of_truth": "generator",
     "render_command": "python scripts/build_atelier.py",
     "config": null,
@@ -88,10 +76,6 @@
       "transparence-affiliation/index.html"
     ],
     "source_paths": [
-      "methodologie/index.html",
-      "transparence-affiliation/index.html",
-      "atelier-pages.json",
-      "scripts/build_atelier.py",
       ".content/pages/methodologie.html",
       ".content/pages/transparence-affiliation.html"
     ],
