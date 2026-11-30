@@ -113,5 +113,16 @@
       "/methodologie/"
     ],
     "article": "coffres-de-servante"
+  },
+  "/coffres-outils/caisses-empilables/": {
+    "section": "comparison",
+    "title": "Caisses à outils empilables : Bosch, Makita, DeWalt et Milwaukee",
+    "summary": "Choisissez une caisse qui se clipse à vos coffrets et reste accessible dans la pile. Comparez les couvercles, les tiroirs et les possibilités d’adaptation.",
+    "links": [
+      "/coffres-outils/coffres-de-servante/",
+      "/guides/compatibilite-modules-servante/",
+      "/methodologie/"
+    ],
+    "article": "caisses-empilables"
   }
 }

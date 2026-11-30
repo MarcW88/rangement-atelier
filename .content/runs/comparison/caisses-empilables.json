@@ -1,0 +1,994 @@
+{
+  "workflow": "comparison-content-workflow",
+  "type": "USAGE",
+  "context": {
+    "usage-context": true
+  },
+  "steps": [
+    {
+      "name": "seo-keyword",
+      "status": "OK",
+      "checked": "SERP de fiches, rayons multimarques et comparatifs de systèmes. Volumes et données GSC indisponibles.",
+      "corrected": "Centre l’URL sur le clipsage et l’accès aux outils dans une pile.",
+      "evidence": ".content/briefs/caisses-empilables.md"
+    },
+    {
+      "name": "jobs-to-be-done",
+      "status": "OK",
+      "checked": "Reprendre un outil utilisé souvent sans enlever les coffrets au-dessus.",
+      "corrected": "Distingue les consommables repris à chaque intervention et les machines rarement sorties.",
+      "evidence": ".content/pages/caisses-empilables.html"
+    },
+    {
+      "name": "evidence-based-reviews",
+      "status": "OK",
+      "checked": "Quatre références nommées dont un module frontal. Les recommandations reposent sur les fonctions documentées.",
+      "corrected": "Les limites de fermeture et de place restent propres à la configuration.",
+      "evidence": ".content/briefs/caisses-empilables.md"
+    },
+    {
+      "name": "evidence-register",
+      "status": "OK",
+      "checked": "Associe chaque cote, type d’accès et compatibilité à une fiche.",
+      "corrected": "Laisse visibles les deux hauteurs dans la documentation du MAKPAC 821551-8.",
+      "evidence": ".content/briefs/caisses-empilables.md"
+    },
+    {
+      "name": "affiliate-value",
+      "status": "OK",
+      "checked": "Le lecteur peut comparer les dépenses supplémentaires et faire un essai à blanc.",
+      "corrected": "Explique quand garder ses coffrets et les disposer côte à côte.",
+      "evidence": ".content/pages/caisses-empilables.html"
+    },
+    {
+      "name": "comparison-decision",
+      "status": "OK",
+      "checked": "Choix selon l’existant, le mode d’accès et le rangement ouvert.",
+      "corrected": "Donne un verdict par situation, sans appliquer la même charge à tous les modules.",
+      "evidence": ".content/briefs/caisses-empilables.md"
+    },
+    {
+      "name": "brief",
+      "status": "OK",
+      "checked": "Cible, critères, sources et progression établis avant rédaction.",
+      "corrected": "Réserve le choix d’une base de transport à la page sur les caisses à roulettes.",
+      "evidence": ".content/briefs/caisses-empilables.md"
+    },
+    {
+      "name": "writing",
+      "status": "OK",
+      "checked": "Ouvre sur les embouts sous la scie, puis sépare l’accès dans la pile de l’extension du parc.",
+      "corrected": "Ajoute un contrôle en position ouverte pour confronter la configuration aux contraintes du garage.",
+      "evidence": ".content/pages/caisses-empilables.html"
+    },
+    {
+      "name": "fact-check",
+      "status": "OK",
+      "checked": "Relit les dimensions, capacités, modes d’accès et montages contre leurs fiches.",
+      "corrected": "Rattache la capacité de 50 kg au DS400 seul.",
+      "evidence": ".content/briefs/caisses-empilables.md",
+      "findings": {
+        "claim-01": {
+          "status": "ABSENT"
+        },
+        "claim-02": {
+          "status": "CORRIGÉ",
+          "avant": "DeWalt annonce un joint IP65 et une capacité de chargement de 50 kg pour l’ensemble de la pile.",
+          "après": "DeWalt annonce un indice IP65 et jusqu’à 50 kg de chargement pour le DS400. La charge admissible de la pile ne se déduit pas de ce chiffre."
+        },
+        "claim-03": {
+          "status": "CONSERVÉ",
+          "raison": "Le sens ToughSystem vers TSTAK ou Pro-Stack est attesté par la fiche du plateau. Les autres associations ne sont pas déduites de l’emprise."
+        },
+        "claim-04": {
+          "status": "ABSENT"
+        },
+        "claim-05": {
+          "status": "ABSENT"
+        },
+        "claim-06": {
+          "status": "CONSERVÉ",
+          "raison": "La fiche Bosch documente les cotes intérieures et extérieures. La fiche du MAKPAC donne deux hauteurs, reprises avec leur contexte."
+        },
+        "claim-07": {
+          "status": "ABSENT"
+        },
+        "claim-08": {
+          "status": "CONSERVÉ",
+          "raison": "L’indice IP65 est attribué au DS400 et n’est pas appliqué au système entier."
+        },
+        "claim-09": {
+          "status": "CONSERVÉ",
+          "raison": "Le godet du DS400 est annoncé dans la description de la référence."
+        },
+        "claim-10": {
+          "status": "CONSERVÉ",
+          "raison": "Les versions sont précisées par référence, dont le type 3 MAKPAC et le PACKOUT à deux tiroirs."
+        },
+        "claim-11": {
+          "status": "ABSENT"
+        },
+        "claim-12": {
+          "status": "ABSENT"
+        },
+        "claim-13": {
+          "status": "ABSENT"
+        },
+        "claim-14": {
+          "status": "ABSENT"
+        },
+        "source-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les fiches Bosch, Makita et DeWalt ainsi que le catalogue Milwaukee documentent les fonctions citées."
+        },
+        "source-02": {
+          "status": "ABSENT"
+        },
+        "source-03": {
+          "status": "CONSERVÉ",
+          "raison": "La fiche Prolians de la référence 4932472129 documente les 11 kg par tiroir. Aucune condition commerciale n’en est extraite."
+        },
+        "source-04": {
+          "status": "ABSENT"
+        },
+        "source-05": {
+          "status": "ABSENT"
+        },
+        "source-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les cotes, le sens de montage et l’accès en pile reprennent les documents fabricants disponibles."
+        },
+        "review-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les chiffres, compatibilités et caractéristiques apparaissent dans le registre."
+        },
+        "review-02": {
+          "status": "CONSERVÉ",
+          "raison": "Le registre distingue les faits publiés, le calcul d’exemple et la divergence non résolue."
+        },
+        "review-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les références fabricant relient chaque recommandation à une fiche ou un catalogue."
+        },
+        "review-04": {
+          "status": "CONSERVÉ",
+          "raison": "Les données établies sont attribuées. La paire 210/215 mm reste signalée."
+        },
+        "review-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le plafond de 50 kg a été rattaché à la référence DS400 sur la base de sa fiche."
+        },
+        "review-06": {
+          "status": "CONSERVÉ",
+          "raison": "La hauteur réelle du MAKPAC et l’ouverture de la pile dans la niche restent à mesurer."
+        },
+        "experience-01": {
+          "status": "ABSENT"
+        },
+        "experience-02": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "humanizer",
+      "status": "OK",
+      "checked": "Vérifie les 39 patterns pour la prose, les titres et les transitions.",
+      "corrected": "Remplace la priorité abstraite à la compatibilité par la référence à relever.",
+      "evidence": ".content/pages/caisses-empilables.html",
+      "findings": {
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "CONSERVÉ",
+          "raison": "Répéter caisse, coffret et tiroir aux endroits où ils désignent des formats différents."
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "CONSERVÉ",
+          "raison": "Le gras repère les deux références expliquées dans les paragraphes sans H3."
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "CONSERVÉ",
+          "raison": "La casse des marques et des gammes suit les fiches."
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "CORRIGÉ",
+          "avant": "Privilégiez la compatibilité. Relevez le nom du système et la référence de la caisse qui recevra le nouveau module.",
+          "après": "Relevez le nom du système et la référence de la caisse qui recevra le nouveau module."
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "pattern-25": {
+          "status": "ABSENT"
+        },
+        "pattern-26": {
+          "status": "ABSENT"
+        },
+        "pattern-27": {
+          "status": "ABSENT"
+        },
+        "pattern-28": {
+          "status": "ABSENT"
+        },
+        "pattern-29": {
+          "status": "ABSENT"
+        },
+        "pattern-30": {
+          "status": "ABSENT"
+        },
+        "pattern-31": {
+          "status": "ABSENT"
+        },
+        "pattern-32": {
+          "status": "ABSENT"
+        },
+        "pattern-33": {
+          "status": "ABSENT"
+        },
+        "pattern-34": {
+          "status": "CONSERVÉ",
+          "raison": "La question d’ouverture demande au lecteur d’identifier l’outil qu’il reprend souvent."
+        },
+        "pattern-35": {
+          "status": "ABSENT"
+        },
+        "pattern-36": {
+          "status": "ABSENT"
+        },
+        "pattern-37": {
+          "status": "ABSENT"
+        },
+        "pattern-38": {
+          "status": "ABSENT"
+        },
+        "pattern-39": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "general-writing",
+      "status": "OK",
+      "checked": "Vérifie que le lecteur peut appliquer les cotes intérieures à son calage.",
+      "corrected": "Distingue la marge théorique de 9 mm et le cas avec 10 mm de calage.",
+      "evidence": ".content/pages/caisses-empilables.html",
+      "findings": {
+        "principle-01": {
+          "status": "CONSERVÉ",
+          "raison": "Conserve les mots d’atelier, dont embouts, douilles, calage et godet."
+        },
+        "principle-02": {
+          "status": "CONSERVÉ",
+          "raison": "Le texte s’adresse au lecteur qui possède des caisses et cherche à les ranger sous ou près d’un établi."
+        },
+        "principle-03": {
+          "status": "CONSERVÉ",
+          "raison": "La modification de clarté est locale et conserve les données de Bosch."
+        },
+        "principle-04": {
+          "status": "CONSERVÉ",
+          "raison": "La première scène montre le coût concret d’un embout au bas d’une pile."
+        },
+        "principle-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le choix de chaque format reste près de sa condition d’accès."
+        },
+        "principle-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les 105 et 10 mm sont les valeurs d’un exemple de calcul et n’ajoutent aucun fait produit."
+        },
+        "principle-07": {
+          "status": "CONSERVÉ",
+          "raison": "La hauteur du coffret et la hauteur utile ne sont pas confondues."
+        },
+        "principle-08": {
+          "status": "CONSERVÉ",
+          "raison": "Bosch indique les cotes et le lecteur mesure son outil garni."
+        },
+        "principle-09": {
+          "status": "CONSERVÉ",
+          "raison": "Les paragraphes servent une décision de référence, de disposition ou de mesure."
+        },
+        "principle-10": {
+          "status": "CONSERVÉ",
+          "raison": "L’exemple sépare la marge théorique de l’épaisseur du calage."
+        },
+        "principle-11": {
+          "status": "CORRIGÉ",
+          "avant": "Un outil de 105 mm tient donc. Mesurez aussi une poignée saillante ou un mandrin qui dépasse du calage.",
+          "après": "Un outil de 105 mm de haut laisse 9 mm sur le papier. Si le calage le surélève de 10 mm, l’ensemble atteint déjà 115 mm. Mesurez l’outil et son calage ensemble avant de choisir."
+        },
+        "principle-12": {
+          "status": "CONSERVÉ",
+          "raison": "Préserve les cotes publiées et distingue le cas illustratif de la fiche."
+        },
+        "principle-13": {
+          "status": "CONSERVÉ",
+          "raison": "Les consignes utilisent relever, pivoter, tirer, mesurer et attraper."
+        },
+        "principle-14": {
+          "status": "CONSERVÉ",
+          "raison": "Le tiroir s’ouvre en façade, le couvercle pivote et les attaches s’engagent."
+        },
+        "principle-15": {
+          "status": "CONSERVÉ",
+          "raison": "L’exemple des embouts et de la scie donne une situation précise."
+        },
+        "principle-16": {
+          "status": "CONSERVÉ",
+          "raison": "La progression par accès, extension, puis vérification a été conservée."
+        },
+        "word-rule-01": {
+          "status": "ABSENT"
+        },
+        "word-rule-02": {
+          "status": "ABSENT"
+        },
+        "word-rule-03": {
+          "status": "ABSENT"
+        },
+        "word-rule-04": {
+          "status": "ABSENT"
+        },
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "ABSENT"
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "CONSERVÉ",
+          "raison": "Les termes propres aux gammes ne sont pas remplacés par des synonymes flous."
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "ABSENT"
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le calcul de dégagement ne modifie aucun fait annoncé par Bosch."
+        },
+        "meaning-and-voice-02": {
+          "status": "CONSERVÉ",
+          "raison": "Le registre reste celui du garage et du chantier, à hauteur d’établi."
+        },
+        "meaning-and-voice-03": {
+          "status": "CONSERVÉ",
+          "raison": "Le test de reprise de l’outil en situation est conservé."
+        },
+        "meaning-and-voice-04": {
+          "status": "CONSERVÉ",
+          "raison": "La correction est limitée à l’exemple de fermeture du coffret."
+        },
+        "meaning-and-voice-05": {
+          "status": "CONSERVÉ",
+          "raison": "La scie et les embouts restent dans la première scène."
+        },
+        "meaning-and-voice-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les restrictions sont conservées près des références."
+        },
+        "meaning-and-voice-07": {
+          "status": "CONSERVÉ",
+          "raison": "Les deux familles d’arbitrages restent les titres de section."
+        },
+        "meaning-and-voice-08": {
+          "status": "CONSERVÉ",
+          "raison": "Les mesures et l’effet du calage sont répartis en phrases courtes."
+        },
+        "clarity-01": {
+          "status": "CONSERVÉ",
+          "raison": "Chaque paragraphe donne un mode d’accès, un cas d’usage ou une mesure."
+        },
+        "clarity-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les cotes Bosch, la divergence Makita et la charge du DS400 restent attribuées."
+        },
+        "clarity-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les phrases techniques nomment la fiche qui indique la cote et le lecteur qui vérifie la place."
+        },
+        "clarity-04": {
+          "status": "ABSENT"
+        },
+        "clarity-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le sujet et le verbe concordent sur chaque mode d’ouverture."
+        },
+        "slop-patterns-01": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-02": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-03": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-04": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-06": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-07": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-08": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-09": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-10": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-11": {
+          "status": "CONSERVÉ",
+          "raison": "Les trois coûts du dernier paragraphe relèvent des ajouts nécessaires au même devis."
+        },
+        "slop-patterns-12": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-13": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-14": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-15": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-16": {
+          "status": "CONSERVÉ",
+          "raison": "Les titres de sections et les liens fabricants ont été relus après rédaction."
+        },
+        "slop-patterns-17": {
+          "status": "CONSERVÉ",
+          "raison": "La description a été relue après les passes et annonce les modes d’accès effectivement traités."
+        },
+        "slop-patterns-18": {
+          "status": "CONSERVÉ",
+          "raison": "La fin du cas Milwaukee borne l’usage de la valeur par tiroir."
+        },
+        "slop-patterns-19": {
+          "status": "CONSERVÉ",
+          "raison": "Les intertitres expliquent l’accès, l’extension et la mesure en position ouverte."
+        },
+        "slop-patterns-20": {
+          "status": "CONSERVÉ",
+          "raison": "Le coût et la place à réserver suivent les exemples par modèle sans en refaire le résumé."
+        },
+        "final-read-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les passages consacrés à l’accès et à l’extension utilisent des structures différentes."
+        },
+        "final-read-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les termes précis et le cas d’usage concret restent cohérents avec Rangement Atelier."
+        },
+        "final-read-03": {
+          "status": "CONSERVÉ",
+          "raison": "Chaque recommandation a été relue avec ses conditions dans le paragraphe."
+        },
+        "final-read-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le HTML source et la revue contiennent respectivement le texte complet et le changement de formulation."
+        },
+        "final-read-05": {
+          "status": "ABSENT"
+        },
+        "final-read-06": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "anti-ai-slop",
+      "status": "OK",
+      "checked": "Recherche les conseils interchangeables et la symétrie artificielle.",
+      "corrected": "Donne la condition concrète pour poser les coffrets côte à côte.",
+      "evidence": ".content/pages/caisses-empilables.html",
+      "findings": {
+        "review-rule-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le rapport décrit une formulation vague et son effet sur la décision du lecteur."
+        },
+        "review-rule-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les H3 sont utiles pour distinguer l’accès par couvercle et par tiroir."
+        },
+        "review-rule-03": {
+          "status": "CONSERVÉ",
+          "raison": "La structure est liée aux manières de prendre un outil dans la pile."
+        },
+        "review-rule-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le constat se rapporte à la phrase du brouillon sur une approche plus flexible."
+        },
+        "review-rule-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le remplacement précise la place et la fréquence de déplacement qui rendent le rangement latéral utile."
+        },
+        "review-rule-06": {
+          "status": "CONSERVÉ",
+          "raison": "Le comparatif est en français, reste documentaire et suit les limites de ses sources."
+        },
+        "workflow-check-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le lecteur doit sélectionner un module compatible qu’il pourra ouvrir à son emplacement."
+        },
+        "workflow-check-02": {
+          "status": "CONSERVÉ",
+          "raison": "Comparatif d’aide à la décision pour étendre ou organiser des coffrets."
+        },
+        "workflow-check-03": {
+          "status": "CONSERVÉ",
+          "raison": "Le texte donne un critère d’achat mesurable et une alternative sans rachat."
+        },
+        "workflow-check-04": {
+          "status": "CONSERVÉ",
+          "raison": "Contrôle de la prose et de l’architecture sur l’accès dans une pile."
+        },
+        "workflow-check-05": {
+          "status": "CONSERVÉ",
+          "raison": "La faiblesse relevée concerne le verdict au dernier paragraphe, sans score global."
+        },
+        "workflow-check-06": {
+          "status": "CONSERVÉ",
+          "raison": "Remplace l’hypothèse abstraite de flexibilité par un emplacement assez large."
+        },
+        "workflow-check-07": {
+          "status": "CONSERVÉ",
+          "raison": "Le rendu HTML est accompagné du rapport et de la trace."
+        },
+        "signal-01": {
+          "status": "ABSENT"
+        },
+        "signal-02": {
+          "status": "ABSENT"
+        },
+        "signal-03": {
+          "status": "ABSENT"
+        },
+        "signal-04": {
+          "status": "ABSENT"
+        },
+        "signal-05": {
+          "status": "CORRIGÉ",
+          "avant": "Vous pouvez toutefois envisager une approche plus flexible. Si vous sortez rarement les caisses de l’atelier, deux coffrets côte à côte peuvent rester plus accessibles qu’une nouvelle tour.",
+          "après": "Si vos caisses restent à l’atelier et qu’une étagère assez large est libre, posez-les côte à côte pour garder leurs couvercles accessibles."
+        },
+        "signal-06": {
+          "status": "ABSENT"
+        },
+        "signal-07": {
+          "status": "ABSENT"
+        },
+        "signal-08": {
+          "status": "ABSENT"
+        },
+        "signal-09": {
+          "status": "ABSENT"
+        },
+        "signal-10": {
+          "status": "ABSENT"
+        },
+        "signal-11": {
+          "status": "ABSENT"
+        },
+        "signal-12": {
+          "status": "ABSENT"
+        },
+        "signal-13": {
+          "status": "ABSENT"
+        },
+        "signal-14": {
+          "status": "ABSENT"
+        },
+        "signal-15": {
+          "status": "ABSENT"
+        },
+        "signal-16": {
+          "status": "ABSENT"
+        },
+        "signal-17": {
+          "status": "ABSENT"
+        },
+        "signal-18": {
+          "status": "ABSENT"
+        },
+        "signal-19": {
+          "status": "ABSENT"
+        },
+        "signal-20": {
+          "status": "ABSENT"
+        },
+        "signal-21": {
+          "status": "ABSENT"
+        },
+        "signal-22": {
+          "status": "ABSENT"
+        },
+        "signal-23": {
+          "status": "ABSENT"
+        },
+        "signal-24": {
+          "status": "ABSENT"
+        },
+        "signal-25": {
+          "status": "ABSENT"
+        },
+        "signal-26": {
+          "status": "ABSENT"
+        },
+        "signal-27": {
+          "status": "ABSENT"
+        },
+        "signal-28": {
+          "status": "ABSENT"
+        },
+        "signal-29": {
+          "status": "ABSENT"
+        },
+        "signal-30": {
+          "status": "ABSENT"
+        },
+        "signal-31": {
+          "status": "ABSENT"
+        },
+        "signal-32": {
+          "status": "ABSENT"
+        },
+        "signal-33": {
+          "status": "ABSENT"
+        },
+        "signal-34": {
+          "status": "ABSENT"
+        },
+        "signal-35": {
+          "status": "ABSENT"
+        },
+        "signal-36": {
+          "status": "ABSENT"
+        },
+        "signal-37": {
+          "status": "ABSENT"
+        },
+        "signal-38": {
+          "status": "ABSENT"
+        },
+        "signal-39": {
+          "status": "ABSENT"
+        },
+        "signal-40": {
+          "status": "ABSENT"
+        },
+        "signal-41": {
+          "status": "ABSENT"
+        },
+        "signal-42": {
+          "status": "ABSENT"
+        },
+        "signal-43": {
+          "status": "ABSENT"
+        },
+        "signal-44": {
+          "status": "ABSENT"
+        },
+        "signal-45": {
+          "status": "ABSENT"
+        },
+        "signal-46": {
+          "status": "ABSENT"
+        },
+        "signal-47": {
+          "status": "ABSENT"
+        },
+        "signal-48": {
+          "status": "ABSENT"
+        },
+        "signal-49": {
+          "status": "ABSENT"
+        },
+        "signal-50": {
+          "status": "ABSENT"
+        },
+        "signal-51": {
+          "status": "ABSENT"
+        },
+        "signal-52": {
+          "status": "ABSENT"
+        },
+        "signal-53": {
+          "status": "ABSENT"
+        },
+        "signal-54": {
+          "status": "CONSERVÉ",
+          "raison": "Les intertitres et références en gras servent de repères de choix."
+        },
+        "signal-55": {
+          "status": "ABSENT"
+        },
+        "signal-56": {
+          "status": "CONSERVÉ",
+          "raison": "La formulation simple est utile à la distinction entre calage, couvercle et tiroir."
+        },
+        "signal-57": {
+          "status": "ABSENT"
+        },
+        "signal-58": {
+          "status": "ABSENT"
+        },
+        "signal-59": {
+          "status": "ABSENT"
+        },
+        "signal-60": {
+          "status": "ABSENT"
+        },
+        "signal-61": {
+          "status": "ABSENT"
+        },
+        "signal-62": {
+          "status": "ABSENT"
+        },
+        "remediation-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le coût concret est de soulever une caisse pour atteindre les embouts."
+        },
+        "remediation-02": {
+          "status": "ABSENT"
+        },
+        "remediation-03": {
+          "status": "CONSERVÉ",
+          "raison": "Donne la priorité à l’accès direct pour les consommables repris à chaque intervention."
+        },
+        "remediation-04": {
+          "status": "CONSERVÉ",
+          "raison": "Les quatre gammes suivent deux types de décision et ne reçoivent pas le même nombre de paragraphes."
+        },
+        "remediation-05": {
+          "status": "CONSERVÉ",
+          "raison": "Un seul paragraphe détaille le MAKPAC et son écart de hauteur."
+        },
+        "remediation-06": {
+          "status": "CONSERVÉ",
+          "raison": "Le bloc DeWalt détaille séparément le coffre et le passage à TSTAK."
+        },
+        "remediation-07": {
+          "status": "CONSERVÉ",
+          "raison": "Relever la gamme, puis vérifier l’ouverture, puis comparer les achats nécessaires."
+        },
+        "remediation-08": {
+          "status": "ABSENT"
+        },
+        "remediation-09": {
+          "status": "ABSENT"
+        },
+        "remediation-10": {
+          "status": "ABSENT"
+        },
+        "remediation-11": {
+          "status": "CONSERVÉ",
+          "raison": "Les 50 kg sont cités avec leur périmètre et les limites de comparaison."
+        },
+        "remediation-12": {
+          "status": "CONSERVÉ",
+          "raison": "Le registre date et nomme les fiches des quatre modèles."
+        },
+        "remediation-13": {
+          "status": "CONSERVÉ",
+          "raison": "L’accès Bosch en pile est attribué au fabricant et le dégagement est à mesurer."
+        },
+        "remediation-14": {
+          "status": "ABSENT"
+        },
+        "remediation-15": {
+          "status": "CONSERVÉ",
+          "raison": "La niche de 212 mm illustre pourquoi mesurer le coffret réel malgré la fiche."
+        },
+        "remediation-16": {
+          "status": "ABSENT"
+        },
+        "remediation-17": {
+          "status": "ABSENT"
+        },
+        "remediation-18": {
+          "status": "ABSENT"
+        },
+        "remediation-19": {
+          "status": "ABSENT"
+        },
+        "remediation-20": {
+          "status": "ABSENT"
+        },
+        "remediation-21": {
+          "status": "ABSENT"
+        },
+        "remediation-22": {
+          "status": "ABSENT"
+        },
+        "remediation-23": {
+          "status": "ABSENT"
+        },
+        "remediation-24": {
+          "status": "CONSERVÉ",
+          "raison": "L’article organise le choix par type d’accès et par parc existant."
+        },
+        "remediation-25": {
+          "status": "CONSERVÉ",
+          "raison": "L’écart Makita et le sens du montage DeWalt reçoivent l’espace nécessaire."
+        },
+        "remediation-26": {
+          "status": "CONSERVÉ",
+          "raison": "Les sections répondent à une action plutôt que de reprendre un inventaire de marques."
+        },
+        "remediation-27": {
+          "status": "ABSENT"
+        },
+        "remediation-28": {
+          "status": "CONSERVÉ",
+          "raison": "Les exemples de calage et de niche montrent ce qui change à quelques millimètres près."
+        },
+        "remediation-29": {
+          "status": "ABSENT"
+        },
+        "remediation-30": {
+          "status": "CONSERVÉ",
+          "raison": "Le vocabulaire de caisses à outils empilables est repris directement."
+        },
+        "remediation-31": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "seo-onpage",
+      "status": "OK",
+      "checked": "Contrôle H1, title, description et liens internes.",
+      "corrected": "Lie la page voisine, la vérification des modules et la méthodologie.",
+      "evidence": "coffres-outils/caisses-empilables/index.html"
+    },
+    {
+      "name": "seo-technical",
+      "status": "OK",
+      "checked": "Rendu à jour, canonical et hreflang auto-référents, robots noindex,follow.",
+      "corrected": "Conserve le rendu standard, un seul H1 et aucun schéma de note ou de test.",
+      "evidence": "coffres-outils/caisses-empilables/index.html"
+    },
+    {
+      "name": "editorial-qa",
+      "status": "OK",
+      "checked": "Vérifie les sources, les limites et l’utilité du verdict sans liens commerciaux.",
+      "corrected": "Conserve l’écart Makita et sépare le sujet des bases roulantes et des coffres de servante.",
+      "evidence": ".content/reviews/caisses-empilables.md"
+    },
+    {
+      "name": "PUBLISH_REVIEW",
+      "status": "OK",
+      "checked": "Relit les données et le verdict sur le HTML généré. Valide les contrôles de rendu et de revue.",
+      "corrected": "Le comparatif documentaire est prêt pour validation humaine.",
+      "evidence": ".content/reviews/caisses-empilables.md",
+      "result": "PASS — READY_FOR_HUMAN_VALIDATION",
+      "rendered_html": "coffres-outils/caisses-empilables/index.html",
+      "rendered_sha256": "a159ab7b5442c6145d8fd51e06fd47312c0fc01594d80d24604d356f61f9feaf"
+    }
+  ]
+}

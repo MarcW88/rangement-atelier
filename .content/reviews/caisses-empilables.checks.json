@@ -1,0 +1,19 @@
+{
+  "url": "/coffres-outils/caisses-empilables/",
+  "sha256": "ee44df1087a3643ca4ec42c07fd50ad0f4251d9a927b5858d2bcb774a269a4da",
+  "workflow": "comparison-content-workflow",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "SERP de fiches, rayons multimarques et comparatifs de systèmes. Volumes et données GSC indisponibles. Centre l’URL sur le clipsage et l’accès aux outils dans une pile.",
+    "preuves": "Associe chaque cote, type d’accès et compatibilité à une fiche. Laisse visibles les deux hauteurs dans la documentation du MAKPAC 821551-8.",
+    "brief_et_plan": "Cible, critères, sources et progression établis avant rédaction. Réserve le choix d’une base de transport à la page sur les caisses à roulettes.",
+    "redaction": "Ouvre sur les embouts sous la scie, puis sépare l’accès dans la pile de l’extension du parc. Ajoute un contrôle en position ouverte pour confronter la configuration aux contraintes du garage.",
+    "fact-check": "Relit les dimensions, capacités, modes d’accès et montages contre leurs fiches. Rattache la capacité de 50 kg au DS400 seul.",
+    "humanizer": "Vérifie les 39 patterns pour la prose, les titres et les transitions. Remplace la priorité abstraite à la compatibilité par la référence à relever.",
+    "general-writing": "Vérifie que le lecteur peut appliquer les cotes intérieures à son calage. Distingue la marge théorique de 9 mm et le cas avec 10 mm de calage.",
+    "anti-ai-slop": "Recherche les conseils interchangeables et la symétrie artificielle. Donne la condition concrète pour poser les coffrets côte à côte.",
+    "maillage": "Contrôle H1, title, description et liens internes. Lie la page voisine, la vérification des modules et la méthodologie.",
+    "seo-et-qa": "Rendu à jour, canonical et hreflang auto-référents, robots noindex,follow. Conserve le rendu standard, un seul H1 et aucun schéma de note ou de test.",
+    "revue-finale": "Relit les données et le verdict sur le HTML généré. Valide les contrôles de rendu et de revue. Le comparatif documentaire est prêt pour validation humaine."
+  }
+}
