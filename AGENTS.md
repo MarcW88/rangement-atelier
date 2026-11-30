@@ -1,5 +1,7 @@
 # Instructions du dépôt
 
+Les agents sont dans .agents/, installés depuis MarcW88/site-agents par sync-agents.sh (version dans agents.lock). Ne jamais modifier .agents/ ici. Pages, sources, traces, plans et PR éditoriales : toujours dans ce dépôt. Pour modifier un agent : PR sur MarcW88/site-agents, nouvelle version, puis sync-agents.sh dans chaque site.
+
 Les pages Atelier sont produites par scripts/build_atelier.py. Modifier ses sources, puis lancer le render_command de la rubrique (editorial-execution.json) avant PUBLISH_REVIEW, et calculer rendered_sha256 sur le HTML obtenu. Ne jamais modifier à la main un HTML généré par build_atelier.py.
 
 Lire site-profile.md avant toute tâche éditoriale.
