@@ -1,0 +1,984 @@
+{
+  "workflow": "comparison-content-workflow",
+  "type": "USAGE",
+  "context": {
+    "usage-context": true
+  },
+  "steps": [
+    {
+      "name": "seo-keyword",
+      "status": "OK",
+      "checked": "Rayons, panneaux seuls et accessoires dans les résultats. Volumes et GSC indisponibles.",
+      "corrected": "Centre cette page sur le choix du panneau et de ses supports.",
+      "evidence": ".content/briefs/panneaux-perfores.md"
+    },
+    {
+      "name": "jobs-to-be-done",
+      "status": "OK",
+      "checked": "Libérer le plateau et reprendre chaque outil sans gêne.",
+      "corrected": "Part de la disposition des outils et de la course de retrait.",
+      "evidence": ".content/briefs/panneaux-perfores.md"
+    },
+    {
+      "name": "evidence-based-reviews",
+      "status": "OK",
+      "checked": "Trois références avec caractéristiques documentées.",
+      "corrected": "Les dimensions et limites ne sont pas extrapolées aux autres gammes.",
+      "evidence": ".content/briefs/panneaux-perfores.md"
+    },
+    {
+      "name": "evidence-register",
+      "status": "OK",
+      "checked": "Associe cotes, perforations, supports et charges aux fiches.",
+      "corrected": "Distingue panneau, crochet et fixation.",
+      "evidence": ".content/briefs/panneaux-perfores.md"
+    },
+    {
+      "name": "affiliate-value",
+      "status": "OK",
+      "checked": "Compare le coût avec les supports nécessaires et l’option d’un rail.",
+      "corrected": "Le gabarit et la course de retrait se vérifient sans achat.",
+      "evidence": ".content/pages/panneaux-perfores.html"
+    },
+    {
+      "name": "comparison-decision",
+      "status": "OK",
+      "checked": "Compare petit format, atelier intermédiaire et panneau large sous étagère.",
+      "corrected": "Conditionne chaque choix aux outils et à leurs supports.",
+      "evidence": ".content/briefs/panneaux-perfores.md"
+    },
+    {
+      "name": "brief",
+      "status": "OK",
+      "checked": "Intention, périmètre, critères et sources posés avant la rédaction.",
+      "corrected": "Réserve les rails et les bacs à leurs comparatifs.",
+      "evidence": ".content/briefs/panneaux-perfores.md"
+    },
+    {
+      "name": "writing",
+      "status": "OK",
+      "checked": "Ouvre sur le retrait d’une clé et développe trois cas.",
+      "corrected": "Termine par la géométrie des crochets, les charges et le devis complet.",
+      "evidence": ".content/pages/panneaux-perfores.html"
+    },
+    {
+      "name": "fact-check",
+      "status": "OK",
+      "checked": "Relit les cotes, composants et capacités sur les fiches et catalogues.",
+      "corrected": "Rattache les 50 kg au panneau WSS, sans les attribuer à un crochet.",
+      "evidence": ".content/briefs/panneaux-perfores.md",
+      "findings": {
+        "claim-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les fibres de bois sont attribuées à la fiche SKÅDIS 003.208.03."
+        },
+        "claim-02": {
+          "status": "CORRIGÉ",
+          "avant": "Les 50 kg annoncés s’appliquent à chaque crochet.",
+          "après": "wolfcraft annonce une charge maximale de 50 kg pour le panneau. Cette valeur ne fixe pas la charge par crochet."
+        },
+        "claim-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les accessoires restent associés aux séries SKÅDIS, WSS ou CKS documentées."
+        },
+        "claim-04": {
+          "status": "ABSENT"
+        },
+        "claim-05": {
+          "status": "ABSENT"
+        },
+        "claim-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les dimensions et pas des trois panneaux sont distingués de la marge de retrait de l’exemple."
+        },
+        "claim-07": {
+          "status": "ABSENT"
+        },
+        "claim-08": {
+          "status": "CONSERVÉ",
+          "raison": "La charge est conditionnée au support, au panneau et au montage de la notice."
+        },
+        "claim-09": {
+          "status": "CONSERVÉ",
+          "raison": "Le rail SKÅDIS est inclus, les vis murales sont séparées et le kit CKS.K1 a sa référence."
+        },
+        "claim-10": {
+          "status": "CONSERVÉ",
+          "raison": "Les références 003.208.03, 6085000, 6091000 et PK.4G sont distinguées."
+        },
+        "claim-11": {
+          "status": "ABSENT"
+        },
+        "claim-12": {
+          "status": "ABSENT"
+        },
+        "claim-13": {
+          "status": "ABSENT"
+        },
+        "claim-14": {
+          "status": "ABSENT"
+        },
+        "source-01": {
+          "status": "CONSERVÉ",
+          "raison": "Fiches et catalogues des trois fabricants."
+        },
+        "source-02": {
+          "status": "ABSENT"
+        },
+        "source-03": {
+          "status": "ABSENT"
+        },
+        "source-04": {
+          "status": "ABSENT"
+        },
+        "source-05": {
+          "status": "ABSENT"
+        },
+        "source-06": {
+          "status": "CONSERVÉ",
+          "raison": "La charge du crochet simple est attribuée au catalogue de sa gamme."
+        },
+        "review-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le registre relève cotes, matière, charges et composants."
+        },
+        "review-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les cotes produits sont documentées et la course de 3 cm est illustrative."
+        },
+        "review-03": {
+          "status": "CONSERVÉ",
+          "raison": "Chaque recommandation a une fiche ou un catalogue lié."
+        },
+        "review-04": {
+          "status": "CONSERVÉ",
+          "raison": "Les valeurs documentées sont attribuées et les conclusions sur les fixations restent conditionnelles."
+        },
+        "review-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le plafond de 50 kg vient de la fiche du panneau et les 2 kg du catalogue des crochets."
+        },
+        "review-06": {
+          "status": "CONSERVÉ",
+          "raison": "Aucune charge de machine lourde extrapolée au SKÅDIS."
+        },
+        "experience-01": {
+          "status": "ABSENT"
+        },
+        "experience-02": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "humanizer",
+      "status": "OK",
+      "checked": "Relit la prose et les titres pour écarter les formulations vagues.",
+      "corrected": "Remplace la généralité sur l’organisation par le comptage des supports.",
+      "evidence": ".content/pages/panneaux-perfores.html",
+      "findings": {
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "CONSERVÉ",
+          "raison": "Crochet, support et panneau gardent des fonctions distinctes."
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "ABSENT"
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "CONSERVÉ",
+          "raison": "La casse des noms de gamme suit leurs fabricants."
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "CORRIGÉ",
+          "avant": "L’organisation fait toute la différence.",
+          "après": "Comptez les supports dont vous avez besoin pour votre disposition."
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "pattern-25": {
+          "status": "ABSENT"
+        },
+        "pattern-26": {
+          "status": "ABSENT"
+        },
+        "pattern-27": {
+          "status": "ABSENT"
+        },
+        "pattern-28": {
+          "status": "ABSENT"
+        },
+        "pattern-29": {
+          "status": "ABSENT"
+        },
+        "pattern-30": {
+          "status": "ABSENT"
+        },
+        "pattern-31": {
+          "status": "ABSENT"
+        },
+        "pattern-32": {
+          "status": "ABSENT"
+        },
+        "pattern-33": {
+          "status": "ABSENT"
+        },
+        "pattern-34": {
+          "status": "ABSENT"
+        },
+        "pattern-35": {
+          "status": "ABSENT"
+        },
+        "pattern-36": {
+          "status": "ABSENT"
+        },
+        "pattern-37": {
+          "status": "ABSENT"
+        },
+        "pattern-38": {
+          "status": "ABSENT"
+        },
+        "pattern-39": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "general-writing",
+      "status": "OK",
+      "checked": "Relit la consigne de compatibilité en suivant le geste du lecteur.",
+      "corrected": "Précise forme, largeur et pas sur les deux axes.",
+      "evidence": ".content/pages/panneaux-perfores.html",
+      "findings": {
+        "principle-01": {
+          "status": "CONSERVÉ",
+          "raison": "Conserve les termes débattement, pas, branche et décrocher."
+        },
+        "principle-02": {
+          "status": "CONSERVÉ",
+          "raison": "Le texte s’adresse au lecteur qui veut reprendre ses outils au-dessus de l’établi."
+        },
+        "principle-03": {
+          "status": "CONSERVÉ",
+          "raison": "La correction est limitée à la consigne de géométrie."
+        },
+        "principle-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le premier geste consiste à disposer les outils et tester leur retrait."
+        },
+        "principle-05": {
+          "status": "CONSERVÉ",
+          "raison": "La limite de charge reste près du produit concerné."
+        },
+        "principle-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les 33 cm illustrent une addition, sans devenir une cote fabricant."
+        },
+        "principle-07": {
+          "status": "CONSERVÉ",
+          "raison": "Conserve la nuance entre perforation, pas et place derrière le panneau."
+        },
+        "principle-08": {
+          "status": "CONSERVÉ",
+          "raison": "Le lecteur mesure et le fabricant donne la limite."
+        },
+        "principle-09": {
+          "status": "CONSERVÉ",
+          "raison": "Chaque paragraphe donne un choix, une limite ou une mesure."
+        },
+        "principle-10": {
+          "status": "CONSERVÉ",
+          "raison": "La consigne de mesure précède la définition du pas."
+        },
+        "principle-11": {
+          "status": "CORRIGÉ",
+          "avant": "Vérifiez la compatibilité des trous.",
+          "après": "Relevez la forme et la largeur d’une perforation, puis mesurez le pas horizontal et vertical."
+        },
+        "principle-12": {
+          "status": "CONSERVÉ",
+          "raison": "Conserve les tailles différentes des carrés et des entraxes."
+        },
+        "principle-13": {
+          "status": "CONSERVÉ",
+          "raison": "Disposez, relevez et comptez désignent des gestes concrets."
+        },
+        "principle-14": {
+          "status": "CONSERVÉ",
+          "raison": "La course de retrait s’ajoute à la longueur de la clé pour cet exemple."
+        },
+        "principle-15": {
+          "status": "CONSERVÉ",
+          "raison": "Les outils gardent leur place et leur forme dans le scénario."
+        },
+        "principle-16": {
+          "status": "CONSERVÉ",
+          "raison": "La progression disposition, exemples, compatibilité est conservée."
+        },
+        "word-rule-01": {
+          "status": "ABSENT"
+        },
+        "word-rule-02": {
+          "status": "ABSENT"
+        },
+        "word-rule-03": {
+          "status": "ABSENT"
+        },
+        "word-rule-04": {
+          "status": "ABSENT"
+        },
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "ABSENT"
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "ABSENT"
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "ABSENT"
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les mesures du pas et de la perforation explicitent le sens sans ajouter un fait produit."
+        },
+        "meaning-and-voice-02": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-03": {
+          "status": "CONSERVÉ",
+          "raison": "L’exemple de la clé conserve son détail utile."
+        },
+        "meaning-and-voice-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le détail de mesure tient en une phrase."
+        },
+        "meaning-and-voice-05": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-06": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-07": {
+          "status": "CONSERVÉ",
+          "raison": "Les paragraphes sur la disposition et la compatibilité gardent leurs fonctions."
+        },
+        "meaning-and-voice-08": {
+          "status": "ABSENT"
+        },
+        "clarity-01": {
+          "status": "CONSERVÉ",
+          "raison": "La section finale distingue les contrôles de forme, de charge et de coût."
+        },
+        "clarity-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les dimensions des trois panneaux restent attribuées."
+        },
+        "clarity-03": {
+          "status": "CONSERVÉ",
+          "raison": "Le lecteur relève d’abord la largeur puis mesure la grille."
+        },
+        "clarity-04": {
+          "status": "ABSENT"
+        },
+        "clarity-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le support s’engage, le crochet reçoit l’outil et le fabricant annonce une limite."
+        },
+        "slop-patterns-01": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-02": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-03": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-04": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-06": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-07": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-08": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-09": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-10": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-11": {
+          "status": "CONSERVÉ",
+          "raison": "Forme, largeur et pas sont des observations du même système de perforation."
+        },
+        "slop-patterns-12": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-13": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-14": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-15": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-16": {
+          "status": "CONSERVÉ",
+          "raison": "Le titre et les intertitres ont été relus sur le rendu."
+        },
+        "slop-patterns-17": {
+          "status": "CONSERVÉ",
+          "raison": "La méta-description reprend les critères du comparatif."
+        },
+        "slop-patterns-18": {
+          "status": "CONSERVÉ",
+          "raison": "Les paragraphes se terminent sur une vérification concrète."
+        },
+        "slop-patterns-19": {
+          "status": "CONSERVÉ",
+          "raison": "Les titres indiquent un geste ou un cas de choix."
+        },
+        "slop-patterns-20": {
+          "status": "CONSERVÉ",
+          "raison": "La disposition des outils précède les modèles et les mesures de compatibilité."
+        },
+        "final-read-01": {
+          "status": "CONSERVÉ",
+          "raison": "La recommandation IKEA, la charge WSS et la largeur Facom donnent des angles distincts."
+        },
+        "final-read-02": {
+          "status": "CONSERVÉ",
+          "raison": "La voix reste celle du lecteur qui range ses outils au mur."
+        },
+        "final-read-03": {
+          "status": "CONSERVÉ",
+          "raison": "La relecture suit les gestes de placement et de retrait."
+        },
+        "final-read-04": {
+          "status": "CONSERVÉ",
+          "raison": "La revue et le HTML source donnent les modifications et le texte complet."
+        },
+        "final-read-05": {
+          "status": "ABSENT"
+        },
+        "final-read-06": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "anti-ai-slop",
+      "status": "OK",
+      "checked": "Recherche les verdicts universels et les conseils interchangeables.",
+      "corrected": "Conditionne le choix du Facom à la largeur disponible sous l’étagère.",
+      "evidence": ".content/pages/panneaux-perfores.html",
+      "findings": {
+        "review-rule-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le constat concerne la recommandation universelle du brouillon."
+        },
+        "review-rule-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les intertitres facilitent le retour à une gamme."
+        },
+        "review-rule-03": {
+          "status": "CONSERVÉ",
+          "raison": "La priorité est la liberté de retirer chaque outil."
+        },
+        "review-rule-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le constat pointe le verdict initial sur tous les ateliers."
+        },
+        "review-rule-05": {
+          "status": "CONSERVÉ",
+          "raison": "La correction précise l’espace qui rend le panneau Facom pertinent."
+        },
+        "review-rule-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les limites de preuve et le format du site sont maintenus."
+        },
+        "workflow-check-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le lecteur doit sélectionner panneau et supports pour ses outils."
+        },
+        "workflow-check-02": {
+          "status": "CONSERVÉ",
+          "raison": "Comparatif conditionnel de familles de panneaux."
+        },
+        "workflow-check-03": {
+          "status": "CONSERVÉ",
+          "raison": "Vérifie que chaque référence répond à une disposition différente."
+        },
+        "workflow-check-04": {
+          "status": "CONSERVÉ",
+          "raison": "Contrôle la prose et le chemin de décision."
+        },
+        "workflow-check-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le verdict universel masque les contraintes de hauteur et de largeur."
+        },
+        "workflow-check-06": {
+          "status": "CONSERVÉ",
+          "raison": "Le remplacement conditionne le choix à l’espace sous étagère."
+        },
+        "workflow-check-07": {
+          "status": "CONSERVÉ",
+          "raison": "Le brief et la revue complètent le rendu."
+        },
+        "signal-01": {
+          "status": "ABSENT"
+        },
+        "signal-02": {
+          "status": "ABSENT"
+        },
+        "signal-03": {
+          "status": "ABSENT"
+        },
+        "signal-04": {
+          "status": "ABSENT"
+        },
+        "signal-05": {
+          "status": "CORRIGÉ",
+          "avant": "Ce panneau est le choix parfait pour tous les ateliers.",
+          "après": "Examinez cette référence si vous avez surtout de la largeur sous une étagère et voulez répartir vos clés sur plusieurs rangées."
+        },
+        "signal-06": {
+          "status": "ABSENT"
+        },
+        "signal-07": {
+          "status": "ABSENT"
+        },
+        "signal-08": {
+          "status": "ABSENT"
+        },
+        "signal-09": {
+          "status": "ABSENT"
+        },
+        "signal-10": {
+          "status": "ABSENT"
+        },
+        "signal-11": {
+          "status": "ABSENT"
+        },
+        "signal-12": {
+          "status": "ABSENT"
+        },
+        "signal-13": {
+          "status": "ABSENT"
+        },
+        "signal-14": {
+          "status": "ABSENT"
+        },
+        "signal-15": {
+          "status": "ABSENT"
+        },
+        "signal-16": {
+          "status": "ABSENT"
+        },
+        "signal-17": {
+          "status": "ABSENT"
+        },
+        "signal-18": {
+          "status": "ABSENT"
+        },
+        "signal-19": {
+          "status": "ABSENT"
+        },
+        "signal-20": {
+          "status": "ABSENT"
+        },
+        "signal-21": {
+          "status": "ABSENT"
+        },
+        "signal-22": {
+          "status": "ABSENT"
+        },
+        "signal-23": {
+          "status": "ABSENT"
+        },
+        "signal-24": {
+          "status": "ABSENT"
+        },
+        "signal-25": {
+          "status": "ABSENT"
+        },
+        "signal-26": {
+          "status": "ABSENT"
+        },
+        "signal-27": {
+          "status": "ABSENT"
+        },
+        "signal-28": {
+          "status": "ABSENT"
+        },
+        "signal-29": {
+          "status": "ABSENT"
+        },
+        "signal-30": {
+          "status": "ABSENT"
+        },
+        "signal-31": {
+          "status": "ABSENT"
+        },
+        "signal-32": {
+          "status": "ABSENT"
+        },
+        "signal-33": {
+          "status": "ABSENT"
+        },
+        "signal-34": {
+          "status": "ABSENT"
+        },
+        "signal-35": {
+          "status": "ABSENT"
+        },
+        "signal-36": {
+          "status": "ABSENT"
+        },
+        "signal-37": {
+          "status": "ABSENT"
+        },
+        "signal-38": {
+          "status": "ABSENT"
+        },
+        "signal-39": {
+          "status": "ABSENT"
+        },
+        "signal-40": {
+          "status": "ABSENT"
+        },
+        "signal-41": {
+          "status": "ABSENT"
+        },
+        "signal-42": {
+          "status": "ABSENT"
+        },
+        "signal-43": {
+          "status": "ABSENT"
+        },
+        "signal-44": {
+          "status": "ABSENT"
+        },
+        "signal-45": {
+          "status": "ABSENT"
+        },
+        "signal-46": {
+          "status": "ABSENT"
+        },
+        "signal-47": {
+          "status": "ABSENT"
+        },
+        "signal-48": {
+          "status": "ABSENT"
+        },
+        "signal-49": {
+          "status": "ABSENT"
+        },
+        "signal-50": {
+          "status": "ABSENT"
+        },
+        "signal-51": {
+          "status": "ABSENT"
+        },
+        "signal-52": {
+          "status": "ABSENT"
+        },
+        "signal-53": {
+          "status": "ABSENT"
+        },
+        "signal-54": {
+          "status": "CONSERVÉ",
+          "raison": "La mise en forme facilite le repérage des trois produits."
+        },
+        "signal-55": {
+          "status": "ABSENT"
+        },
+        "signal-56": {
+          "status": "CONSERVÉ",
+          "raison": "Le pas est défini simplement avec une mesure de centre à centre."
+        },
+        "signal-57": {
+          "status": "ABSENT"
+        },
+        "signal-58": {
+          "status": "ABSENT"
+        },
+        "signal-59": {
+          "status": "ABSENT"
+        },
+        "signal-60": {
+          "status": "ABSENT"
+        },
+        "signal-61": {
+          "status": "ABSENT"
+        },
+        "signal-62": {
+          "status": "ABSENT"
+        },
+        "remediation-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le geste de décrocher un outil rend concrète la place à réserver."
+        },
+        "remediation-02": {
+          "status": "ABSENT"
+        },
+        "remediation-03": {
+          "status": "CONSERVÉ",
+          "raison": "La disposition réelle compte plus que le nombre de perforations."
+        },
+        "remediation-04": {
+          "status": "CONSERVÉ",
+          "raison": "Chaque modèle explique une limite différente."
+        },
+        "remediation-05": {
+          "status": "ABSENT"
+        },
+        "remediation-06": {
+          "status": "ABSENT"
+        },
+        "remediation-07": {
+          "status": "CONSERVÉ",
+          "raison": "Disposition, choix des supports, contrôle et devis."
+        },
+        "remediation-08": {
+          "status": "ABSENT"
+        },
+        "remediation-09": {
+          "status": "ABSENT"
+        },
+        "remediation-10": {
+          "status": "ABSENT"
+        },
+        "remediation-11": {
+          "status": "CONSERVÉ",
+          "raison": "La capacité du crochet est séparée de celle du panneau."
+        },
+        "remediation-12": {
+          "status": "CONSERVÉ",
+          "raison": "Les références et les conditions sont indiquées dans le registre."
+        },
+        "remediation-13": {
+          "status": "CONSERVÉ",
+          "raison": "L’absence de charge SKÅDIS exploitable écarte une recommandation pour machine lourde."
+        },
+        "remediation-14": {
+          "status": "ABSENT"
+        },
+        "remediation-15": {
+          "status": "CONSERVÉ",
+          "raison": "Le débattement peut être vérifié avec l’outil et le support."
+        },
+        "remediation-16": {
+          "status": "ABSENT"
+        },
+        "remediation-17": {
+          "status": "ABSENT"
+        },
+        "remediation-18": {
+          "status": "ABSENT"
+        },
+        "remediation-19": {
+          "status": "ABSENT"
+        },
+        "remediation-20": {
+          "status": "ABSENT"
+        },
+        "remediation-21": {
+          "status": "ABSENT"
+        },
+        "remediation-22": {
+          "status": "ABSENT"
+        },
+        "remediation-23": {
+          "status": "ABSENT"
+        },
+        "remediation-24": {
+          "status": "CONSERVÉ",
+          "raison": "La structure suit la disposition et l’achat plutôt qu’un podium."
+        },
+        "remediation-25": {
+          "status": "ABSENT"
+        },
+        "remediation-26": {
+          "status": "CONSERVÉ",
+          "raison": "Les sections nomment les mesures et les cas de rangement."
+        },
+        "remediation-27": {
+          "status": "ABSENT"
+        },
+        "remediation-28": {
+          "status": "CONSERVÉ",
+          "raison": "L’exemple de la clé matérialise la course de retrait."
+        },
+        "remediation-29": {
+          "status": "ABSENT"
+        },
+        "remediation-30": {
+          "status": "CONSERVÉ",
+          "raison": "Le vocabulaire de panneau perforé et de crochets est maintenu."
+        },
+        "remediation-31": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "seo-onpage",
+      "status": "OK",
+      "checked": "Vérifie title, description, H1 et liens internes.",
+      "corrected": "Lie les établis avec rangement et la méthodologie.",
+      "evidence": "rangement-mural/panneaux-perfores/index.html"
+    },
+    {
+      "name": "seo-technical",
+      "status": "OK",
+      "checked": "Rendu à jour, canonical et hreflang auto-référents.",
+      "corrected": "Garde noindex,follow et un seul H1.",
+      "evidence": "rangement-mural/panneaux-perfores/index.html"
+    },
+    {
+      "name": "editorial-qa",
+      "status": "OK",
+      "checked": "Vérifie les preuves et le chemin de décision sans lien commercial.",
+      "corrected": "Le choix reste distinct de celui d’un rail ou de bacs muraux.",
+      "evidence": ".content/reviews/panneaux-perfores.md"
+    },
+    {
+      "name": "PUBLISH_REVIEW",
+      "status": "OK",
+      "checked": "Relit les conclusions sur les sources et le rendu généré.",
+      "corrected": "Le comparatif documentaire est prêt pour validation humaine.",
+      "evidence": ".content/reviews/panneaux-perfores.md",
+      "result": "PASS — READY_FOR_HUMAN_VALIDATION",
+      "rendered_html": "rangement-mural/panneaux-perfores/index.html",
+      "rendered_sha256": "f91e0fae3264526e2b46734c946f76b5ff75d39dcdb355357a45fe98166b225e"
+    }
+  ]
+}
