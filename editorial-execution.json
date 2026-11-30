@@ -34,6 +34,7 @@
     "active": true,
     "paths": [
       "servantes-atelier/*/index.html",
+      "equipements/index.html",
       "coffres-outils/coffres-de-servante/index.html",
       "coffres-outils/caisses-empilables/index.html",
       "coffres-outils/caisses-a-roulettes/index.html",
@@ -43,7 +44,10 @@
       "rangement-mural/rails-et-crochets/index.html",
       "rangement-mural/bacs-muraux/index.html",
       "armoires-atelier/metalliques/index.html",
-      "armoires-atelier/murales/index.html"
+      "armoires-atelier/murales/index.html",
+      "organisation-tiroirs/modules-outils/index.html",
+      "organisation-tiroirs/mousses-a-decouper/index.html",
+      "organisation-tiroirs/separateurs/index.html"
     ],
     "source_paths": [
       ".content/pages/compactes.html",
@@ -98,6 +102,11 @@
   "ignored_paths": [
     "index.html",
     "servantes-atelier/index.html",
-    "guides/index.html"
+    "guides/index.html",
+    "coffres-outils/index.html",
+    "etablis-atelier/index.html",
+    "rangement-mural/index.html",
+    "armoires-atelier/index.html",
+    "organisation-tiroirs/index.html"
   ]
 }
