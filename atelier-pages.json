@@ -135,5 +135,15 @@
       "/methodologie/"
     ],
     "article": "caisses-a-roulettes"
+  },
+  "/etablis-atelier/pliants/": {
+    "section": "comparison",
+    "title": "Établis pliants : comparatif Bosch, wolfcraft, Workmate et Stanley",
+    "summary": "Comparez quatre établis pliants selon le serrage, la hauteur de travail et la place qu’ils prennent dans le garage.",
+    "links": [
+      "/guides/mesurer-emplacement-servante/",
+      "/methodologie/"
+    ],
+    "article": "pliants"
   }
 }

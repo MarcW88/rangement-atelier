@@ -1,0 +1,19 @@
+{
+  "url": "/etablis-atelier/pliants/",
+  "sha256": "1cce55c6de86368c3ca751961ee1ba0858ce9e7fd085abfc650f70144631d55d",
+  "workflow": "comparison-content-workflow",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "Fiches, catalogues et comparatifs dans les résultats. Volumes et données GSC indisponibles. Centre cette URL sur le pliage et le maintien de la pièce.",
+    "preuves": "Associe hauteurs, ouvertures et charges à chaque référence. Sépare les deux chiffres de charge annoncés pour le Stanley.",
+    "brief_et_plan": "Intention, périmètre, critères et sources posés avant la rédaction. Réserve le rangement d’outils sous le plateau à l’autre URL.",
+    "redaction": "Ouvre par deux gestes et associe chaque référence à sa hauteur et à son type de serrage. Le tableau apporte une lecture rapide et l’article développe les prises et cotes.",
+    "fact-check": "Relit les cotes et charges sans mélanger leurs périmètres. Distingue les ouvertures de 110 et 410 mm du modèle wolfcraft.",
+    "humanizer": "Relit les 39 patterns pour la prose, les titres et les transitions. Remplace le rappel générique par la hauteur à mesurer sous le rebord.",
+    "general-writing": "Relit la consigne en situation de travail avec une pièce longue. Ajoute le marquage de l’emprise et la vérification de circulation.",
+    "anti-ai-slop": "Recherche les généralisations et verdicts interchangeables. Conditionne le choix du Stanley aux points de serrage et aux serre-joints utilisés.",
+    "maillage": "Contrôle H1, title, description et liens internes. Ajoute le guide de mesures et la méthodologie.",
+    "seo-et-qa": "Rendu à jour, canonical et hreflang auto-référents, robots noindex,follow. Tableau avec légende, en-têtes et style responsive existant.",
+    "revue-finale": "Relit les recommandations contre les sources et contrôle le HTML généré. Le comparatif documentaire est prêt pour validation humaine."
+  }
+}

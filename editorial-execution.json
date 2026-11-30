@@ -55,7 +55,8 @@
       ".content/pages/equipees.html",
       ".content/pages/coffres-de-servante.html",
       ".content/pages/caisses-empilables.html",
-      ".content/pages/caisses-a-roulettes.html"
+      ".content/pages/caisses-a-roulettes.html",
+      ".content/pages/pliants.html"
     ],
     "source_of_truth": "generator",
     "render_command": "python scripts/build_atelier.py",
