@@ -19,21 +19,34 @@
     "validate_command": "python validate_guide_quality.py && python scripts/validate_editorial_reviews.py"
   },
   "usage": {
-    "active": false,
+    "active": true,
     "paths": [
-      "usages/*.html"
+      "usages/*/index.html"
     ],
     "source_paths": [],
     "source_of_truth": "generator",
     "render_command": "python scripts/build_atelier.py",
-    "config": null,
-    "data_dir": null,
-    "validate_command": null
+    "config": "atelier-pages.json",
+    "data_dir": ".content/reviews",
+    "validate_command": "python scripts/validate_editorial_reviews.py"
   },
   "comparison": {
     "active": true,
     "paths": [
-      "servantes-atelier/*/index.html"
+      "servantes-atelier/*/index.html",
+      "coffres-outils/coffres-de-servante/index.html",
+      "coffres-outils/caisses-empilables/index.html",
+      "coffres-outils/caisses-a-roulettes/index.html",
+      "etablis-atelier/pliants/index.html",
+      "etablis-atelier/avec-rangement/index.html",
+      "rangement-mural/panneaux-perfores/index.html",
+      "rangement-mural/rails-et-crochets/index.html",
+      "rangement-mural/bacs-muraux/index.html",
+      "armoires-atelier/metalliques/index.html",
+      "armoires-atelier/murales/index.html",
+      "organisation-tiroirs/modules-outils/index.html",
+      "organisation-tiroirs/mousses-a-decouper/index.html",
+      "organisation-tiroirs/separateurs/index.html"
     ],
     "source_paths": [
       ".content/pages/compactes.html",
@@ -46,28 +59,28 @@
     "validate_command": "python scripts/validate_editorial_reviews.py"
   },
   "brand": {
-    "active": false,
+    "active": true,
     "paths": [
-      "marques/*.html"
+      "marques/*/index.html"
     ],
     "source_paths": [],
     "source_of_truth": "generator",
     "render_command": "python scripts/build_atelier.py",
-    "config": null,
-    "data_dir": null,
-    "validate_command": null
+    "config": "atelier-pages.json",
+    "data_dir": ".content/reviews",
+    "validate_command": "python scripts/validate_editorial_reviews.py"
   },
   "deal": {
-    "active": false,
+    "active": true,
     "paths": [
-      "bons-plans/*.html"
+      "bons-plans/*/index.html"
     ],
     "source_paths": [],
     "source_of_truth": "generator",
     "render_command": "python scripts/build_atelier.py",
-    "config": null,
-    "data_dir": null,
-    "validate_command": null
+    "config": "atelier-pages.json",
+    "data_dir": ".content/reviews",
+    "validate_command": "python scripts/validate_editorial_reviews.py"
   },
   "trust": {
     "active": true,
@@ -88,6 +101,15 @@
   "ignored_paths": [
     "index.html",
     "servantes-atelier/index.html",
-    "guides/index.html"
+    "guides/index.html",
+    "equipements/index.html",
+    "coffres-outils/index.html",
+    "etablis-atelier/index.html",
+    "rangement-mural/index.html",
+    "armoires-atelier/index.html",
+    "organisation-tiroirs/index.html",
+    "comparatifs/index.html",
+    "usages/index.html",
+    "marques/index.html"
   ]
 }
