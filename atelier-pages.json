@@ -102,5 +102,16 @@
       "/guides/compatibilite-modules-servante/"
     ],
     "article": "equipees"
+  },
+  "/coffres-outils/coffres-de-servante/": {
+    "section": "comparison",
+    "title": "Coffres de servante compatibles : Beta, KS Tools et Milwaukee",
+    "summary": "Comparez trois coffres supérieurs selon la servante prévue, les dimensions des tiroirs et la place qui reste pour travailler.",
+    "links": [
+      "/guides/compatibilite-modules-servante/",
+      "/guides/mesurer-emplacement-servante/",
+      "/methodologie/"
+    ],
+    "article": "coffres-de-servante"
   }
 }

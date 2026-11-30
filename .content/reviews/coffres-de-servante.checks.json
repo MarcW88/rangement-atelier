@@ -1,0 +1,19 @@
+{
+  "url": "/coffres-outils/coffres-de-servante/",
+  "sha256": "51ece880708d38819097d7f1540b026a49c37ba395779e3bedb3ae1fbd8682ee",
+  "workflow": "comparison-content-workflow",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "SERP de coffres supérieurs, ensembles et catalogues. GSC et volumes indisponibles. Centre la page sur l’ajout de tiroirs à une base identifiée.",
+    "preuves": "Vérifie les références, le nombre de tiroirs, les cotes, les masses et les écarts. Distingue les 390 et 400 mm dans les deux entrées KS Tools.",
+    "brief_et_plan": "Intention, critères, sources et structure arrêtés avant le premier brouillon. Réserve le transport et l’empilement aux deux pages sœurs prévues.",
+    "redaction": "L’article part du plateau, détaille trois associations et termine par les mesures utiles. Développe davantage les cas KS Tools et Milwaukee selon les limites documentées.",
+    "fact-check": "Relit les cotes, masses et compatibilités à partir des documents fabricants. Précise que 644 mm désigne le coffre Milwaukee seul et que le meuble assemblé doit être mesuré ouvert.",
+    "humanizer": "Relit le texte pour les 39 patterns, dont les promesses vagues et les transitions. Remplace le gain de place générique par l’usage du dessus de la servante.",
+    "general-writing": "Relit la consigne de mesure sur le plateau garni. Fait mesurer le point le plus haut et donne la conséquence sur la fermeture.",
+    "anti-ai-slop": "Compare la structure aux pages servantes et contrôle les formules neutres. Lie la décision de conserver le plateau à la fréquence du démontage.",
+    "maillage": "Title, description, H1 et liens contextuels vérifiés. Relie les deux guides de mesure et la méthodologie, trois routes présentes.",
+    "seo-et-qa": "Rendu à jour, canonical et hreflang auto-référents, robots noindex,follow. Conserve le rendu standard et un seul H1. Aucun schéma de note ou de test.",
+    "revue-finale": "Relit les recommandations contre les sources, contrôle rendu, indexation et différenciation. Le comparatif documentaire est prêt pour validation humaine."
+  }
+}

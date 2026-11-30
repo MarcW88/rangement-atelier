@@ -52,7 +52,8 @@
       ".content/pages/compactes.html",
       ".content/pages/vides-ou-equipees.html",
       ".content/pages/vides.html",
-      ".content/pages/equipees.html"
+      ".content/pages/equipees.html",
+      ".content/pages/coffres-de-servante.html"
     ],
     "source_of_truth": "generator",
     "render_command": "python scripts/build_atelier.py",

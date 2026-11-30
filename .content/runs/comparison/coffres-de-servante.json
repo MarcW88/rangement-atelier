@@ -1,0 +1,991 @@
+{
+  "workflow": "comparison-content-workflow",
+  "type": "USAGE",
+  "context": {
+    "usage-context": true
+  },
+  "steps": [
+    {
+      "name": "seo-keyword",
+      "status": "OK",
+      "checked": "SERP de coffres supérieurs, ensembles et catalogues. GSC et volumes indisponibles.",
+      "corrected": "Centre la page sur l’ajout de tiroirs à une base identifiée.",
+      "evidence": ".content/briefs/coffres-de-servante.md"
+    },
+    {
+      "name": "jobs-to-be-done",
+      "status": "OK",
+      "checked": "Le lecteur veut augmenter le rangement sans perdre une surface dont il se sert.",
+      "corrected": "Prend le démontage et l’espace de travail comme point de départ.",
+      "evidence": ".content/pages/coffres-de-servante.html"
+    },
+    {
+      "name": "evidence-based-reviews",
+      "status": "OK",
+      "checked": "Trois couples documentés par les fabricants et aucun essai physique.",
+      "corrected": "Écarte le Facom du verdict faute de base nommée dans le document consulté.",
+      "evidence": ".content/briefs/coffres-de-servante.md"
+    },
+    {
+      "name": "evidence-register",
+      "status": "OK",
+      "checked": "Vérifie les références, le nombre de tiroirs, les cotes, les masses et les écarts.",
+      "corrected": "Distingue les 390 et 400 mm dans les deux entrées KS Tools.",
+      "evidence": ".content/briefs/coffres-de-servante.md"
+    },
+    {
+      "name": "affiliate-value",
+      "status": "OK",
+      "checked": "La décision reste utilisable sans prix ni lien marchand.",
+      "corrected": "Explique la perte du plateau, les cotes à contrôler et l’option d’un rangement séparé.",
+      "evidence": ".content/pages/coffres-de-servante.html"
+    },
+    {
+      "name": "comparison-decision",
+      "status": "OK",
+      "checked": "Compatibilité comme condition initiale, puis emprise, ouverture et tiroirs.",
+      "corrected": "Conditionne chaque choix à sa propre base, sans podium intermarque.",
+      "evidence": ".content/briefs/coffres-de-servante.md"
+    },
+    {
+      "name": "brief",
+      "status": "OK",
+      "checked": "Intention, critères, sources et structure arrêtés avant le premier brouillon.",
+      "corrected": "Réserve le transport et l’empilement aux deux pages sœurs prévues.",
+      "evidence": ".content/briefs/coffres-de-servante.md"
+    },
+    {
+      "name": "writing",
+      "status": "OK",
+      "checked": "L’article part du plateau, détaille trois associations et termine par les mesures utiles.",
+      "corrected": "Développe davantage les cas KS Tools et Milwaukee selon les limites documentées.",
+      "evidence": ".content/pages/coffres-de-servante.html"
+    },
+    {
+      "name": "fact-check",
+      "status": "OK",
+      "checked": "Relit les cotes, masses et compatibilités à partir des documents fabricants.",
+      "corrected": "Précise que 644 mm désigne le coffre Milwaukee seul et que le meuble assemblé doit être mesuré ouvert.",
+      "evidence": ".content/briefs/coffres-de-servante.md",
+      "findings": {
+        "claim-01": {
+          "status": "ABSENT"
+        },
+        "claim-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les cotes de rangement restent en millimètres et ne servent pas à extrapoler une charge."
+        },
+        "claim-03": {
+          "status": "CONSERVÉ",
+          "raison": "Chaque montage est nommé avec les deux références attestées par la fiche ou la notice."
+        },
+        "claim-04": {
+          "status": "ABSENT"
+        },
+        "claim-05": {
+          "status": "ABSENT"
+        },
+        "claim-06": {
+          "status": "CORRIGÉ",
+          "avant": "Les 644 mm ne suffisent pas à vérifier le passage sous une étagère.",
+          "après": "La notice donne 644 mm pour le coffre seul. Vérifiez la hauteur du meuble assemblé avec le couvercle relevé avant de le placer sous une étagère."
+        },
+        "claim-07": {
+          "status": "ABSENT"
+        },
+        "claim-08": {
+          "status": "ABSENT"
+        },
+        "claim-09": {
+          "status": "ABSENT"
+        },
+        "claim-10": {
+          "status": "ABSENT"
+        },
+        "claim-11": {
+          "status": "ABSENT"
+        },
+        "claim-12": {
+          "status": "ABSENT"
+        },
+        "claim-13": {
+          "status": "ABSENT"
+        },
+        "claim-14": {
+          "status": "ABSENT"
+        },
+        "source-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les fiches Beta, les catalogues KS Tools et la notice Milwaukee soutiennent les données affichées."
+        },
+        "source-02": {
+          "status": "ABSENT"
+        },
+        "source-03": {
+          "status": "ABSENT"
+        },
+        "source-04": {
+          "status": "ABSENT"
+        },
+        "source-05": {
+          "status": "ABSENT"
+        },
+        "source-06": {
+          "status": "CONSERVÉ",
+          "raison": "La comparaison se fonde sur les documents fabricants disponibles."
+        },
+        "review-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les nombres de tiroirs, masses, dimensions et références sont inventoriés dans le brief."
+        },
+        "review-02": {
+          "status": "CONSERVÉ",
+          "raison": "Le brief distingue les cotes sourcées, l’écart non résolu et les conseils de mesure."
+        },
+        "review-03": {
+          "status": "CONSERVÉ",
+          "raison": "Chaque couple et ses données sont associés à leurs documents dans le brief."
+        },
+        "review-04": {
+          "status": "CONSERVÉ",
+          "raison": "Les données confirmées sont attribuées, l’écart KS Tools reste signalé."
+        },
+        "review-05": {
+          "status": "CONSERVÉ",
+          "raison": "La notice Milwaukee établit la cote nominale du coffre seul."
+        },
+        "review-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les 390 et 400 mm figurent avec leur périmètre et un conseil de confirmation."
+        },
+        "experience-01": {
+          "status": "ABSENT"
+        },
+        "experience-02": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "humanizer",
+      "status": "OK",
+      "checked": "Relit le texte pour les 39 patterns, dont les promesses vagues et les transitions.",
+      "corrected": "Remplace le gain de place générique par l’usage du dessus de la servante.",
+      "evidence": ".content/pages/coffres-de-servante.html",
+      "findings": {
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "CONSERVÉ",
+          "raison": "Répéter coffre, plateau et servante évite de confondre les trois pièces."
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "CONSERVÉ",
+          "raison": "Le gras signale les références et les trois endroits à mesurer."
+        },
+        "pattern-16": {
+          "status": "CONSERVÉ",
+          "raison": "Les amorces de liste permettent de repérer où prendre chaque mesure."
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "CORRIGÉ",
+          "avant": "Le gain de place est significatif.",
+          "après": "Un coffre ajoute des tiroirs, mais en occupe le dessus."
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "pattern-25": {
+          "status": "ABSENT"
+        },
+        "pattern-26": {
+          "status": "ABSENT"
+        },
+        "pattern-27": {
+          "status": "ABSENT"
+        },
+        "pattern-28": {
+          "status": "ABSENT"
+        },
+        "pattern-29": {
+          "status": "ABSENT"
+        },
+        "pattern-30": {
+          "status": "ABSENT"
+        },
+        "pattern-31": {
+          "status": "ABSENT"
+        },
+        "pattern-32": {
+          "status": "ABSENT"
+        },
+        "pattern-33": {
+          "status": "ABSENT"
+        },
+        "pattern-34": {
+          "status": "CONSERVÉ",
+          "raison": "Le premier intertitre correspond à une question concrète de l’acheteur."
+        },
+        "pattern-35": {
+          "status": "ABSENT"
+        },
+        "pattern-36": {
+          "status": "ABSENT"
+        },
+        "pattern-37": {
+          "status": "ABSENT"
+        },
+        "pattern-38": {
+          "status": "ABSENT"
+        },
+        "pattern-39": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "general-writing",
+      "status": "OK",
+      "checked": "Relit la consigne de mesure sur le plateau garni.",
+      "corrected": "Fait mesurer le point le plus haut et donne la conséquence sur la fermeture.",
+      "evidence": ".content/pages/coffres-de-servante.html",
+      "findings": {
+        "principle-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le vocabulaire de l’atelier demeure : plateau, tiroir, module et dégagement."
+        },
+        "principle-02": {
+          "status": "CONSERVÉ",
+          "raison": "Le texte s’adresse au propriétaire d’une servante dont il peut relever la référence."
+        },
+        "principle-03": {
+          "status": "CONSERVÉ",
+          "raison": "La précision sur la mesure a été ajoutée sans refaire la structure."
+        },
+        "principle-04": {
+          "status": "CONSERVÉ",
+          "raison": "L’ouverture associe le démontage à la surface de travail à préserver."
+        },
+        "principle-05": {
+          "status": "CONSERVÉ",
+          "raison": "La recommandation figure près des conditions du couple de références."
+        },
+        "principle-06": {
+          "status": "CONSERVÉ",
+          "raison": "Aucune référence, cote ou promesse ajoutée pendant cette passe."
+        },
+        "principle-07": {
+          "status": "CONSERVÉ",
+          "raison": "L’écart documentaire de profondeur est conservé avec ses deux périmètres."
+        },
+        "principle-08": {
+          "status": "CONSERVÉ",
+          "raison": "Le lecteur mesure, le fabricant indique et la notice décrit."
+        },
+        "principle-09": {
+          "status": "CONSERVÉ",
+          "raison": "Chaque section sert le choix, la vérification ou la consultation des preuves."
+        },
+        "principle-10": {
+          "status": "CONSERVÉ",
+          "raison": "La consigne de mesure tient en deux phrases de fonctions différentes."
+        },
+        "principle-11": {
+          "status": "CORRIGÉ",
+          "avant": "Mesurez chaque plateau garni, y compris les poignées qui dépassent.",
+          "après": "Mesurez chaque plateau garni jusqu’au point le plus haut. Une poignée qui dépasse peut gêner la fermeture même si le plateau entre dans le tiroir."
+        },
+        "principle-12": {
+          "status": "CONSERVÉ",
+          "raison": "Les nombres de tiroirs et les deux profondeurs restent visibles."
+        },
+        "principle-13": {
+          "status": "CONSERVÉ",
+          "raison": "Les verbes relever, mesurer, retirer et vérifier désignent des actions concrètes."
+        },
+        "principle-14": {
+          "status": "CONSERVÉ",
+          "raison": "La fiche décrit l’emprise et la notice confirme le montage. Ces rôles restent distincts."
+        },
+        "principle-15": {
+          "status": "CONSERVÉ",
+          "raison": "L’ouverture garde le cas précis des pièces posées au démontage."
+        },
+        "principle-16": {
+          "status": "CONSERVÉ",
+          "raison": "La structure plateau, couples, mesures est conservée."
+        },
+        "word-rule-01": {
+          "status": "ABSENT"
+        },
+        "word-rule-02": {
+          "status": "ABSENT"
+        },
+        "word-rule-03": {
+          "status": "ABSENT"
+        },
+        "word-rule-04": {
+          "status": "ABSENT"
+        },
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "ABSENT"
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "CONSERVÉ",
+          "raison": "Les termes coffre et servante sont stables tout au long de la page."
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "ABSENT"
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-01": {
+          "status": "CONSERVÉ",
+          "raison": "La seule précision ajoutée explique le dégagement nécessaire pour une poignée."
+        },
+        "meaning-and-voice-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les termes d’atelier conservent le registre du brouillon."
+        },
+        "meaning-and-voice-03": {
+          "status": "CONSERVÉ",
+          "raison": "Le passage sur la référence complète est conservé."
+        },
+        "meaning-and-voice-04": {
+          "status": "CONSERVÉ",
+          "raison": "L’intervention se limite à la consigne de mesure."
+        },
+        "meaning-and-voice-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le démontage et l’usage du plateau restent dans l’ouverture."
+        },
+        "meaning-and-voice-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les limites figurent près des modèles concernés."
+        },
+        "meaning-and-voice-07": {
+          "status": "CONSERVÉ",
+          "raison": "Les trois sections de fond gardent leur rôle."
+        },
+        "meaning-and-voice-08": {
+          "status": "CONSERVÉ",
+          "raison": "La mesure et son effet sur la fermeture tiennent en deux phrases."
+        },
+        "clarity-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les recommandations renvoient à une référence, à une cote ou à une mesure."
+        },
+        "clarity-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les valeurs de 390 et 400 mm et leur attribution sont conservées."
+        },
+        "clarity-03": {
+          "status": "CONSERVÉ",
+          "raison": "Chaque consigne emploie un verbe direct et vise une pièce précise."
+        },
+        "clarity-04": {
+          "status": "ABSENT"
+        },
+        "clarity-05": {
+          "status": "CONSERVÉ",
+          "raison": "La notice donne la cote du coffre et le lecteur vérifie l’assemblage."
+        },
+        "slop-patterns-01": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-02": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-03": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-04": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-06": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-07": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-08": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-09": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-10": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-11": {
+          "status": "CONSERVÉ",
+          "raison": "La liste ordonne trois lieux de mesure sans mêler cotes et types de produit."
+        },
+        "slop-patterns-12": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-13": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-14": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-15": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-16": {
+          "status": "CONSERVÉ",
+          "raison": "Le titre, la description et les intertitres désignent le coffre ou l’action."
+        },
+        "slop-patterns-17": {
+          "status": "CONSERVÉ",
+          "raison": "La description a été relue après les passes et annonce les trois critères réellement traités."
+        },
+        "slop-patterns-18": {
+          "status": "CONSERVÉ",
+          "raison": "La dernière phrase de chaque comparaison apporte une condition ou une vérification."
+        },
+        "slop-patterns-19": {
+          "status": "CONSERVÉ",
+          "raison": "Le titre et les intertitres ont été relus sur le HTML généré."
+        },
+        "slop-patterns-20": {
+          "status": "CONSERVÉ",
+          "raison": "La décision sur la surface mène aux modèles, puis aux mesures avant achat."
+        },
+        "final-read-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le premier modèle est bref, le second développe la divergence et le troisième traite le volume ouvert."
+        },
+        "final-read-02": {
+          "status": "CONSERVÉ",
+          "raison": "La voix reste celle des guides Atelier, avec des cotes et des gestes de mesure."
+        },
+        "final-read-03": {
+          "status": "CONSERVÉ",
+          "raison": "La relecture laisse subsister les phrases concrètes et le vocabulaire du garage."
+        },
+        "final-read-04": {
+          "status": "CONSERVÉ",
+          "raison": "La source HTML contient le texte complet et le rapport consigne la modification."
+        },
+        "final-read-05": {
+          "status": "ABSENT"
+        },
+        "final-read-06": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "anti-ai-slop",
+      "status": "OK",
+      "checked": "Compare la structure aux pages servantes et contrôle les formules neutres.",
+      "corrected": "Lie la décision de conserver le plateau à la fréquence du démontage.",
+      "evidence": ".content/pages/coffres-de-servante.html",
+      "findings": {
+        "review-rule-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le rapport décrit les formulations en se limitant à leurs effets à la lecture."
+        },
+        "review-rule-02": {
+          "status": "CONSERVÉ",
+          "raison": "La liste de mesures et les références en gras facilitent le repérage."
+        },
+        "review-rule-03": {
+          "status": "CONSERVÉ",
+          "raison": "La place donnée à chaque modèle suit ses limites documentaires."
+        },
+        "review-rule-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le constat porte sur la phrase isolée proposant vaguement un coffre indépendant."
+        },
+        "review-rule-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le remplacement donne un critère concret lié au démontage."
+        },
+        "review-rule-06": {
+          "status": "CONSERVÉ",
+          "raison": "Comparatif français, documentaire, en préproduction avec preuves et sans score."
+        },
+        "workflow-check-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le propriétaire doit identifier un coffre adapté à sa base et à la place disponible."
+        },
+        "workflow-check-02": {
+          "status": "CONSERVÉ",
+          "raison": "Comparatif éditorial pour une décision d’achat conditionnelle."
+        },
+        "workflow-check-03": {
+          "status": "CONSERVÉ",
+          "raison": "Trois couples étayés, conditions d’usage, aucun gain ou résultat présenté sans preuve."
+        },
+        "workflow-check-04": {
+          "status": "CONSERVÉ",
+          "raison": "Revue de la prose et de l’architecture, centrée sur la surface de travail."
+        },
+        "workflow-check-05": {
+          "status": "CONSERVÉ",
+          "raison": "La phrase neutre était une faiblesse de décision ; aucune note de qualité ajoutée."
+        },
+        "workflow-check-06": {
+          "status": "CONSERVÉ",
+          "raison": "Relier le choix d’un rangement séparé à l’usage du plateau."
+        },
+        "workflow-check-07": {
+          "status": "CONSERVÉ",
+          "raison": "Le comparatif rendu est accompagné de la revue Markdown."
+        },
+        "signal-01": {
+          "status": "ABSENT"
+        },
+        "signal-02": {
+          "status": "ABSENT"
+        },
+        "signal-03": {
+          "status": "ABSENT"
+        },
+        "signal-04": {
+          "status": "ABSENT"
+        },
+        "signal-05": {
+          "status": "CORRIGÉ",
+          "avant": "Un coffre indépendant sur l’établi reste une option si vous avez de la place à côté et souhaitez conserver le plateau libre.",
+          "après": "Si vous posez souvent des pièces sur le plateau, gardez cette surface libre et cherchez d’abord un rangement séparé à portée de main."
+        },
+        "signal-06": {
+          "status": "ABSENT"
+        },
+        "signal-07": {
+          "status": "ABSENT"
+        },
+        "signal-08": {
+          "status": "ABSENT"
+        },
+        "signal-09": {
+          "status": "ABSENT"
+        },
+        "signal-10": {
+          "status": "ABSENT"
+        },
+        "signal-11": {
+          "status": "ABSENT"
+        },
+        "signal-12": {
+          "status": "ABSENT"
+        },
+        "signal-13": {
+          "status": "ABSENT"
+        },
+        "signal-14": {
+          "status": "ABSENT"
+        },
+        "signal-15": {
+          "status": "ABSENT"
+        },
+        "signal-16": {
+          "status": "ABSENT"
+        },
+        "signal-17": {
+          "status": "ABSENT"
+        },
+        "signal-18": {
+          "status": "ABSENT"
+        },
+        "signal-19": {
+          "status": "ABSENT"
+        },
+        "signal-20": {
+          "status": "ABSENT"
+        },
+        "signal-21": {
+          "status": "ABSENT"
+        },
+        "signal-22": {
+          "status": "ABSENT"
+        },
+        "signal-23": {
+          "status": "ABSENT"
+        },
+        "signal-24": {
+          "status": "ABSENT"
+        },
+        "signal-25": {
+          "status": "ABSENT"
+        },
+        "signal-26": {
+          "status": "ABSENT"
+        },
+        "signal-27": {
+          "status": "ABSENT"
+        },
+        "signal-28": {
+          "status": "ABSENT"
+        },
+        "signal-29": {
+          "status": "ABSENT"
+        },
+        "signal-30": {
+          "status": "ABSENT"
+        },
+        "signal-31": {
+          "status": "ABSENT"
+        },
+        "signal-32": {
+          "status": "ABSENT"
+        },
+        "signal-33": {
+          "status": "ABSENT"
+        },
+        "signal-34": {
+          "status": "ABSENT"
+        },
+        "signal-35": {
+          "status": "ABSENT"
+        },
+        "signal-36": {
+          "status": "ABSENT"
+        },
+        "signal-37": {
+          "status": "ABSENT"
+        },
+        "signal-38": {
+          "status": "ABSENT"
+        },
+        "signal-39": {
+          "status": "ABSENT"
+        },
+        "signal-40": {
+          "status": "ABSENT"
+        },
+        "signal-41": {
+          "status": "ABSENT"
+        },
+        "signal-42": {
+          "status": "ABSENT"
+        },
+        "signal-43": {
+          "status": "ABSENT"
+        },
+        "signal-44": {
+          "status": "ABSENT"
+        },
+        "signal-45": {
+          "status": "ABSENT"
+        },
+        "signal-46": {
+          "status": "ABSENT"
+        },
+        "signal-47": {
+          "status": "ABSENT"
+        },
+        "signal-48": {
+          "status": "ABSENT"
+        },
+        "signal-49": {
+          "status": "ABSENT"
+        },
+        "signal-50": {
+          "status": "ABSENT"
+        },
+        "signal-51": {
+          "status": "ABSENT"
+        },
+        "signal-52": {
+          "status": "ABSENT"
+        },
+        "signal-53": {
+          "status": "ABSENT"
+        },
+        "signal-54": {
+          "status": "CONSERVÉ",
+          "raison": "La liste de couples identifie clairement les bases et les coffres."
+        },
+        "signal-55": {
+          "status": "CONSERVÉ",
+          "raison": "Les listes courtes servent les mesures et les sources."
+        },
+        "signal-56": {
+          "status": "CONSERVÉ",
+          "raison": "Le vocabulaire d’atelier reste compréhensible sans changer les termes techniques."
+        },
+        "signal-57": {
+          "status": "ABSENT"
+        },
+        "signal-58": {
+          "status": "ABSENT"
+        },
+        "signal-59": {
+          "status": "ABSENT"
+        },
+        "signal-60": {
+          "status": "ABSENT"
+        },
+        "signal-61": {
+          "status": "ABSENT"
+        },
+        "signal-62": {
+          "status": "ABSENT"
+        },
+        "remediation-01": {
+          "status": "CONSERVÉ",
+          "raison": "La surface occupée et le besoin de déposer des pièces remplacent la notion vague de place gagnée."
+        },
+        "remediation-02": {
+          "status": "ABSENT"
+        },
+        "remediation-03": {
+          "status": "CONSERVÉ",
+          "raison": "La fréquence d’usage du plateau départage le coffre supérieur et le rangement séparé."
+        },
+        "remediation-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le cas KS Tools demande plus de place pour expliquer les deux profondeurs."
+        },
+        "remediation-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le couple Beta est documenté en quelques phrases."
+        },
+        "remediation-06": {
+          "status": "CONSERVÉ",
+          "raison": "Le cas Milwaukee détaille l’encombrement et le couvercle."
+        },
+        "remediation-07": {
+          "status": "CONSERVÉ",
+          "raison": "Compatibilité d’abord, puis usage du plateau et mesures."
+        },
+        "remediation-08": {
+          "status": "ABSENT"
+        },
+        "remediation-09": {
+          "status": "ABSENT"
+        },
+        "remediation-10": {
+          "status": "ABSENT"
+        },
+        "remediation-11": {
+          "status": "CONSERVÉ",
+          "raison": "Les cotes divergentes sont attribuées à des références documentaires précises."
+        },
+        "remediation-12": {
+          "status": "CONSERVÉ",
+          "raison": "Le brief date la recherche et précise les sources et références."
+        },
+        "remediation-13": {
+          "status": "CONSERVÉ",
+          "raison": "La cote d’un module proche doit être confirmée auprès du vendeur ou du fabricant."
+        },
+        "remediation-14": {
+          "status": "ABSENT"
+        },
+        "remediation-15": {
+          "status": "CONSERVÉ",
+          "raison": "Le passage sous l’étagère dépend de la mesure de l’ensemble avec le couvercle relevé."
+        },
+        "remediation-16": {
+          "status": "ABSENT"
+        },
+        "remediation-17": {
+          "status": "ABSENT"
+        },
+        "remediation-18": {
+          "status": "ABSENT"
+        },
+        "remediation-19": {
+          "status": "ABSENT"
+        },
+        "remediation-20": {
+          "status": "ABSENT"
+        },
+        "remediation-21": {
+          "status": "ABSENT"
+        },
+        "remediation-22": {
+          "status": "ABSENT"
+        },
+        "remediation-23": {
+          "status": "ABSENT"
+        },
+        "remediation-24": {
+          "status": "CONSERVÉ",
+          "raison": "La structure est organisée par base et emplacement, sans fiche standard recopiée."
+        },
+        "remediation-25": {
+          "status": "CONSERVÉ",
+          "raison": "La profondeur KS Tools justifie le passage le plus long."
+        },
+        "remediation-26": {
+          "status": "CONSERVÉ",
+          "raison": "Les sections répondent au choix du plateau, au choix du coffre et aux mesures."
+        },
+        "remediation-27": {
+          "status": "ABSENT"
+        },
+        "remediation-28": {
+          "status": "CONSERVÉ",
+          "raison": "Les pièces de démontage et la poignée d’un plateau illustrent deux contraintes."
+        },
+        "remediation-29": {
+          "status": "ABSENT"
+        },
+        "remediation-30": {
+          "status": "CONSERVÉ",
+          "raison": "Les expressions coffre de servante et tiroir sont utilisées directement."
+        },
+        "remediation-31": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "seo-onpage",
+      "status": "OK",
+      "checked": "Title, description, H1 et liens contextuels vérifiés.",
+      "corrected": "Relie les deux guides de mesure et la méthodologie, trois routes présentes.",
+      "evidence": "coffres-outils/coffres-de-servante/index.html"
+    },
+    {
+      "name": "seo-technical",
+      "status": "OK",
+      "checked": "Rendu à jour, canonical et hreflang auto-référents, robots noindex,follow.",
+      "corrected": "Conserve le rendu standard et un seul H1. Aucun schéma de note ou de test.",
+      "evidence": "coffres-outils/coffres-de-servante/index.html"
+    },
+    {
+      "name": "editorial-qa",
+      "status": "OK",
+      "checked": "Vérifie le verdict par couple, les limites et l’utilité sans affiliation.",
+      "corrected": "Documente la différence avec les comparatifs de servantes et les pages caisses.",
+      "evidence": ".content/reviews/coffres-de-servante.md"
+    },
+    {
+      "name": "PUBLISH_REVIEW",
+      "status": "OK",
+      "checked": "Relit les recommandations contre les sources, contrôle rendu, indexation et différenciation.",
+      "corrected": "Le comparatif documentaire est prêt pour validation humaine.",
+      "evidence": ".content/reviews/coffres-de-servante.md",
+      "result": "PASS — READY_FOR_HUMAN_VALIDATION",
+      "rendered_html": "coffres-outils/coffres-de-servante/index.html",
+      "rendered_sha256": "bb4ebcd9d6002b94406f7e05205db737e3581c15bfe759b101f265eb4c7aac0c"
+    }
+  ]
+}
