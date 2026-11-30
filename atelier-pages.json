@@ -166,5 +166,16 @@
       "/methodologie/"
     ],
     "article": "panneaux-perfores"
+  },
+  "/rangement-mural/rails-et-crochets/": {
+    "section": "comparison",
+    "title": "Rails et crochets muraux pour outils : trois supports comparés",
+    "summary": "Choisissez entre un rail à pinces, une barre à supports et un crochet double selon vos outils et la place pour les décrocher.",
+    "links": [
+      "/rangement-mural/panneaux-perfores/",
+      "/etablis-atelier/avec-rangement/",
+      "/methodologie/"
+    ],
+    "article": "rails-et-crochets"
   }
 }
