@@ -91,5 +91,16 @@
       "/servantes-atelier/vides-ou-equipees/"
     ],
     "article": "vides"
+  },
+  "/servantes-atelier/equipees/": {
+    "section": "comparison",
+    "title": "Servantes d’atelier équipées : 3 compositions comparées",
+    "summary": "Comparez les outils livrés avec les servantes Scheppach, Facom et KS Tools. Repérez le lot qui couvre vos travaux et les achats à prévoir.",
+    "links": [
+      "/servantes-atelier/",
+      "/servantes-atelier/vides-ou-equipees/",
+      "/guides/compatibilite-modules-servante/"
+    ],
+    "article": "equipees"
   }
 }
