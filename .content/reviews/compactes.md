@@ -17,3 +17,7 @@
 **Décision** · Prêt pour validation humaine de la version documentaire.
 
 **Validation humaine** · Comparatif documentaire accepté par Marc avant passage à la page vide ou équipée.
+
+## Pilote · 30 novembre 2026
+
+La validation humaine ci-dessus concerne la version précédente. Pour cette révision, consulter l’AUDIT et le CONTENT_HANDOFF dans le brief. La trace par étape est dans `.content/runs/comparison/compactes.json`. Les retouches portent sur le tri par profondeur et l’explication du choix des modèles. Les dimensions hors tout divergentes, le scénario fictif et les inconnues commerciales restent visibles. Cette version attend la validation humaine. La consigne `noindex,follow` est conservée.
