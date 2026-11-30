@@ -50,7 +50,8 @@
     ],
     "source_paths": [
       ".content/pages/compactes.html",
-      ".content/pages/vides-ou-equipees.html"
+      ".content/pages/vides-ou-equipees.html",
+      ".content/pages/vides.html"
     ],
     "source_of_truth": "generator",
     "render_command": "python scripts/build_atelier.py",
