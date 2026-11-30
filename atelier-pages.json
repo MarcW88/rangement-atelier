@@ -81,5 +81,15 @@
       "/servantes-atelier/"
     ],
     "article": "transparence-affiliation"
+  },
+  "/servantes-atelier/vides/": {
+    "section": "comparison",
+    "title": "Servantes d’atelier vides : 3 modèles comparés",
+    "summary": "Comparez trois servantes d’atelier vides selon le fond des tiroirs, leur hauteur et la place nécessaire pour vos coffrets et modules.",
+    "links": [
+      "/servantes-atelier/",
+      "/servantes-atelier/vides-ou-equipees/"
+    ],
+    "article": "vides"
   }
 }
