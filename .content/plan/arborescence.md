@@ -19,7 +19,7 @@
 | /rangement-mural/rails-et-crochets/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | FAIT | — |
 | /rangement-mural/bacs-muraux/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | FAIT | — |
 | /armoires-atelier/ | HUB | — | — | render_command du site | HUB | — |
-| /armoires-atelier/metalliques/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
+| /armoires-atelier/metalliques/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | FAIT | — |
 | /armoires-atelier/murales/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
 | /organisation-tiroirs/ | HUB | — | — | render_command du site | HUB | — |
 | /organisation-tiroirs/modules-outils/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
