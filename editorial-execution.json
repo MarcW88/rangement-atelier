@@ -61,7 +61,8 @@
       ".content/pages/panneaux-perfores.html",
       ".content/pages/rails-et-crochets.html",
       ".content/pages/bacs-muraux.html",
-      ".content/pages/metalliques.html"
+      ".content/pages/metalliques.html",
+      ".content/pages/murales.html"
     ],
     "source_of_truth": "generator",
     "render_command": "python scripts/build_atelier.py",
