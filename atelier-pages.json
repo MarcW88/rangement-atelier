@@ -210,5 +210,16 @@
       "/methodologie/"
     ],
     "article": "murales"
+  },
+  "/organisation-tiroirs/modules-outils/": {
+    "section": "comparison",
+    "title": "Modules d’outils pour tiroirs : Facom, KS Tools et Beta comparés",
+    "summary": "Comparez trois modules garnis selon les outils qui vous manquent, les empreintes et le passage dans votre tiroir.",
+    "links": [
+      "/guides/compatibilite-modules-servante/",
+      "/servantes-atelier/vides-ou-equipees/",
+      "/methodologie/"
+    ],
+    "article": "modules-outils"
   }
 }

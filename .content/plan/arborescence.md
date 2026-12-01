@@ -22,7 +22,7 @@
 | /armoires-atelier/metalliques/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | FAIT | — |
 | /armoires-atelier/murales/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | FAIT | — |
 | /organisation-tiroirs/ | HUB | — | — | render_command du site | HUB | — |
-| /organisation-tiroirs/modules-outils/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
+| /organisation-tiroirs/modules-outils/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | FAIT | — |
 | /organisation-tiroirs/mousses-a-decouper/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
 | /organisation-tiroirs/separateurs/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
 | /comparatifs/ | HUB | — | — | render_command du site | HUB | Oriente vers les comparatifs publiés dans les pages familles. |

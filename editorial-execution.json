@@ -62,7 +62,8 @@
       ".content/pages/rails-et-crochets.html",
       ".content/pages/bacs-muraux.html",
       ".content/pages/metalliques.html",
-      ".content/pages/murales.html"
+      ".content/pages/murales.html",
+      ".content/pages/modules-outils.html"
     ],
     "source_of_truth": "generator",
     "render_command": "python scripts/build_atelier.py",
