@@ -1,0 +1,19 @@
+{
+  "url": "/servantes-atelier/compactes/",
+  "sha256": "09e589e741e7a0846f0cf7f9ed40354c0b2a0b0d98a417b2f60729669cbd472d",
+  "workflow": "comparison-content-workflow",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "SERP servante compacte et petit garage, intention d’aide au choix. Intention resserrée sur l’encombrement du meuble et l’accès ; aucune donnée GSC inférée.",
+    "preuves": "Références, profondeurs 330/455/460 mm, divergences et fraîcheur. Mise à jour datée du registre ; prix et disponibilité laissés inconnus.",
+    "brief_et_plan": "Périmètre local, critères, preuves et maillage. Brief complété avec limites et exclusion de nouvelles références, prix et stocks.",
+    "redaction": "Source du générateur et cohérence du nouveau début avec tableau. Réécrit le premier paragraphe par seuils ; conserve le reste du comparatif.",
+    "fact-check": "Catalogue Einhell 2025 et 2026, catalogue Scheppach 2022 ; seuils et différences arithmétiques. Remplace 454 mm par moins de 455 mm pour éviter un trou si la mesure comporte une fraction.",
+    "humanizer": "Ouverture et voix du premier paragraphe ; faits inchangés. Remplace l’annonce abstraite de la sélection par la situation concrète sous l’établi.",
+    "general-writing": "Enchaînement entre présélection, cotes hors tout et accès. Scinde le tri initial et les vérifications suivantes, dans leur ordre d’usage.",
+    "anti-ai-slop": "Formulations génériques, symétrie des fiches et répétitions du verdict. Remplace la présentation interchangeable de la sélection par les différences concrètes entre références.",
+    "maillage": "Title, H1, description, intertitres et liens vers les deux guides et le comparatif voisin. Conserve le maillage et les métadonnées alignés sur l’encombrement.",
+    "seo-et-qa": "Texte rendu, vérification des seuils, preuve catalogue, portée du verdict et liens locaux. Conserve l’exemple fictif et distingue la présélection de l’installation réelle.",
+    "revue-finale": "Texte rendu, vérification des seuils, preuve catalogue, portée du verdict et liens locaux. Conserve l’exemple fictif et distingue la présélection de l’installation réelle."
+  }
+}

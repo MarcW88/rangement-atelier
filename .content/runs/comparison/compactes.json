@@ -1,0 +1,138 @@
+{
+  "workflow": "comparison-content-workflow",
+  "type": "USAGE",
+  "context": {
+    "usage-context": true
+  },
+  "steps": [
+    {
+      "name": "audit",
+      "status": "OK",
+      "checked": "Intention, différenciation, sources, verdict et SEO de la page existante.",
+      "corrected": "Décision LIGHT_UPDATE : corriger les seuils et expliciter le périmètre.",
+      "evidence": ".content/briefs/compactes.md — AUDIT et CONTENT_HANDOFF."
+    },
+    {
+      "name": "seo-keyword",
+      "status": "OK",
+      "checked": "SERP servante compacte et petit garage, intention d’aide au choix.",
+      "corrected": "Intention resserrée sur l’encombrement du meuble et l’accès ; aucune donnée GSC inférée.",
+      "evidence": "Requête servantes atelier compactes faible profondeur 33 cm comparatif servante garage."
+    },
+    {
+      "name": "jobs-to-be-done",
+      "status": "OK",
+      "checked": "Ranger une servante sous l’établi et accéder aux outils avec la voiture garée.",
+      "corrected": "Distingue rangement fermé et accès au tiroir.",
+      "evidence": "Cas existant : établi de 440 mm et voiture à 850 mm."
+    },
+    {
+      "name": "seo-content-audit",
+      "status": "OK",
+      "checked": "Page compacte, guide de mesure et page vide ou équipée.",
+      "corrected": "Conserve le tableau, le cas pratique et le maillage distinct.",
+      "evidence": ".content/briefs/compactes.md — valeur à préserver."
+    },
+    {
+      "name": "evidence-based-reviews",
+      "status": "OK",
+      "checked": "Preuves fabricant et absence de test physique.",
+      "corrected": "Maintient la divergence TC-TW 100 et les inconnues sur le tiroir ouvert.",
+      "evidence": "Catalogues Einhell 2025 p.139 et 2026 p.101, Scheppach 2022 p.192."
+    },
+    {
+      "name": "evidence-register",
+      "status": "OK",
+      "checked": "Références, profondeurs 330/455/460 mm, divergences et fraîcheur.",
+      "corrected": "Mise à jour datée du registre ; prix et disponibilité laissés inconnus.",
+      "evidence": ".content/briefs/compactes.md — Registre de preuves."
+    },
+    {
+      "name": "affiliate-value",
+      "status": "OK",
+      "checked": "Utilité de la page sans lien marchand.",
+      "corrected": "Met en avant l’élimination par cote et la mesure à demander plutôt qu’un classement.",
+      "evidence": "Tableau et exemple de 440 mm conservés."
+    },
+    {
+      "name": "comparison-decision",
+      "status": "OK",
+      "checked": "Trois candidats et intervalles de présélection.",
+      "corrected": "Explicite les seuils de 330, 455 et 460 mm et leur portée limitée à la profondeur annoncée.",
+      "evidence": "330 ≤ profondeur < 455 ; 455 ≤ profondeur < 460 ; profondeur ≥ 460."
+    },
+    {
+      "name": "brief",
+      "status": "OK",
+      "checked": "Périmètre local, critères, preuves et maillage.",
+      "corrected": "Brief complété avec limites et exclusion de nouvelles références, prix et stocks.",
+      "evidence": ".content/briefs/compactes.md."
+    },
+    {
+      "name": "writing",
+      "status": "OK",
+      "checked": "Source du générateur et cohérence du nouveau début avec tableau.",
+      "corrected": "Réécrit le premier paragraphe par seuils ; conserve le reste du comparatif.",
+      "evidence": ".content/pages/compactes.html."
+    },
+    {
+      "name": "fact-check",
+      "status": "OK",
+      "checked": "Catalogue Einhell 2025 et 2026, catalogue Scheppach 2022 ; seuils et différences arithmétiques.",
+      "corrected": "Remplace 454 mm par moins de 455 mm pour éviter un trou si la mesure comporte une fraction.",
+      "evidence": "330, 455 et 460 mm ; 455 − 440 = 15, 460 − 440 = 20, 440 − 330 = 110."
+    },
+    {
+      "name": "humanizer",
+      "status": "OK",
+      "checked": "Ouverture et voix du premier paragraphe ; faits inchangés.",
+      "corrected": "Remplace l’annonce abstraite de la sélection par la situation concrète sous l’établi.",
+      "evidence": "Ouverture : « Vous voulez glisser la servante sous l’établi ? »"
+    },
+    {
+      "name": "general-writing",
+      "status": "OK",
+      "checked": "Enchaînement entre présélection, cotes hors tout et accès.",
+      "corrected": "Scinde le tri initial et les vérifications suivantes, dans leur ordre d’usage.",
+      "evidence": "« C’est un premier tri pour le meuble fermé. »"
+    },
+    {
+      "name": "anti-ai-slop",
+      "status": "OK",
+      "checked": "Formulations génériques, symétrie des fiches et répétitions du verdict.",
+      "corrected": "Remplace la présentation interchangeable de la sélection par les différences concrètes entre références.",
+      "evidence": "Phrase précédant le tableau ; hauteur et équipement déjà sourcés dans le corps."
+    },
+    {
+      "name": "seo-onpage",
+      "status": "OK",
+      "checked": "Title, H1, description, intertitres et liens vers les deux guides et le comparatif voisin.",
+      "corrected": "Conserve le maillage et les métadonnées alignés sur l’encombrement.",
+      "evidence": "Comparatif compactes et pages sœurs dans atelier-pages.json."
+    },
+    {
+      "name": "seo-technical",
+      "status": "OK",
+      "checked": "Rendu des neuf pages, canonique, hreflang, robots et absence de données structurées trompeuses.",
+      "corrected": "Régénère uniquement la page qui a changé ; conserve noindex,follow.",
+      "evidence": "scripts/build_atelier.py --check et validate_hreflang.py."
+    },
+    {
+      "name": "editorial-qa",
+      "status": "OK",
+      "checked": "Texte rendu, vérification des seuils, preuve catalogue, portée du verdict et liens locaux.",
+      "corrected": "Conserve l’exemple fictif et distingue la présélection de l’installation réelle.",
+      "evidence": "Revue du HTML généré et du registre de preuves."
+    },
+    {
+      "name": "PUBLISH_REVIEW",
+      "status": "OK",
+      "checked": "Rejoué les critères éditoriaux sur le rendu : sélection, seuils, preuves, pages sœurs, SEO et indexation. Validateur Atelier vert.",
+      "corrected": "Aucun blocage restant pour la validation humaine ; noindex,follow conservé.",
+      "evidence": "HTML rendu et registre des preuves associés.",
+      "result": "PASS — READY_FOR_HUMAN_VALIDATION",
+      "rendered_html": "servantes-atelier/compactes/index.html",
+      "rendered_sha256": "8794ef0590d1f6663d3ff3c3a9703be2bb206c98bb8b6c51b6d676225e2894eb"
+    }
+  ]
+}
