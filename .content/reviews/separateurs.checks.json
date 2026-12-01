@@ -1,0 +1,19 @@
+{
+  "url": "/organisation-tiroirs/separateurs/",
+  "sha256": "cc29b48305c4074b5ece8ca9af1e2c8723aca3b051669484517e0b59ddadb44a",
+  "workflow": "comparison-content-workflow",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "SERP de cloisons et organiseurs. Cible le compartimentage des tiroirs d’atelier.",
+    "preuves": "Vérifie références, cotes et montage. Sépare cote de tiroir et cote de cloison.",
+    "brief_et_plan": "Critères fixés avant rédaction. Réserve mousses et modules garnis aux pages dédiées.",
+    "redaction": "Ouvre sur la forme des pièces. Poursuit par trois solutions puis un gabarit.",
+    "fact-check": "Contrôle la portée des hauteurs Facom. Attribue 60 et 130 mm aux tiroirs.",
+    "humanizer": "Relit les formulations générales. Remplace la généralité par le comptage des cases utiles.",
+    "general-writing": "Relit la consigne de mesure. Précise les parois et le niveau d’appui.",
+    "anti-ai-slop": "Vérifie la recommandation Facom. La limite aux points de montage prévus.",
+    "maillage": "Relit titre, description et intertitres. Lie mousses, compatibilité et méthodologie.",
+    "seo-et-qa": "Vérifie rendu, canonique et hreflang. Garde noindex,follow.",
+    "revue-finale": "Relit les sources et le rendu. Prêt pour validation humaine."
+  }
+}

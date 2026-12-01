@@ -1,0 +1,924 @@
+{
+  "workflow": "comparison-content-workflow",
+  "type": "USAGE",
+  "context": {
+    "usage-context": true
+  },
+  "steps": [
+    {
+      "name": "seo-keyword",
+      "status": "OK",
+      "checked": "SERP de cloisons et organiseurs",
+      "corrected": "Cible le compartimentage des tiroirs d’atelier",
+      "evidence": ".content/briefs/separateurs.md"
+    },
+    {
+      "name": "jobs-to-be-done",
+      "status": "OK",
+      "checked": "Séparer des outils sans les figer",
+      "corrected": "Distingue couloirs et bacs pour petites pièces",
+      "evidence": ".content/pages/separateurs.html"
+    },
+    {
+      "name": "evidence-based-reviews",
+      "status": "OK",
+      "checked": "Trois fiches et catalogues fabricants",
+      "corrected": "Dimensions et compatibilité attribuées",
+      "evidence": ".content/briefs/separateurs.md"
+    },
+    {
+      "name": "evidence-register",
+      "status": "OK",
+      "checked": "Vérifie références, cotes et montage",
+      "corrected": "Sépare cote de tiroir et cote de cloison",
+      "evidence": ".content/briefs/separateurs.md"
+    },
+    {
+      "name": "affiliate-value",
+      "status": "OK",
+      "checked": "Compare le coût à zones utiles égales",
+      "corrected": "Inclut le kit complet seulement si nécessaire",
+      "evidence": ".content/pages/separateurs.html"
+    },
+    {
+      "name": "comparison-decision",
+      "status": "OK",
+      "checked": "Compare kit métallique, cloison de gamme et extensible",
+      "corrected": "Conditionne chaque choix à son appui",
+      "evidence": ".content/briefs/separateurs.md"
+    },
+    {
+      "name": "brief",
+      "status": "OK",
+      "checked": "Critères fixés avant rédaction",
+      "corrected": "Réserve mousses et modules garnis aux pages dédiées",
+      "evidence": ".content/briefs/separateurs.md"
+    },
+    {
+      "name": "writing",
+      "status": "OK",
+      "checked": "Ouvre sur la forme des pièces",
+      "corrected": "Poursuit par trois solutions puis un gabarit",
+      "evidence": ".content/pages/separateurs.html"
+    },
+    {
+      "name": "fact-check",
+      "status": "OK",
+      "checked": "Contrôle la portée des hauteurs Facom",
+      "corrected": "Attribue 60 et 130 mm aux tiroirs",
+      "evidence": ".content/briefs/separateurs.md",
+      "findings": {
+        "claim-01": {
+          "status": "ABSENT"
+        },
+        "claim-02": {
+          "status": "ABSENT"
+        },
+        "claim-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les fixations se valident par la référence de servante."
+        },
+        "claim-04": {
+          "status": "ABSENT"
+        },
+        "claim-05": {
+          "status": "ABSENT"
+        },
+        "claim-06": {
+          "status": "CORRIGÉ",
+          "avant": "Le catalogue indique 60 et 130 mm comme hauteurs des cloisons.",
+          "après": "Le catalogue indique JET2.15 pour les tiroirs de 60 mm et JET2.16 pour ceux de 130 mm dans les configurations citées."
+        },
+        "claim-07": {
+          "status": "ABSENT"
+        },
+        "claim-08": {
+          "status": "ABSENT"
+        },
+        "claim-09": {
+          "status": "CONSERVÉ",
+          "raison": "Les 23 pièces KS Tools sont attribuées à un seul tiroir."
+        },
+        "claim-10": {
+          "status": "CONSERVÉ",
+          "raison": "Les deux références de cloison Facom restent distinctes."
+        },
+        "claim-11": {
+          "status": "ABSENT"
+        },
+        "claim-12": {
+          "status": "ABSENT"
+        },
+        "claim-13": {
+          "status": "ABSENT"
+        },
+        "claim-14": {
+          "status": "ABSENT"
+        },
+        "source-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les fiches et catalogues fabricants sont liés dans le brief."
+        },
+        "source-02": {
+          "status": "ABSENT"
+        },
+        "source-03": {
+          "status": "ABSENT"
+        },
+        "source-04": {
+          "status": "ABSENT"
+        },
+        "source-05": {
+          "status": "ABSENT"
+        },
+        "source-06": {
+          "status": "ABSENT"
+        },
+        "review-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le registre relève cotes, références et montage."
+        },
+        "review-02": {
+          "status": "CONSERVÉ",
+          "raison": "Le calcul de 398 mm est illustratif."
+        },
+        "review-03": {
+          "status": "ABSENT"
+        },
+        "review-04": {
+          "status": "ABSENT"
+        },
+        "review-05": {
+          "status": "ABSENT"
+        },
+        "review-06": {
+          "status": "CONSERVÉ",
+          "raison": "La tenue du VARIERA dans un tiroir mobile reste inconnue."
+        },
+        "experience-01": {
+          "status": "ABSENT"
+        },
+        "experience-02": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "humanizer",
+      "status": "OK",
+      "checked": "Relit les formulations générales",
+      "corrected": "Remplace la généralité par le comptage des cases utiles",
+      "evidence": ".content/pages/separateurs.html",
+      "findings": {
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "CONSERVÉ",
+          "raison": "Cloison, couloir et bac désignent des éléments distincts."
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "ABSENT"
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "CORRIGÉ",
+          "avant": "Chaque détail compte.",
+          "après": "Comptez les compartiments que vous utiliserez réellement."
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "pattern-25": {
+          "status": "ABSENT"
+        },
+        "pattern-26": {
+          "status": "ABSENT"
+        },
+        "pattern-27": {
+          "status": "ABSENT"
+        },
+        "pattern-28": {
+          "status": "ABSENT"
+        },
+        "pattern-29": {
+          "status": "ABSENT"
+        },
+        "pattern-30": {
+          "status": "ABSENT"
+        },
+        "pattern-31": {
+          "status": "ABSENT"
+        },
+        "pattern-32": {
+          "status": "ABSENT"
+        },
+        "pattern-33": {
+          "status": "ABSENT"
+        },
+        "pattern-34": {
+          "status": "ABSENT"
+        },
+        "pattern-35": {
+          "status": "ABSENT"
+        },
+        "pattern-36": {
+          "status": "ABSENT"
+        },
+        "pattern-37": {
+          "status": "ABSENT"
+        },
+        "pattern-38": {
+          "status": "ABSENT"
+        },
+        "pattern-39": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "general-writing",
+      "status": "OK",
+      "checked": "Relit la consigne de mesure",
+      "corrected": "Précise les parois et le niveau d’appui",
+      "evidence": ".content/pages/separateurs.html",
+      "findings": {
+        "principle-01": {
+          "status": "ABSENT"
+        },
+        "principle-02": {
+          "status": "CONSERVÉ",
+          "raison": "Vise le lecteur qui conserve ses outils et mesure son tiroir."
+        },
+        "principle-03": {
+          "status": "ABSENT"
+        },
+        "principle-04": {
+          "status": "ABSENT"
+        },
+        "principle-05": {
+          "status": "ABSENT"
+        },
+        "principle-06": {
+          "status": "ABSENT"
+        },
+        "principle-07": {
+          "status": "ABSENT"
+        },
+        "principle-08": {
+          "status": "ABSENT"
+        },
+        "principle-09": {
+          "status": "ABSENT"
+        },
+        "principle-10": {
+          "status": "ABSENT"
+        },
+        "principle-11": {
+          "status": "CORRIGÉ",
+          "avant": "Mesurez le tiroir.",
+          "après": "Mesurez la distance entre les deux parois au niveau où la cloison prend appui."
+        },
+        "principle-12": {
+          "status": "CONSERVÉ",
+          "raison": "Conserve les dimensions documentées et leurs unités."
+        },
+        "principle-13": {
+          "status": "ABSENT"
+        },
+        "principle-14": {
+          "status": "ABSENT"
+        },
+        "principle-15": {
+          "status": "ABSENT"
+        },
+        "principle-16": {
+          "status": "ABSENT"
+        },
+        "word-rule-01": {
+          "status": "ABSENT"
+        },
+        "word-rule-02": {
+          "status": "ABSENT"
+        },
+        "word-rule-03": {
+          "status": "ABSENT"
+        },
+        "word-rule-04": {
+          "status": "ABSENT"
+        },
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "ABSENT"
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "ABSENT"
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "ABSENT"
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-01": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-02": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-03": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-04": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-05": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-06": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-07": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-08": {
+          "status": "ABSENT"
+        },
+        "clarity-01": {
+          "status": "ABSENT"
+        },
+        "clarity-02": {
+          "status": "ABSENT"
+        },
+        "clarity-03": {
+          "status": "CONSERVÉ",
+          "raison": "Le lecteur mesure l’espace entre les parois."
+        },
+        "clarity-04": {
+          "status": "ABSENT"
+        },
+        "clarity-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-01": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-02": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-03": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-04": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-06": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-07": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-08": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-09": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-10": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-11": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-12": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-13": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-14": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-15": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-16": {
+          "status": "CONSERVÉ",
+          "raison": "Les intertitres distinguent les trois situations."
+        },
+        "slop-patterns-17": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-18": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-19": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-20": {
+          "status": "ABSENT"
+        },
+        "final-read-01": {
+          "status": "ABSENT"
+        },
+        "final-read-02": {
+          "status": "ABSENT"
+        },
+        "final-read-03": {
+          "status": "ABSENT"
+        },
+        "final-read-04": {
+          "status": "ABSENT"
+        },
+        "final-read-05": {
+          "status": "ABSENT"
+        },
+        "final-read-06": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "anti-ai-slop",
+      "status": "OK",
+      "checked": "Vérifie la recommandation Facom",
+      "corrected": "La limite aux points de montage prévus",
+      "evidence": ".content/pages/separateurs.html",
+      "findings": {
+        "review-rule-01": {
+          "status": "ABSENT"
+        },
+        "review-rule-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les intertitres donnent chaque référence et son usage."
+        },
+        "review-rule-03": {
+          "status": "ABSENT"
+        },
+        "review-rule-04": {
+          "status": "ABSENT"
+        },
+        "review-rule-05": {
+          "status": "ABSENT"
+        },
+        "review-rule-06": {
+          "status": "ABSENT"
+        },
+        "workflow-check-01": {
+          "status": "ABSENT"
+        },
+        "workflow-check-02": {
+          "status": "ABSENT"
+        },
+        "workflow-check-03": {
+          "status": "ABSENT"
+        },
+        "workflow-check-04": {
+          "status": "ABSENT"
+        },
+        "workflow-check-05": {
+          "status": "ABSENT"
+        },
+        "workflow-check-06": {
+          "status": "ABSENT"
+        },
+        "workflow-check-07": {
+          "status": "ABSENT"
+        },
+        "signal-01": {
+          "status": "ABSENT"
+        },
+        "signal-02": {
+          "status": "ABSENT"
+        },
+        "signal-03": {
+          "status": "ABSENT"
+        },
+        "signal-04": {
+          "status": "ABSENT"
+        },
+        "signal-05": {
+          "status": "CORRIGÉ",
+          "avant": "C’est la solution idéale pour tous les tiroirs métalliques.",
+          "après": "Examinez cette option si le tiroir dispose des points de montage prévus et que vous voulez scinder une zone déjà équipée."
+        },
+        "signal-06": {
+          "status": "ABSENT"
+        },
+        "signal-07": {
+          "status": "ABSENT"
+        },
+        "signal-08": {
+          "status": "ABSENT"
+        },
+        "signal-09": {
+          "status": "ABSENT"
+        },
+        "signal-10": {
+          "status": "ABSENT"
+        },
+        "signal-11": {
+          "status": "ABSENT"
+        },
+        "signal-12": {
+          "status": "ABSENT"
+        },
+        "signal-13": {
+          "status": "ABSENT"
+        },
+        "signal-14": {
+          "status": "ABSENT"
+        },
+        "signal-15": {
+          "status": "ABSENT"
+        },
+        "signal-16": {
+          "status": "ABSENT"
+        },
+        "signal-17": {
+          "status": "ABSENT"
+        },
+        "signal-18": {
+          "status": "ABSENT"
+        },
+        "signal-19": {
+          "status": "ABSENT"
+        },
+        "signal-20": {
+          "status": "ABSENT"
+        },
+        "signal-21": {
+          "status": "ABSENT"
+        },
+        "signal-22": {
+          "status": "ABSENT"
+        },
+        "signal-23": {
+          "status": "ABSENT"
+        },
+        "signal-24": {
+          "status": "ABSENT"
+        },
+        "signal-25": {
+          "status": "ABSENT"
+        },
+        "signal-26": {
+          "status": "ABSENT"
+        },
+        "signal-27": {
+          "status": "ABSENT"
+        },
+        "signal-28": {
+          "status": "ABSENT"
+        },
+        "signal-29": {
+          "status": "ABSENT"
+        },
+        "signal-30": {
+          "status": "ABSENT"
+        },
+        "signal-31": {
+          "status": "ABSENT"
+        },
+        "signal-32": {
+          "status": "ABSENT"
+        },
+        "signal-33": {
+          "status": "ABSENT"
+        },
+        "signal-34": {
+          "status": "ABSENT"
+        },
+        "signal-35": {
+          "status": "ABSENT"
+        },
+        "signal-36": {
+          "status": "ABSENT"
+        },
+        "signal-37": {
+          "status": "ABSENT"
+        },
+        "signal-38": {
+          "status": "ABSENT"
+        },
+        "signal-39": {
+          "status": "ABSENT"
+        },
+        "signal-40": {
+          "status": "ABSENT"
+        },
+        "signal-41": {
+          "status": "ABSENT"
+        },
+        "signal-42": {
+          "status": "ABSENT"
+        },
+        "signal-43": {
+          "status": "ABSENT"
+        },
+        "signal-44": {
+          "status": "ABSENT"
+        },
+        "signal-45": {
+          "status": "ABSENT"
+        },
+        "signal-46": {
+          "status": "ABSENT"
+        },
+        "signal-47": {
+          "status": "ABSENT"
+        },
+        "signal-48": {
+          "status": "ABSENT"
+        },
+        "signal-49": {
+          "status": "ABSENT"
+        },
+        "signal-50": {
+          "status": "ABSENT"
+        },
+        "signal-51": {
+          "status": "ABSENT"
+        },
+        "signal-52": {
+          "status": "ABSENT"
+        },
+        "signal-53": {
+          "status": "ABSENT"
+        },
+        "signal-54": {
+          "status": "ABSENT"
+        },
+        "signal-55": {
+          "status": "ABSENT"
+        },
+        "signal-56": {
+          "status": "ABSENT"
+        },
+        "signal-57": {
+          "status": "ABSENT"
+        },
+        "signal-58": {
+          "status": "ABSENT"
+        },
+        "signal-59": {
+          "status": "ABSENT"
+        },
+        "signal-60": {
+          "status": "ABSENT"
+        },
+        "signal-61": {
+          "status": "ABSENT"
+        },
+        "signal-62": {
+          "status": "ABSENT"
+        },
+        "remediation-01": {
+          "status": "ABSENT"
+        },
+        "remediation-02": {
+          "status": "ABSENT"
+        },
+        "remediation-03": {
+          "status": "CONSERVÉ",
+          "raison": "L’outil et la position des appuis guident le choix."
+        },
+        "remediation-04": {
+          "status": "ABSENT"
+        },
+        "remediation-05": {
+          "status": "ABSENT"
+        },
+        "remediation-06": {
+          "status": "ABSENT"
+        },
+        "remediation-07": {
+          "status": "ABSENT"
+        },
+        "remediation-08": {
+          "status": "ABSENT"
+        },
+        "remediation-09": {
+          "status": "ABSENT"
+        },
+        "remediation-10": {
+          "status": "ABSENT"
+        },
+        "remediation-11": {
+          "status": "CONSERVÉ",
+          "raison": "Aucune compatibilité entre marques extrapolée."
+        },
+        "remediation-12": {
+          "status": "ABSENT"
+        },
+        "remediation-13": {
+          "status": "ABSENT"
+        },
+        "remediation-14": {
+          "status": "ABSENT"
+        },
+        "remediation-15": {
+          "status": "ABSENT"
+        },
+        "remediation-16": {
+          "status": "ABSENT"
+        },
+        "remediation-17": {
+          "status": "ABSENT"
+        },
+        "remediation-18": {
+          "status": "ABSENT"
+        },
+        "remediation-19": {
+          "status": "ABSENT"
+        },
+        "remediation-20": {
+          "status": "ABSENT"
+        },
+        "remediation-21": {
+          "status": "ABSENT"
+        },
+        "remediation-22": {
+          "status": "ABSENT"
+        },
+        "remediation-23": {
+          "status": "ABSENT"
+        },
+        "remediation-24": {
+          "status": "ABSENT"
+        },
+        "remediation-25": {
+          "status": "ABSENT"
+        },
+        "remediation-26": {
+          "status": "ABSENT"
+        },
+        "remediation-27": {
+          "status": "ABSENT"
+        },
+        "remediation-28": {
+          "status": "CONSERVÉ",
+          "raison": "Les bandes en carton matérialisent les cloisons."
+        },
+        "remediation-29": {
+          "status": "ABSENT"
+        },
+        "remediation-30": {
+          "status": "ABSENT"
+        },
+        "remediation-31": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "seo-onpage",
+      "status": "OK",
+      "checked": "Relit titre, description et intertitres",
+      "corrected": "Lie mousses, compatibilité et méthodologie",
+      "evidence": "organisation-tiroirs/separateurs/index.html"
+    },
+    {
+      "name": "seo-technical",
+      "status": "OK",
+      "checked": "Vérifie rendu, canonique et hreflang",
+      "corrected": "Garde noindex,follow",
+      "evidence": "organisation-tiroirs/separateurs/index.html"
+    },
+    {
+      "name": "editorial-qa",
+      "status": "OK",
+      "checked": "Relit les références et l’essai à blanc",
+      "corrected": "Distingue calcul et jeux de montage",
+      "evidence": ".content/reviews/separateurs.md"
+    },
+    {
+      "name": "PUBLISH_REVIEW",
+      "status": "OK",
+      "checked": "Relit les sources et le rendu",
+      "corrected": "Prêt pour validation humaine",
+      "evidence": ".content/reviews/separateurs.md",
+      "result": "PASS — READY_FOR_HUMAN_VALIDATION",
+      "rendered_html": "organisation-tiroirs/separateurs/index.html",
+      "rendered_sha256": "fb7d2b0b89ade8559aaa0c25a31476c7bf3d7b32ffdb21b071dc41803a2d3102"
+    }
+  ]
+}
