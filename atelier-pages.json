@@ -199,5 +199,16 @@
       "/methodologie/"
     ],
     "article": "metalliques"
+  },
+  "/armoires-atelier/murales/": {
+    "section": "comparison",
+    "title": "Armoires murales d’atelier : trois configurations comparées",
+    "summary": "Comparez les armoires suspendues et un coffre sur montants selon la place pour ouvrir les portes, l’accès et le montage prévu.",
+    "links": [
+      "/armoires-atelier/metalliques/",
+      "/etablis-atelier/avec-rangement/",
+      "/methodologie/"
+    ],
+    "article": "murales"
   }
 }
