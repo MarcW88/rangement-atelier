@@ -177,5 +177,16 @@
       "/methodologie/"
     ],
     "article": "rails-et-crochets"
+  },
+  "/rangement-mural/bacs-muraux/": {
+    "section": "comparison",
+    "title": "Bacs muraux d’atelier pour la visserie : trois formats comparés",
+    "summary": "Comparez les bacs à bec, une rangée à composer et un casier mural selon vos pièces et la place pour les saisir.",
+    "links": [
+      "/rangement-mural/panneaux-perfores/",
+      "/rangement-mural/rails-et-crochets/",
+      "/methodologie/"
+    ],
+    "article": "bacs-muraux"
   }
 }
