@@ -232,5 +232,16 @@
       "/methodologie/"
     ],
     "article": "mousses-a-decouper"
+  },
+  "/organisation-tiroirs/separateurs/": {
+    "section": "comparison",
+    "title": "Séparateurs de tiroirs d’atelier : trois solutions comparées",
+    "summary": "Choisissez des cloisons pour votre servante ou votre établi selon les points d’appui, la hauteur libre et les outils à séparer.",
+    "links": [
+      "/organisation-tiroirs/mousses-a-decouper/",
+      "/guides/compatibilite-modules-servante/",
+      "/methodologie/"
+    ],
+    "article": "separateurs"
   }
 }
