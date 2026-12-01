@@ -188,5 +188,16 @@
       "/methodologie/"
     ],
     "article": "bacs-muraux"
+  },
+  "/armoires-atelier/metalliques/": {
+    "section": "comparison",
+    "title": "Armoires métalliques d’atelier : trois formats comparés",
+    "summary": "Comparez trois armoires d’atelier selon le dégagement des portes, la place pour vos coffrets et les charges par tablette.",
+    "links": [
+      "/coffres-outils/caisses-empilables/",
+      "/etablis-atelier/avec-rangement/",
+      "/methodologie/"
+    ],
+    "article": "metalliques"
   }
 }
