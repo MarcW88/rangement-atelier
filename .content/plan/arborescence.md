@@ -17,7 +17,7 @@
 | /rangement-mural/ | HUB | — | — | render_command du site | HUB | — |
 | /rangement-mural/panneaux-perfores/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | FAIT | Comparer les panneaux selon le retrait des outils, leurs supports et les charges. |
 | /rangement-mural/rails-et-crochets/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | FAIT | — |
-| /rangement-mural/bacs-muraux/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
+| /rangement-mural/bacs-muraux/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | FAIT | — |
 | /armoires-atelier/ | HUB | — | — | render_command du site | HUB | — |
 | /armoires-atelier/metalliques/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
 | /armoires-atelier/murales/ | comparison | comparison-analysis-workflow | comparison-content-workflow | création | À FAIRE | — |
