@@ -221,5 +221,16 @@
       "/methodologie/"
     ],
     "article": "modules-outils"
+  },
+  "/organisation-tiroirs/mousses-a-decouper/": {
+    "section": "comparison",
+    "title": "Mousses à découper pour tiroirs d’atelier : trois options",
+    "summary": "Comparez une plaque à creuser, un insert PACKOUT et un tapis plat. Vérifiez la hauteur des outils avant la découpe.",
+    "links": [
+      "/organisation-tiroirs/modules-outils/",
+      "/guides/compatibilite-modules-servante/",
+      "/methodologie/"
+    ],
+    "article": "mousses-a-decouper"
   }
 }
