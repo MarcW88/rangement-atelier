@@ -31,3 +31,15 @@ Recherche du 28 novembre 2026 sur le choix d’une servante en France. Les résu
 ## Reprise après retour
 
 La page doit permettre de départager deux offres sans quitter le hub. Ajout d’un relevé comparatif avec statuts « à vérifier » et d’un cas où la fréquence d’accès au tiroir change la décision. Les conditions d’usage restent distinctes des prix et des caractéristiques propres aux modèles.
+
+## Audit du hub · LIGHT_UPDATE
+
+La V2 a été validée. Sur `main`, la méthode de sélection fonctionne déjà. Le hub indique de comparer les servantes vides sans lien vers le comparatif dédié et ne donne aucun accès direct à celui des servantes équipées. Les deux comparatifs ont depuis été intégrés au générateur.
+
+| Décision du lecteur | Destination vérifiée |
+| --- | --- |
+| Réutiliser les outils et choisir le meuble seul | `/servantes-atelier/vides/` |
+| Arbitrer entre meuble seul et lot équipé | `/servantes-atelier/vides-ou-equipees/` |
+| Comparer le contenu de lots équipés | `/servantes-atelier/equipees/` |
+
+Les cotes, le relevé et le cas d’arbitrage documentés dans la V2 restent utiles. L’exemple fictif suppose des frais de livraison identiques. Les trois pages de destination étayent les libellés, sans ajouter de caractéristique produit au hub.

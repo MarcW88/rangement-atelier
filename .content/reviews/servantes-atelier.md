@@ -25,3 +25,11 @@ La première version orientait le lecteur mais restait trop dépendante des page
 **Décision révisée** · V2 soumise à validation humaine.
 
 **Validation humaine** · V2 acceptée par Marc avant passage au premier comparatif.
+
+## Revue LIGHT_UPDATE · v1.7.1
+
+Le hub garde la méthode et les exemples validés. Il donne maintenant accès aux trois décisions d’achat distinctes : choisir un meuble vide, arbitrer le coût du meuble seul contre un lot et examiner les compositions équipées. Les liens ont été vérifiés dans le rendu et leurs libellés correspondent au contenu des pages filles.
+
+L’exemple fictif compare 330 € et 350 €, soit 20 € d’écart, avec des frais de livraison identiques. La [trace v1.7.1](../runs/hub/servantes-atelier.json) consigne les cinq checklists et le SHA-256 du HTML.
+
+**PUBLISH_REVIEW · PASS — READY_FOR_HUMAN_VALIDATION.** Directive `noindex,follow` conservée.
