@@ -1,0 +1,19 @@
+{
+  "url": "/equipements/",
+  "sha256": "9a7bb845b36655aec2665f859748371ddf83d710f290dafd6c2612e53bf574c7",
+  "workflow": "content-and-copy",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "Compare le rôle de l’accueil et celui du hub prévu au plan.",
+    "preuves": "Vérifie les contraintes dans les fragments des comparatifs.",
+    "brief_et_plan": "Structure autour du déplacement, de la place et de la réutilisation.",
+    "redaction": "Vérifie que chaque bloc permet une décision différente.",
+    "fact-check": "Relit les conseils contre les comparatifs. Aucune valeur ni caractéristique d’un modèle précis.",
+    "humanizer": "Vérifie les accroches, la variété des structures et la voix des consignes.",
+    "general-writing": "Vérifie les verbes d’action et les objets de chaque mesure.",
+    "anti-ai-slop": "Recherche les cartes symétriques, la reprise de l’accueil, les promesses et les mesures sans source.",
+    "maillage": "Vérifie toutes les destinations et le lien entre libellé et contenu.",
+    "seo-et-qa": "Vérifie le rendu de la route, les liens, l’ordre des titres et la cohérence avec les sources.",
+    "revue-finale": "Relit le HTML généré et les destinations à la lumière du brief."
+  }
+}
