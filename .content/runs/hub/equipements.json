@@ -1,0 +1,1016 @@
+{
+  "workflow": "content-and-copy",
+  "version": "v1.7.1",
+  "url": "/equipements/",
+  "type": "HUB",
+  "mode": "création",
+  "context": {
+    "existing": false
+  },
+  "steps": [
+    {
+      "name": "intention",
+      "status": "OK",
+      "checked": "Compare le rôle de l’accueil et celui du hub prévu au plan.",
+      "corrected": "Le hub aide à choisir une famille à partir d’un trajet, d’un manque de place ou d’un rangement existant.",
+      "evidence": ".content/briefs/equipements.md"
+    },
+    {
+      "name": "preuves",
+      "status": "OK",
+      "checked": "Vérifie les contraintes dans les fragments des comparatifs.",
+      "corrected": "Garde les gestes vérifiables et renvoie vers les comparatifs pour les données produit.",
+      "evidence": ".content/briefs/equipements.md"
+    },
+    {
+      "name": "brief",
+      "status": "OK",
+      "checked": "Structure autour du déplacement, de la place et de la réutilisation.",
+      "corrected": "Les destinations existantes couvrent les six familles.",
+      "evidence": ".content/briefs/equipements.md"
+    },
+    {
+      "name": "content-and-copy",
+      "status": "OK",
+      "checked": "Vérifie que chaque bloc permet une décision différente.",
+      "corrected": "Rédige un parcours de choix complémentaire à l’accueil.",
+      "evidence": ".content/pages/equipements.html"
+    },
+    {
+      "name": "fact-check",
+      "status": "OK",
+      "checked": "Relit les conseils contre les comparatifs. Aucune valeur ni caractéristique d’un modèle précis.",
+      "corrected": "Conserve les vérifications de chargement, de retrait et de fermeture.",
+      "evidence": ".content/briefs/equipements.md",
+      "findings": {
+        "claim-01": {
+          "status": "ABSENT"
+        },
+        "claim-02": {
+          "status": "ABSENT"
+        },
+        "claim-03": {
+          "status": "ABSENT"
+        },
+        "claim-04": {
+          "status": "ABSENT"
+        },
+        "claim-05": {
+          "status": "ABSENT"
+        },
+        "claim-06": {
+          "status": "ABSENT"
+        },
+        "claim-07": {
+          "status": "ABSENT"
+        },
+        "claim-08": {
+          "status": "ABSENT"
+        },
+        "claim-09": {
+          "status": "ABSENT"
+        },
+        "claim-10": {
+          "status": "ABSENT"
+        },
+        "claim-11": {
+          "status": "ABSENT"
+        },
+        "claim-12": {
+          "status": "ABSENT"
+        },
+        "claim-13": {
+          "status": "ABSENT"
+        },
+        "claim-14": {
+          "status": "ABSENT"
+        },
+        "source-01": {
+          "status": "ABSENT"
+        },
+        "source-02": {
+          "status": "ABSENT"
+        },
+        "source-03": {
+          "status": "ABSENT"
+        },
+        "source-04": {
+          "status": "ABSENT"
+        },
+        "source-05": {
+          "status": "ABSENT"
+        },
+        "source-06": {
+          "status": "ABSENT"
+        },
+        "review-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les quatre entrées du registre couvrent les gestes proposés."
+        },
+        "review-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les gestes sont des vérifications à faire dans son propre espace."
+        },
+        "review-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les comparatifs liés documentent les gestes et contiennent les références constructeur."
+        },
+        "review-04": {
+          "status": "CONSERVÉ",
+          "raison": "Les situations sont conditionnelles et correspondent aux pages de destination."
+        },
+        "review-05": {
+          "status": "ABSENT"
+        },
+        "review-06": {
+          "status": "CONSERVÉ",
+          "raison": "La fermeture et l’accès restent à vérifier avec les outils du lecteur."
+        },
+        "experience-01": {
+          "status": "ABSENT"
+        },
+        "experience-02": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "natural-writing",
+      "status": "OK",
+      "checked": "Relit les transitions entre les deux parcours et la réutilisation des tiroirs.",
+      "corrected": "L’entrée part d’un outil que le lecteur utilise régulièrement.",
+      "evidence": ".content/pages/equipements.html",
+      "findings": {
+        "main-rule-01": {
+          "status": "ABSENT"
+        },
+        "wording-01": {
+          "status": "ABSENT"
+        },
+        "wording-02": {
+          "status": "ABSENT"
+        },
+        "wording-03": {
+          "status": "ABSENT"
+        },
+        "wording-04": {
+          "status": "ABSENT"
+        },
+        "wording-05": {
+          "status": "ABSENT"
+        },
+        "wording-06": {
+          "status": "ABSENT"
+        },
+        "wording-07": {
+          "status": "ABSENT"
+        },
+        "wording-08": {
+          "status": "ABSENT"
+        },
+        "wording-09": {
+          "status": "ABSENT"
+        },
+        "wording-10": {
+          "status": "ABSENT"
+        },
+        "wording-11": {
+          "status": "ABSENT"
+        },
+        "wording-12": {
+          "status": "ABSENT"
+        },
+        "wording-13": {
+          "status": "ABSENT"
+        },
+        "wording-14": {
+          "status": "ABSENT"
+        },
+        "wording-15": {
+          "status": "ABSENT"
+        },
+        "style-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le seuil, le coffre et le meuble fermé situent les décisions."
+        },
+        "style-02": {
+          "status": "ABSENT"
+        },
+        "style-03": {
+          "status": "CONSERVÉ",
+          "raison": "La hauteur des manches est une cote que le lecteur peut relever."
+        },
+        "style-04": {
+          "status": "CORRIGÉ",
+          "avant": "Suivez le trajet d’un outil entre le moment où vous le prenez et celui où vous le rangez.",
+          "après": "Prenez l’outil dont vous vous servez le plus souvent. Où doit-il vous suivre ?"
+        },
+        "style-05": {
+          "status": "ABSENT"
+        },
+        "style-06": {
+          "status": "ABSENT"
+        },
+        "style-07": {
+          "status": "ABSENT"
+        },
+        "seo-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les six familles ont des ancres ou intitulés explicites."
+        },
+        "seo-02": {
+          "status": "ABSENT"
+        },
+        "seo-03": {
+          "status": "ABSENT"
+        },
+        "seo-04": {
+          "status": "CONSERVÉ",
+          "raison": "La retouche de l’ouverture ne change aucune affirmation produit."
+        },
+        "seo-05": {
+          "status": "ABSENT"
+        },
+        "review-01": {
+          "status": "ABSENT"
+        },
+        "review-02": {
+          "status": "ABSENT"
+        },
+        "review-03": {
+          "status": "ABSENT"
+        },
+        "review-04": {
+          "status": "ABSENT"
+        },
+        "review-05": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "humanizer",
+      "status": "OK",
+      "checked": "Vérifie les accroches, la variété des structures et la voix des consignes.",
+      "corrected": "Les questions et conditions restent attachées à des gestes réalisables.",
+      "evidence": ".content/pages/equipements.html",
+      "findings": {
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "ABSENT"
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "ABSENT"
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "ABSENT"
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "pattern-25": {
+          "status": "ABSENT"
+        },
+        "pattern-26": {
+          "status": "ABSENT"
+        },
+        "pattern-27": {
+          "status": "ABSENT"
+        },
+        "pattern-28": {
+          "status": "ABSENT"
+        },
+        "pattern-29": {
+          "status": "ABSENT"
+        },
+        "pattern-30": {
+          "status": "ABSENT"
+        },
+        "pattern-31": {
+          "status": "ABSENT"
+        },
+        "pattern-32": {
+          "status": "ABSENT"
+        },
+        "pattern-33": {
+          "status": "CONSERVÉ",
+          "raison": "Où doit-il vous suivre amène directement la distinction entre atelier et autre lieu."
+        },
+        "pattern-34": {
+          "status": "ABSENT"
+        },
+        "pattern-35": {
+          "status": "CONSERVÉ",
+          "raison": "Les listes sont limitées aux choix utiles dans chaque situation."
+        },
+        "pattern-36": {
+          "status": "ABSENT"
+        },
+        "pattern-37": {
+          "status": "ABSENT"
+        },
+        "pattern-38": {
+          "status": "ABSENT"
+        },
+        "pattern-39": {
+          "status": "CONSERVÉ",
+          "raison": "Le dernier bloc se termine par deux destinations concrètes."
+        }
+      }
+    },
+    {
+      "name": "general-writing",
+      "status": "OK",
+      "checked": "Vérifie les verbes d’action et les objets de chaque mesure.",
+      "corrected": "Rattache l’établi avec rangement au geste de prendre un outil près du plateau.",
+      "evidence": ".content/pages/equipements.html",
+      "findings": {
+        "principle-01": {
+          "status": "ABSENT"
+        },
+        "principle-02": {
+          "status": "CONSERVÉ",
+          "raison": "Le cas de la voiture qui reprend sa place guide la vérification des cotes repliées."
+        },
+        "principle-03": {
+          "status": "ABSENT"
+        },
+        "principle-04": {
+          "status": "ABSENT"
+        },
+        "principle-05": {
+          "status": "ABSENT"
+        },
+        "principle-06": {
+          "status": "ABSENT"
+        },
+        "principle-07": {
+          "status": "ABSENT"
+        },
+        "principle-08": {
+          "status": "CORRIGÉ",
+          "avant": "si les outils doivent rester près du plateau.",
+          "après": "pour garder les outils à portée du plateau."
+        },
+        "principle-09": {
+          "status": "ABSENT"
+        },
+        "principle-10": {
+          "status": "ABSENT"
+        },
+        "principle-11": {
+          "status": "CONSERVÉ",
+          "raison": "Le seuil, le coffre et la hauteur des manches remplacent le conseil abstrait."
+        },
+        "principle-12": {
+          "status": "ABSENT"
+        },
+        "principle-13": {
+          "status": "ABSENT"
+        },
+        "principle-14": {
+          "status": "ABSENT"
+        },
+        "principle-15": {
+          "status": "ABSENT"
+        },
+        "principle-16": {
+          "status": "ABSENT"
+        },
+        "word-rule-01": {
+          "status": "ABSENT"
+        },
+        "word-rule-02": {
+          "status": "ABSENT"
+        },
+        "word-rule-03": {
+          "status": "ABSENT"
+        },
+        "word-rule-04": {
+          "status": "ABSENT"
+        },
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "ABSENT"
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "ABSENT"
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "ABSENT"
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-01": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-02": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-03": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-04": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-05": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-06": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-07": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-08": {
+          "status": "ABSENT"
+        },
+        "clarity-01": {
+          "status": "ABSENT"
+        },
+        "clarity-02": {
+          "status": "ABSENT"
+        },
+        "clarity-03": {
+          "status": "ABSENT"
+        },
+        "clarity-04": {
+          "status": "ABSENT"
+        },
+        "clarity-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-01": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-02": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-03": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-04": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-06": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-07": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-08": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-09": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-10": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-11": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-12": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-13": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-14": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-15": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-16": {
+          "status": "CONSERVÉ",
+          "raison": "Les titres et les ancres ont été relus sur le HTML généré."
+        },
+        "slop-patterns-17": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-18": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-19": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-20": {
+          "status": "ABSENT"
+        },
+        "final-read-01": {
+          "status": "ABSENT"
+        },
+        "final-read-02": {
+          "status": "ABSENT"
+        },
+        "final-read-03": {
+          "status": "ABSENT"
+        },
+        "final-read-04": {
+          "status": "ABSENT"
+        },
+        "final-read-05": {
+          "status": "ABSENT"
+        },
+        "final-read-06": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "anti-ai-slop",
+      "status": "OK",
+      "checked": "Recherche les cartes symétriques, la reprise de l’accueil, les promesses et les mesures sans source.",
+      "corrected": "Conclut sur la différence concrète entre organiser des compartiments et caler des outils.",
+      "evidence": ".content/pages/equipements.html",
+      "findings": {
+        "review-rule-01": {
+          "status": "ABSENT"
+        },
+        "review-rule-02": {
+          "status": "CONSERVÉ",
+          "raison": "La liste et la liste de définitions correspondent à deux choix différents."
+        },
+        "review-rule-03": {
+          "status": "ABSENT"
+        },
+        "review-rule-04": {
+          "status": "ABSENT"
+        },
+        "review-rule-05": {
+          "status": "ABSENT"
+        },
+        "review-rule-06": {
+          "status": "ABSENT"
+        },
+        "workflow-check-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le brief donne la décision à faciliter et les routes disponibles."
+        },
+        "workflow-check-02": {
+          "status": "ABSENT"
+        },
+        "workflow-check-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les sections commencent par des situations, suivies de destinations."
+        },
+        "workflow-check-04": {
+          "status": "ABSENT"
+        },
+        "workflow-check-05": {
+          "status": "ABSENT"
+        },
+        "workflow-check-06": {
+          "status": "ABSENT"
+        },
+        "workflow-check-07": {
+          "status": "CONSERVÉ",
+          "raison": "Le rapport accompagne le brief et le rendu."
+        },
+        "signal-01": {
+          "status": "ABSENT"
+        },
+        "signal-02": {
+          "status": "ABSENT"
+        },
+        "signal-03": {
+          "status": "ABSENT"
+        },
+        "signal-04": {
+          "status": "ABSENT"
+        },
+        "signal-05": {
+          "status": "ABSENT"
+        },
+        "signal-06": {
+          "status": "ABSENT"
+        },
+        "signal-07": {
+          "status": "ABSENT"
+        },
+        "signal-08": {
+          "status": "ABSENT"
+        },
+        "signal-09": {
+          "status": "ABSENT"
+        },
+        "signal-10": {
+          "status": "ABSENT"
+        },
+        "signal-11": {
+          "status": "ABSENT"
+        },
+        "signal-12": {
+          "status": "ABSENT"
+        },
+        "signal-13": {
+          "status": "ABSENT"
+        },
+        "signal-14": {
+          "status": "ABSENT"
+        },
+        "signal-15": {
+          "status": "ABSENT"
+        },
+        "signal-16": {
+          "status": "ABSENT"
+        },
+        "signal-17": {
+          "status": "ABSENT"
+        },
+        "signal-18": {
+          "status": "ABSENT"
+        },
+        "signal-19": {
+          "status": "ABSENT"
+        },
+        "signal-20": {
+          "status": "ABSENT"
+        },
+        "signal-21": {
+          "status": "ABSENT"
+        },
+        "signal-22": {
+          "status": "ABSENT"
+        },
+        "signal-23": {
+          "status": "ABSENT"
+        },
+        "signal-24": {
+          "status": "ABSENT"
+        },
+        "signal-25": {
+          "status": "ABSENT"
+        },
+        "signal-26": {
+          "status": "ABSENT"
+        },
+        "signal-27": {
+          "status": "ABSENT"
+        },
+        "signal-28": {
+          "status": "ABSENT"
+        },
+        "signal-29": {
+          "status": "ABSENT"
+        },
+        "signal-30": {
+          "status": "ABSENT"
+        },
+        "signal-31": {
+          "status": "ABSENT"
+        },
+        "signal-32": {
+          "status": "ABSENT"
+        },
+        "signal-33": {
+          "status": "ABSENT"
+        },
+        "signal-34": {
+          "status": "ABSENT"
+        },
+        "signal-35": {
+          "status": "ABSENT"
+        },
+        "signal-36": {
+          "status": "ABSENT"
+        },
+        "signal-37": {
+          "status": "ABSENT"
+        },
+        "signal-38": {
+          "status": "ABSENT"
+        },
+        "signal-39": {
+          "status": "ABSENT"
+        },
+        "signal-40": {
+          "status": "ABSENT"
+        },
+        "signal-41": {
+          "status": "ABSENT"
+        },
+        "signal-42": {
+          "status": "ABSENT"
+        },
+        "signal-43": {
+          "status": "ABSENT"
+        },
+        "signal-44": {
+          "status": "ABSENT"
+        },
+        "signal-45": {
+          "status": "ABSENT"
+        },
+        "signal-46": {
+          "status": "ABSENT"
+        },
+        "signal-47": {
+          "status": "ABSENT"
+        },
+        "signal-48": {
+          "status": "ABSENT"
+        },
+        "signal-49": {
+          "status": "ABSENT"
+        },
+        "signal-50": {
+          "status": "ABSENT"
+        },
+        "signal-51": {
+          "status": "ABSENT"
+        },
+        "signal-52": {
+          "status": "ABSENT"
+        },
+        "signal-53": {
+          "status": "ABSENT"
+        },
+        "signal-54": {
+          "status": "ABSENT"
+        },
+        "signal-55": {
+          "status": "ABSENT"
+        },
+        "signal-56": {
+          "status": "ABSENT"
+        },
+        "signal-57": {
+          "status": "ABSENT"
+        },
+        "signal-58": {
+          "status": "ABSENT"
+        },
+        "signal-59": {
+          "status": "ABSENT"
+        },
+        "signal-60": {
+          "status": "ABSENT"
+        },
+        "signal-61": {
+          "status": "ABSENT"
+        },
+        "signal-62": {
+          "status": "ABSENT"
+        },
+        "remediation-01": {
+          "status": "CORRIGÉ",
+          "avant": "selon la disposition recherchée.",
+          "après": "pour caler chaque outil à sa place."
+        },
+        "remediation-02": {
+          "status": "ABSENT"
+        },
+        "remediation-03": {
+          "status": "ABSENT"
+        },
+        "remediation-04": {
+          "status": "CONSERVÉ",
+          "raison": "La section centrale distingue trois familles. Les tiroirs ont leur propre bloc court."
+        },
+        "remediation-05": {
+          "status": "ABSENT"
+        },
+        "remediation-06": {
+          "status": "ABSENT"
+        },
+        "remediation-07": {
+          "status": "ABSENT"
+        },
+        "remediation-08": {
+          "status": "ABSENT"
+        },
+        "remediation-09": {
+          "status": "ABSENT"
+        },
+        "remediation-10": {
+          "status": "ABSENT"
+        },
+        "remediation-11": {
+          "status": "ABSENT"
+        },
+        "remediation-12": {
+          "status": "ABSENT"
+        },
+        "remediation-13": {
+          "status": "ABSENT"
+        },
+        "remediation-14": {
+          "status": "ABSENT"
+        },
+        "remediation-15": {
+          "status": "ABSENT"
+        },
+        "remediation-16": {
+          "status": "ABSENT"
+        },
+        "remediation-17": {
+          "status": "ABSENT"
+        },
+        "remediation-18": {
+          "status": "ABSENT"
+        },
+        "remediation-19": {
+          "status": "ABSENT"
+        },
+        "remediation-20": {
+          "status": "ABSENT"
+        },
+        "remediation-21": {
+          "status": "ABSENT"
+        },
+        "remediation-22": {
+          "status": "ABSENT"
+        },
+        "remediation-23": {
+          "status": "ABSENT"
+        },
+        "remediation-24": {
+          "status": "ABSENT"
+        },
+        "remediation-25": {
+          "status": "ABSENT"
+        },
+        "remediation-26": {
+          "status": "ABSENT"
+        },
+        "remediation-27": {
+          "status": "ABSENT"
+        },
+        "remediation-28": {
+          "status": "ABSENT"
+        },
+        "remediation-29": {
+          "status": "ABSENT"
+        },
+        "remediation-30": {
+          "status": "ABSENT"
+        },
+        "remediation-31": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "internal-linking-audit",
+      "status": "OK",
+      "checked": "Vérifie toutes les destinations et le lien entre libellé et contenu.",
+      "corrected": "Les familles qui attendent un hub ont une destination comparative existante.",
+      "evidence": "equipements/index.html"
+    },
+    {
+      "name": "seo-onpage",
+      "status": "OK",
+      "checked": "Le H1 et le title décrivent la famille de pages. La description annonce les trois critères.",
+      "corrected": "Utilise /equipements/ et des ancres liées aux tâches décrites.",
+      "evidence": "equipements/index.html"
+    },
+    {
+      "name": "seo-technical",
+      "status": "OK",
+      "checked": "Vérifie canonique, hreflang, sitemap de préproduction et directive robots.",
+      "corrected": "Garde noindex,follow sur le nouveau hub.",
+      "evidence": "equipements/index.html"
+    },
+    {
+      "name": "editorial-qa",
+      "status": "OK",
+      "checked": "Vérifie le rendu de la route, les liens, l’ordre des titres et la cohérence avec les sources.",
+      "corrected": "La revue visuelle desktop et mobile est confiée à la CI.",
+      "evidence": "equipements/index.html"
+    },
+    {
+      "name": "PUBLISH_REVIEW",
+      "status": "OK",
+      "checked": "Relit le HTML généré et les destinations à la lumière du brief.",
+      "corrected": "Soumet à validation humaine en préproduction.",
+      "evidence": "equipements/index.html",
+      "result": "PASS — READY_FOR_HUMAN_VALIDATION",
+      "rendered_html": "equipements/index.html",
+      "rendered_sha256": "6b040d2e2efac23120dfc6aa64a078f14e6be650f05097a79c6ee084cedb2dfc"
+    }
+  ]
+}

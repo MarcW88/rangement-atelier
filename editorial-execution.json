@@ -2,7 +2,8 @@
   "shared_source_paths": [
     "atelier-pages.json",
     "scripts/build_atelier.py",
-    ".content/pages/accueil.html"
+    ".content/pages/accueil.html",
+    ".content/pages/equipements.html"
   ],
   "guide": {
     "active": true,

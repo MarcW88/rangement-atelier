@@ -6,6 +6,13 @@
     "links": [],
     "article": "accueil"
   },
+  "/equipements/": {
+    "section": "hub",
+    "title": "Équipements de rangement d’atelier",
+    "summary": "Choisissez un équipement selon ce que vous devez déplacer, la place à libérer dans le garage et la façon dont vous accédez à vos outils.",
+    "links": [],
+    "article": "equipements"
+  },
   "/servantes-atelier/": {
     "section": "hub",
     "title": "Choisir une servante d’atelier",
