@@ -22,3 +22,20 @@ Les trois accueils de référence ont été comparés depuis les dépôts GitHub
 - **SEO et QA.** Aucun changement d’URL ni de consigne d’indexation. La génération ne modifie le HTML que sur l’accueil. Navigation au clavier, H1 unique, liens et métadonnées contrôlés dans le document généré.
 
 **Décision révisée** · Accueil enrichi soumis séparément à validation.
+
+## Revue de la réécriture · v1.7.1
+
+L’accueil répond désormais à la question « quel rangement choisir pour mon atelier ? ». Les six familles ont chacune une situation concrète et une destination existante. Les deux vérifications de servante conservent les conseils de mesure déjà présents. Le bloc de trois modèles et le calcul du coût de la servante équipée sont retirés de l’accueil, où ils occupaient deux sections entières.
+
+| Passe | Constat sur le rendu |
+| --- | --- |
+| Fact-check | Le registre du brief relie chaque conseil et la promesse du bloc méthode à un fragment existant. Les caractéristiques chiffrées, verdicts produit et prix ont été retirés. |
+| Natural writing | Les points d’entrée nomment directement les familles et les gestes. Le cas du tiroir et de la pince conserve une conséquence concrète. |
+| Humanizer | Le bloc servante rattache le déplacement des outils au travail des deux côtés de la voiture, puis demande de vérifier le dégagement à chaque emplacement. |
+| General writing | Le bloc armoire nomme l’action, les portes et le coffret à sortir. Le gabarit du guide de mesure comprend la poignée de la servante. |
+| Anti-AI-slop | Le premier parcours expose les destinations utiles. Les références et les cotes qui faisaient de l’accueil une sélection de servantes sont retirées. La liste de six familles sert à naviguer. |
+| Maillage, SEO et QA | Cinq liens mènent aux comparatifs existants en attendant leurs hubs. Une ancre mène au choix de famille. H1 unique, canonique, hreflang, directive robots et sitemap de préproduction contrôlés. |
+
+La [trace v1.7.1](../runs/home/accueil.json) détaille les cinq checklists et lie le PUBLISH_REVIEW au SHA-256 du HTML généré. L’accueil est un HUB dans `ignored_paths`. La CI Atelier contrôle la revue via `accueil.checks.json`.
+
+**PUBLISH_REVIEW éditorial · PASS — READY_FOR_HUMAN_VALIDATION.** Directive `noindex,follow` conservée.

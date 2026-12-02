@@ -19,6 +19,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Verify the generated Atelier pages
+        run: python scripts/build_atelier.py --check
       - name: Validate hreflang on committed HTML
         run: python validate_hreflang.py
       - name: Require the editorial review of each new or revised page

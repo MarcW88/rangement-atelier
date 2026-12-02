@@ -1,0 +1,1042 @@
+{
+  "workflow": "content-and-copy",
+  "version": "v1.7.1",
+  "url": "/",
+  "type": "HUB",
+  "mode": "DEEP_REWRITE",
+  "context": {
+    "existing": true
+  },
+  "steps": [
+    {
+      "name": "intention",
+      "status": "OK",
+      "checked": "Diagnostique un écart entre le H1 centré sur les servantes et les six familles du plan.",
+      "corrected": "Adopte une intention de navigation par situation. Les comparatifs restent les destinations d’achat.",
+      "evidence": ".content/plan/arborescence.md et ancien index.html"
+    },
+    {
+      "name": "preuves",
+      "status": "OK",
+      "checked": "Vérifie les conseils et les destinations dans les fragments existants.",
+      "corrected": "Écarte les références, chiffres et verdicts spécifiques de la page d’accueil.",
+      "evidence": ".content/briefs/accueil.md, registre des preuves"
+    },
+    {
+      "name": "brief",
+      "status": "OK",
+      "checked": "Fixe le rôle du premier écran, des six familles, des guides et de la méthode.",
+      "corrected": "Distribue les chemins par famille et garde deux vérifications concrètes issues des guides.",
+      "evidence": ".content/briefs/accueil.md"
+    },
+    {
+      "name": "content-and-copy",
+      "status": "OK",
+      "checked": "La page doit permettre de choisir une famille avant de comparer des produits.",
+      "corrected": "Retire les blocs sur trois modèles et le budget des servantes équipées. Rend le choix accessible dès le premier lien.",
+      "evidence": ".content/pages/accueil.html"
+    },
+    {
+      "name": "fact-check",
+      "status": "OK",
+      "checked": "Relit les sept lignes du registre sur le rendu final. La fermeture d’un module chargé et le dégagement devant le tiroir sont des vérifications à faire.",
+      "corrected": "Retire les profondeurs et hauteurs produit du périmètre de l’accueil. Les conseils conservés restent conditionnels.",
+      "evidence": "Registre du brief et fragments liés",
+      "findings": {
+        "claim-01": {
+          "status": "ABSENT"
+        },
+        "claim-02": {
+          "status": "ABSENT"
+        },
+        "claim-03": {
+          "status": "ABSENT"
+        },
+        "claim-04": {
+          "status": "ABSENT"
+        },
+        "claim-05": {
+          "status": "ABSENT"
+        },
+        "claim-06": {
+          "status": "ABSENT"
+        },
+        "claim-07": {
+          "status": "ABSENT"
+        },
+        "claim-08": {
+          "status": "ABSENT"
+        },
+        "claim-09": {
+          "status": "ABSENT"
+        },
+        "claim-10": {
+          "status": "ABSENT"
+        },
+        "claim-11": {
+          "status": "ABSENT"
+        },
+        "claim-12": {
+          "status": "ABSENT"
+        },
+        "claim-13": {
+          "status": "ABSENT"
+        },
+        "claim-14": {
+          "status": "ABSENT"
+        },
+        "source-01": {
+          "status": "ABSENT"
+        },
+        "source-02": {
+          "status": "ABSENT"
+        },
+        "source-03": {
+          "status": "ABSENT"
+        },
+        "source-04": {
+          "status": "ABSENT"
+        },
+        "source-05": {
+          "status": "ABSENT"
+        },
+        "source-06": {
+          "status": "ABSENT"
+        },
+        "review-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les sept entrées du registre couvrent tous les conseils vérifiables et la promesse du bloc méthode."
+        },
+        "review-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les gestes sont des vérifications à effectuer. Le texte ne revendique aucune observation personnelle."
+        },
+        "review-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les sources des conseils sont les guides et comparatifs liés, dont les sources fabricant restent accessibles."
+        },
+        "review-04": {
+          "status": "CONSERVÉ",
+          "raison": "Conseils confirmés dans les pages citées comme conseils, sans estimation chiffrée."
+        },
+        "review-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le conseil de passage est limité à une empreinte au sol, poignée comprise."
+        },
+        "review-06": {
+          "status": "CONSERVÉ",
+          "raison": "La place nécessaire devant le tiroir reste à déterminer sur la configuration réelle."
+        },
+        "experience-01": {
+          "status": "ABSENT"
+        },
+        "experience-02": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "natural-writing",
+      "status": "OK",
+      "checked": "Relit les transitions entre les sections et conserve les termes recherchés repris par les destinations.",
+      "corrected": "Remplace la phrase d’ouverture centrée sur une servante par une proposition qui renvoie aux guides et comparatifs du site.",
+      "evidence": "index.html et atelier-pages.json",
+      "findings": {
+        "main-rule-01": {
+          "status": "CONSERVÉ",
+          "raison": "La question sur la fermeture du tiroir reste une entrée pratique héritée du texte précédent."
+        },
+        "wording-01": {
+          "status": "ABSENT"
+        },
+        "wording-02": {
+          "status": "ABSENT"
+        },
+        "wording-03": {
+          "status": "ABSENT"
+        },
+        "wording-04": {
+          "status": "ABSENT"
+        },
+        "wording-05": {
+          "status": "ABSENT"
+        },
+        "wording-06": {
+          "status": "ABSENT"
+        },
+        "wording-07": {
+          "status": "ABSENT"
+        },
+        "wording-08": {
+          "status": "ABSENT"
+        },
+        "wording-09": {
+          "status": "ABSENT"
+        },
+        "wording-10": {
+          "status": "ABSENT"
+        },
+        "wording-11": {
+          "status": "ABSENT"
+        },
+        "wording-12": {
+          "status": "ABSENT"
+        },
+        "wording-13": {
+          "status": "ABSENT"
+        },
+        "wording-14": {
+          "status": "ABSENT"
+        },
+        "wording-15": {
+          "status": "ABSENT"
+        },
+        "style-01": {
+          "status": "CONSERVÉ",
+          "raison": "La voiture garée, le coffret profond et la poignée de pince matérialisent les contraintes."
+        },
+        "style-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les CTA disent quelle page s’ouvre."
+        },
+        "style-03": {
+          "status": "CONSERVÉ",
+          "raison": "Le passage est expliqué par le gabarit et le trajet."
+        },
+        "style-04": {
+          "status": "CONSERVÉ",
+          "raison": "Chaque famille donne une vérification concrète avant le lien."
+        },
+        "style-05": {
+          "status": "CONSERVÉ",
+          "raison": "Les phrases conditionnelles alternent avec des consignes directes."
+        },
+        "style-06": {
+          "status": "CONSERVÉ",
+          "raison": "Servante, module et panneau perforé gardent leur sens métier."
+        },
+        "style-07": {
+          "status": "ABSENT"
+        },
+        "seo-01": {
+          "status": "CONSERVÉ",
+          "raison": "Intitulés des six familles visibles."
+        },
+        "seo-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les conseils ont été rapprochés des sources du brief."
+        },
+        "seo-03": {
+          "status": "CONSERVÉ",
+          "raison": "Le H1 change pour représenter le site entier."
+        },
+        "seo-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le passage, le débattement et la fermeture restent des exemples documentés."
+        },
+        "seo-05": {
+          "status": "CONSERVÉ",
+          "raison": "Les liens vers le hub servantes, les deux guides et la méthode restent utilisables."
+        },
+        "review-01": {
+          "status": "ABSENT"
+        },
+        "review-02": {
+          "status": "ABSENT"
+        },
+        "review-03": {
+          "status": "ABSENT"
+        },
+        "review-04": {
+          "status": "CONSERVÉ",
+          "raison": "Lecture des blocs dans l’ordre du rendu, du choix de famille aux contraintes de mesure."
+        },
+        "review-05": {
+          "status": "CONSERVÉ",
+          "raison": "Le passage d’une servante reste un cas pratique à l’intérieur d’une page de navigation."
+        }
+      }
+    },
+    {
+      "name": "humanizer",
+      "status": "OK",
+      "checked": "Relit le texte pour les 39 signaux, notamment la voix, les accroches, les séries et les fins de bloc.",
+      "corrected": "Le scénario de travail autour de la voiture devient une condition suivie d’une vérification précise.",
+      "evidence": "Bloc Servantes, contrôlé après génération",
+      "findings": {
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "ABSENT"
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "CORRIGÉ",
+          "avant": "Pour garder les outils à portée de main pendant que vous tournez autour de la voiture.",
+          "après": "Si vous travaillez des deux côtés de la voiture, une servante vous permet de déplacer vos outils ensemble."
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "ABSENT"
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "ABSENT"
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "pattern-25": {
+          "status": "ABSENT"
+        },
+        "pattern-26": {
+          "status": "ABSENT"
+        },
+        "pattern-27": {
+          "status": "ABSENT"
+        },
+        "pattern-28": {
+          "status": "ABSENT"
+        },
+        "pattern-29": {
+          "status": "CONSERVÉ",
+          "raison": "Les titres de familles reprennent le libellé de l’arborescence et permettent de trouver la bonne rubrique."
+        },
+        "pattern-30": {
+          "status": "ABSENT"
+        },
+        "pattern-31": {
+          "status": "ABSENT"
+        },
+        "pattern-32": {
+          "status": "ABSENT"
+        },
+        "pattern-33": {
+          "status": "CONSERVÉ",
+          "raison": "Les deux questions du bloc de vérifications sont celles auxquelles les guides répondent par une mesure."
+        },
+        "pattern-34": {
+          "status": "ABSENT"
+        },
+        "pattern-35": {
+          "status": "CONSERVÉ",
+          "raison": "Les six items sont les six familles validées. Chacun a une destination et une contrainte distinctes."
+        },
+        "pattern-36": {
+          "status": "ABSENT"
+        },
+        "pattern-37": {
+          "status": "ABSENT"
+        },
+        "pattern-38": {
+          "status": "ABSENT"
+        },
+        "pattern-39": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "general-writing",
+      "status": "OK",
+      "checked": "Relit le H1, le chapô, les ancres et les transitions. Les verbes et conditions correspondent à des gestes du lecteur.",
+      "corrected": "Précise le mouvement des portes et l’objet qui doit pouvoir sortir.",
+      "evidence": "Bloc Armoires, contrôlé après génération",
+      "findings": {
+        "principle-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le texte garde le ton concret des guides de mesure du dépôt."
+        },
+        "principle-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les situations parlent à une personne qui utilise aussi son garage pour garer une voiture."
+        },
+        "principle-03": {
+          "status": "ABSENT"
+        },
+        "principle-04": {
+          "status": "ABSENT"
+        },
+        "principle-05": {
+          "status": "ABSENT"
+        },
+        "principle-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les passages utiles sur le trajet et la fermeture restent présents."
+        },
+        "principle-07": {
+          "status": "ABSENT"
+        },
+        "principle-08": {
+          "status": "CONSERVÉ",
+          "raison": "Mesurez, découpez et repérez nomment les gestes."
+        },
+        "principle-09": {
+          "status": "ABSENT"
+        },
+        "principle-10": {
+          "status": "ABSENT"
+        },
+        "principle-11": {
+          "status": "CONSERVÉ",
+          "raison": "Le coffret le plus profond et la poignée de pince évitent le conseil abstrait."
+        },
+        "principle-12": {
+          "status": "CONSERVÉ",
+          "raison": "Le carton inclut la poignée de la servante."
+        },
+        "principle-13": {
+          "status": "CORRIGÉ",
+          "avant": "vérifiez que vous pourrez ouvrir l’armoire et sortir le plus profond avec la voiture garée.",
+          "après": "repérez jusqu’où les portes doivent s’ouvrir pour sortir votre coffret le plus profond, voiture garée."
+        },
+        "principle-14": {
+          "status": "ABSENT"
+        },
+        "principle-15": {
+          "status": "ABSENT"
+        },
+        "principle-16": {
+          "status": "ABSENT"
+        },
+        "word-rule-01": {
+          "status": "ABSENT"
+        },
+        "word-rule-02": {
+          "status": "ABSENT"
+        },
+        "word-rule-03": {
+          "status": "ABSENT"
+        },
+        "word-rule-04": {
+          "status": "ABSENT"
+        },
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "ABSENT"
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "ABSENT"
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "CONSERVÉ",
+          "raison": "Six entrées sont nécessaires pour couvrir l’arborescence validée, chacune menant à un sujet distinct."
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-01": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-02": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-03": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-04": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-05": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-06": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-07": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-08": {
+          "status": "ABSENT"
+        },
+        "clarity-01": {
+          "status": "ABSENT"
+        },
+        "clarity-02": {
+          "status": "ABSENT"
+        },
+        "clarity-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les consignes nomment explicitement le geste et la surface à mesurer."
+        },
+        "clarity-04": {
+          "status": "ABSENT"
+        },
+        "clarity-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-01": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-02": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-03": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-04": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-06": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-07": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-08": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-09": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-10": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-11": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-12": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-13": {
+          "status": "CONSERVÉ",
+          "raison": "Une seule liste de six entrées sert à naviguer vers les six familles."
+        },
+        "slop-patterns-14": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-15": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-16": {
+          "status": "CONSERVÉ",
+          "raison": "H1, description, H2, H3 et ancres relus sur le HTML généré."
+        },
+        "slop-patterns-17": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-18": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-19": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-20": {
+          "status": "ABSENT"
+        },
+        "final-read-01": {
+          "status": "ABSENT"
+        },
+        "final-read-02": {
+          "status": "ABSENT"
+        },
+        "final-read-03": {
+          "status": "ABSENT"
+        },
+        "final-read-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le rendu entier figure dans index.html. Le rapport résume les changements par passe."
+        },
+        "final-read-05": {
+          "status": "ABSENT"
+        },
+        "final-read-06": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "anti-ai-slop",
+      "status": "OK",
+      "checked": "Relit le site comme une page éditoriale de navigation. Recherche les promesses vagues, les détails décoratifs, le texte dupliqué et les preuves simulées.",
+      "corrected": "Retire la mise en avant de trois références et les libellés de profondeur du premier parcours.",
+      "evidence": "Diff du fragment et HTML rendu",
+      "findings": {
+        "review-rule-01": {
+          "status": "ABSENT"
+        },
+        "review-rule-02": {
+          "status": "CONSERVÉ",
+          "raison": "Les ancres utilisent les noms de familles et décrivent la destination."
+        },
+        "review-rule-03": {
+          "status": "CONSERVÉ",
+          "raison": "Le choix de famille précède le détail sur les servantes."
+        },
+        "review-rule-04": {
+          "status": "CONSERVÉ",
+          "raison": "Les constats sont visibles dans le H1, les six entrées et le lien méthode."
+        },
+        "review-rule-05": {
+          "status": "ABSENT"
+        },
+        "review-rule-06": {
+          "status": "CONSERVÉ",
+          "raison": "Le français, la directive robots et le périmètre de l’accueil sont respectés."
+        },
+        "workflow-check-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le brief définit le lecteur, les routes et le passage en revue humaine."
+        },
+        "workflow-check-02": {
+          "status": "CONSERVÉ",
+          "raison": "Page web de navigation éditoriale, avec micro-conseils par famille."
+        },
+        "workflow-check-03": {
+          "status": "CONSERVÉ",
+          "raison": "Le premier parcours répond au choix de rangement et mène à la section correspondante."
+        },
+        "workflow-check-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le rendu et les liens sont contrôlés, avec une revue visuelle prévue dans la CI."
+        },
+        "workflow-check-05": {
+          "status": "ABSENT"
+        },
+        "workflow-check-06": {
+          "status": "ABSENT"
+        },
+        "workflow-check-07": {
+          "status": "CONSERVÉ",
+          "raison": "Le rapport est fourni avec le brief et la trace."
+        },
+        "signal-01": {
+          "status": "ABSENT"
+        },
+        "signal-02": {
+          "status": "ABSENT"
+        },
+        "signal-03": {
+          "status": "CONSERVÉ",
+          "raison": "La grille reprend six familles réelles avec des textes de longueur variable, suivies de vérifications en prose."
+        },
+        "signal-04": {
+          "status": "ABSENT"
+        },
+        "signal-05": {
+          "status": "ABSENT"
+        },
+        "signal-06": {
+          "status": "ABSENT"
+        },
+        "signal-07": {
+          "status": "ABSENT"
+        },
+        "signal-08": {
+          "status": "ABSENT"
+        },
+        "signal-09": {
+          "status": "ABSENT"
+        },
+        "signal-10": {
+          "status": "ABSENT"
+        },
+        "signal-11": {
+          "status": "ABSENT"
+        },
+        "signal-12": {
+          "status": "ABSENT"
+        },
+        "signal-13": {
+          "status": "ABSENT"
+        },
+        "signal-14": {
+          "status": "ABSENT"
+        },
+        "signal-15": {
+          "status": "ABSENT"
+        },
+        "signal-16": {
+          "status": "ABSENT"
+        },
+        "signal-17": {
+          "status": "ABSENT"
+        },
+        "signal-18": {
+          "status": "ABSENT"
+        },
+        "signal-19": {
+          "status": "ABSENT"
+        },
+        "signal-20": {
+          "status": "ABSENT"
+        },
+        "signal-21": {
+          "status": "ABSENT"
+        },
+        "signal-22": {
+          "status": "ABSENT"
+        },
+        "signal-23": {
+          "status": "ABSENT"
+        },
+        "signal-24": {
+          "status": "ABSENT"
+        },
+        "signal-25": {
+          "status": "ABSENT"
+        },
+        "signal-26": {
+          "status": "ABSENT"
+        },
+        "signal-27": {
+          "status": "ABSENT"
+        },
+        "signal-28": {
+          "status": "ABSENT"
+        },
+        "signal-29": {
+          "status": "ABSENT"
+        },
+        "signal-30": {
+          "status": "ABSENT"
+        },
+        "signal-31": {
+          "status": "ABSENT"
+        },
+        "signal-32": {
+          "status": "ABSENT"
+        },
+        "signal-33": {
+          "status": "ABSENT"
+        },
+        "signal-34": {
+          "status": "ABSENT"
+        },
+        "signal-35": {
+          "status": "ABSENT"
+        },
+        "signal-36": {
+          "status": "ABSENT"
+        },
+        "signal-37": {
+          "status": "ABSENT"
+        },
+        "signal-38": {
+          "status": "ABSENT"
+        },
+        "signal-39": {
+          "status": "ABSENT"
+        },
+        "signal-40": {
+          "status": "ABSENT"
+        },
+        "signal-41": {
+          "status": "ABSENT"
+        },
+        "signal-42": {
+          "status": "ABSENT"
+        },
+        "signal-43": {
+          "status": "ABSENT"
+        },
+        "signal-44": {
+          "status": "ABSENT"
+        },
+        "signal-45": {
+          "status": "ABSENT"
+        },
+        "signal-46": {
+          "status": "ABSENT"
+        },
+        "signal-47": {
+          "status": "ABSENT"
+        },
+        "signal-48": {
+          "status": "ABSENT"
+        },
+        "signal-49": {
+          "status": "ABSENT"
+        },
+        "signal-50": {
+          "status": "ABSENT"
+        },
+        "signal-51": {
+          "status": "ABSENT"
+        },
+        "signal-52": {
+          "status": "ABSENT"
+        },
+        "signal-53": {
+          "status": "ABSENT"
+        },
+        "signal-54": {
+          "status": "CONSERVÉ",
+          "raison": "La mise en forme sépare l’orientation, les conseils et la méthode."
+        },
+        "signal-55": {
+          "status": "ABSENT"
+        },
+        "signal-56": {
+          "status": "CONSERVÉ",
+          "raison": "Le vocabulaire courant laisse subsister les termes de métier nécessaires."
+        },
+        "signal-57": {
+          "status": "ABSENT"
+        },
+        "signal-58": {
+          "status": "ABSENT"
+        },
+        "signal-59": {
+          "status": "ABSENT"
+        },
+        "signal-60": {
+          "status": "ABSENT"
+        },
+        "signal-61": {
+          "status": "ABSENT"
+        },
+        "signal-62": {
+          "status": "ABSENT"
+        },
+        "remediation-01": {
+          "status": "ABSENT"
+        },
+        "remediation-02": {
+          "status": "ABSENT"
+        },
+        "remediation-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les critères changent selon la famille : levage, dégagement, pose repliée ou accès aux coffrets."
+        },
+        "remediation-04": {
+          "status": "ABSENT"
+        },
+        "remediation-05": {
+          "status": "ABSENT"
+        },
+        "remediation-06": {
+          "status": "ABSENT"
+        },
+        "remediation-07": {
+          "status": "ABSENT"
+        },
+        "remediation-08": {
+          "status": "ABSENT"
+        },
+        "remediation-09": {
+          "status": "ABSENT"
+        },
+        "remediation-10": {
+          "status": "ABSENT"
+        },
+        "remediation-11": {
+          "status": "ABSENT"
+        },
+        "remediation-12": {
+          "status": "ABSENT"
+        },
+        "remediation-13": {
+          "status": "ABSENT"
+        },
+        "remediation-14": {
+          "status": "ABSENT"
+        },
+        "remediation-15": {
+          "status": "ABSENT"
+        },
+        "remediation-16": {
+          "status": "ABSENT"
+        },
+        "remediation-17": {
+          "status": "ABSENT"
+        },
+        "remediation-18": {
+          "status": "ABSENT"
+        },
+        "remediation-19": {
+          "status": "ABSENT"
+        },
+        "remediation-20": {
+          "status": "ABSENT"
+        },
+        "remediation-21": {
+          "status": "ABSENT"
+        },
+        "remediation-22": {
+          "status": "ABSENT"
+        },
+        "remediation-23": {
+          "status": "ABSENT"
+        },
+        "remediation-24": {
+          "status": "ABSENT"
+        },
+        "remediation-25": {
+          "status": "ABSENT"
+        },
+        "remediation-26": {
+          "status": "ABSENT"
+        },
+        "remediation-27": {
+          "status": "ABSENT"
+        },
+        "remediation-28": {
+          "status": "ABSENT"
+        },
+        "remediation-29": {
+          "status": "ABSENT"
+        },
+        "remediation-30": {
+          "status": "CONSERVÉ",
+          "raison": "Les libellés reprennent les termes de l’arborescence validée."
+        },
+        "remediation-31": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "internal-linking-audit",
+      "status": "OK",
+      "checked": "Chaque destination correspond à une route générée. Le lien du premier écran pointe vers un identifiant unique.",
+      "corrected": "Cinq liens donnent accès à des comparatifs existants en attendant les hubs.",
+      "evidence": ".content/briefs/accueil.md et index.html"
+    },
+    {
+      "name": "seo-onpage",
+      "status": "OK",
+      "checked": "Title et H1 décrivent le rangement d’atelier et de garage. La description annonce des guides et comparatifs.",
+      "corrected": "Retire le cadrage limité aux servantes du title, du H1 et de la description.",
+      "evidence": "atelier-pages.json et index.html"
+    },
+    {
+      "name": "seo-technical",
+      "status": "OK",
+      "checked": "Contrôle la canonique de la racine, fr-FR, le sitemap vide et noindex,follow.",
+      "corrected": "Conserve les métadonnées techniques de préproduction.",
+      "evidence": "index.html, sitemap.xml, validate_hreflang.py"
+    },
+    {
+      "name": "editorial-qa",
+      "status": "OK",
+      "checked": "Vérifie le périmètre généré, la hiérarchie des titres, les libellés et la cohérence du niveau de preuve.",
+      "corrected": "La revue visuelle sur les viewports du dépôt figure dans GitHub Actions.",
+      "evidence": "scripts/build_atelier.py --check et validate_editorial_reviews.py"
+    },
+    {
+      "name": "PUBLISH_REVIEW",
+      "status": "OK",
+      "checked": "Relit le HTML généré après les passes et confronte les liens au périmètre réel du site.",
+      "corrected": "Soumet à validation humaine en préproduction.",
+      "evidence": "index.html et rapport accueil.md",
+      "result": "PASS — READY_FOR_HUMAN_VALIDATION",
+      "rendered_html": "index.html",
+      "rendered_sha256": "3205766f52c328f95de695693fa07d77f57908cd1eed1b9f9c0e3b696191f5e2"
+    }
+  ]
+}
