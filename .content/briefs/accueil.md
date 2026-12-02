@@ -27,3 +27,21 @@ La page d’accueil présente le premier périmètre du site, les servantes pour
 ## Structure revue après comparaison des sites de référence
 
 L’accueil oriente vers les choix de rangement d’Atelier : place disponible, outils à ranger et coût de la configuration.
+
+## DEEP_REWRITE · accueil de l’arborescence Atelier
+
+Le diagnostic validé portait sur le changement de périmètre. La page existante répondait au choix d’une servante. L’accueil aide désormais une personne qui range son garage ou son atelier à trouver un point d’entrée avant de choisir un produit. Intention déduite du rôle de la route et de l’inventaire des pages. Aucun volume, résultat de recherche ou classement présumé.
+
+Le premier écran annonce les guides et les comparatifs. Les six familles ont chacune un critère tiré d’un cas réel et un lien vers une page déjà générée. Les vérifications de passage et de fermeture conservent la valeur pratique de l’ancienne page. La méthodologie permet de comprendre la limite des cotes documentaires. Les blocs de modèles et de budget passent le relais aux comparatifs spécialisés.
+
+| Conseil ou promesse | Preuve dans le dépôt | Limite |
+| --- | --- | --- |
+| Déplacer une servante et ouvrir ses tiroirs | `.content/pages/servantes-atelier.html` et `.content/pages/mesurer-emplacement-servante.html` | Le gabarit au sol sert au passage en plan. Le guide traite les saillies à différentes hauteurs. |
+| Repérer les levages d’une caisse roulante | `.content/pages/caisses-a-roulettes.html`, section « Repérez l’endroit où la caisse cesse de rouler » | Aucun poids ni effort garanti. |
+| Réserver une place pour l’établi fermé | `.content/pages/pliants.html`, section sur les cotes repliées | Aucune cote produit reprise. |
+| Laisser la place pour décrocher un outil | `.content/pages/panneaux-perfores.html`, section sur le débattement sous étagère | Aucun conseil de fixation ni de charge. |
+| Sortir les coffrets d’une armoire | `.content/pages/metalliques.html`, section sur l’ouverture des portes | Dépend de la profondeur du coffret et de l’emplacement. |
+| Essayer les compartiments et vérifier la fermeture d’un module chargé | `.content/pages/separateurs.html` et `.content/pages/compatibilite-modules-servante.html` | Aucune compatibilité entre références supposée. |
+| Distinguer une cote annoncée du dégagement réel | `.content/pages/methodologie.html` et `.content/pages/compactes.html` | Le lecteur est renvoyé vers la méthode de lecture des mesures. |
+
+Cinq familles pointent vers des comparatifs représentatifs en attendant leurs hubs. Le lien vers les servantes mène au hub existant. Le futur hub Équipements reste hors de ce lot. Directive de préproduction `noindex,follow`.
