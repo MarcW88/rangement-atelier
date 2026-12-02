@@ -250,5 +250,12 @@
       "/methodologie/"
     ],
     "article": "separateurs"
+  },
+  "/coffres-outils/": {
+    "section": "hub",
+    "title": "Coffres et caisses à outils",
+    "summary": "Choisissez un coffre de servante, une caisse empilable ou une caisse à roulettes selon l’endroit où vous prenez vos outils et la façon dont vous les transportez.",
+    "links": [],
+    "article": "coffres-outils"
   }
 }

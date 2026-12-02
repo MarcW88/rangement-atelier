@@ -1,0 +1,19 @@
+{
+  "url": "/coffres-outils/",
+  "sha256": "e440942077f695a03202962039c3d901a9388528825dc1aac3f6bb60b55584b8",
+  "workflow": "content-and-copy",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "Les trois comparatifs répondent à des gestes distincts : ouvrir sur place, ouvrir dans une pile et transporter.",
+    "preuves": "Vérifie les conseils dans les sections plateau, usage et trajet des comparatifs.",
+    "brief_et_plan": "Ordonne les options du poste fixe au chargement en voiture.",
+    "redaction": "Vérifie que chaque bloc contient un critère et une destination distincts.",
+    "fact-check": "Relit les conditions de montage, d’ouverture et de chargement contre les sources du dépôt.",
+    "humanizer": "Examine les accroches, les listes, les formules de conclusion et la voix des consignes.",
+    "general-writing": "Vérifie que les verbes nomment un geste et que les phrases expliquent une conséquence.",
+    "anti-ai-slop": "Relit la page pour écarter les promesses vagues, les détails décoratifs et les preuves simulées.",
+    "maillage": "Vérifie les trois comparatifs et le hub Servantes dans le HTML généré.",
+    "seo-et-qa": "Vérifie le rendu, la hiérarchie des titres, les liens et les correspondances avec le brief.",
+    "revue-finale": "Relit le HTML généré et les destinations après les passes."
+  }
+}
