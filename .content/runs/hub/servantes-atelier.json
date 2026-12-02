@@ -1,0 +1,1015 @@
+{
+  "workflow": "content-and-copy",
+  "version": "v1.7.1",
+  "url": "/servantes-atelier/",
+  "type": "HUB",
+  "mode": "LIGHT_UPDATE",
+  "context": {
+    "existing": true
+  },
+  "steps": [
+    {
+      "name": "intention",
+      "status": "OK",
+      "checked": "La V2 validée répond déjà aux contraintes du garage et du tiroir. Deux destinations intégrées depuis manquent au hub.",
+      "corrected": "Décision LIGHT_UPDATE. Actualise les points d’entrée au moment du choix.",
+      "evidence": ".content/briefs/servantes-atelier.md"
+    },
+    {
+      "name": "preuves",
+      "status": "OK",
+      "checked": "Vérifie le périmètre des trois comparatifs et les calculs fictifs du hub.",
+      "corrected": "L’achat du meuble vide, l’arbitrage du coût et la composition des lots ont chacun leur destination.",
+      "evidence": ".content/briefs/servantes-atelier.md"
+    },
+    {
+      "name": "brief",
+      "status": "OK",
+      "checked": "Préserve les gestes de mesure, le relevé et le scénario final.",
+      "corrected": "Revoit deux paragraphes pour relier chaque décision à sa page.",
+      "evidence": ".content/briefs/servantes-atelier.md"
+    },
+    {
+      "name": "content-and-copy",
+      "status": "OK",
+      "checked": "Vérifie la progression entre les outils à transférer et les achats à prévoir.",
+      "corrected": "Ajoute les liens des pages vides et équipées. Précise la fonction du comparatif transversal.",
+      "evidence": ".content/pages/servantes-atelier.html"
+    },
+    {
+      "name": "fact-check",
+      "status": "OK",
+      "checked": "Lit les comparatifs vides, équipées et vides-ou-équipées et vérifie les calculs 240 + 90, 295 + 55 et leur écart.",
+      "corrected": "Les libellés s’en tiennent aux critères traités par les destinations.",
+      "evidence": ".content/briefs/servantes-atelier.md",
+      "findings": {
+        "claim-01": {
+          "status": "ABSENT"
+        },
+        "claim-02": {
+          "status": "ABSENT"
+        },
+        "claim-03": {
+          "status": "ABSENT"
+        },
+        "claim-04": {
+          "status": "ABSENT"
+        },
+        "claim-05": {
+          "status": "ABSENT"
+        },
+        "claim-06": {
+          "status": "ABSENT"
+        },
+        "claim-07": {
+          "status": "ABSENT"
+        },
+        "claim-08": {
+          "status": "ABSENT"
+        },
+        "claim-09": {
+          "status": "ABSENT"
+        },
+        "claim-10": {
+          "status": "ABSENT"
+        },
+        "claim-11": {
+          "status": "ABSENT"
+        },
+        "claim-12": {
+          "status": "ABSENT"
+        },
+        "claim-13": {
+          "status": "CONSERVÉ",
+          "raison": "Le coût varie avec les achats manquants et les frais de livraison supposés égaux."
+        },
+        "claim-14": {
+          "status": "CONSERVÉ",
+          "raison": "Les montants sont explicitement fictifs."
+        },
+        "source-01": {
+          "status": "ABSENT"
+        },
+        "source-02": {
+          "status": "ABSENT"
+        },
+        "source-03": {
+          "status": "ABSENT"
+        },
+        "source-04": {
+          "status": "ABSENT"
+        },
+        "source-05": {
+          "status": "ABSENT"
+        },
+        "source-06": {
+          "status": "ABSENT"
+        },
+        "review-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les faits examinés sont les contenus des trois destinations et les montants illustratifs."
+        },
+        "review-02": {
+          "status": "CONSERVÉ",
+          "raison": "Le cas budgétaire est signalé comme fictif et le cas final comme scénario."
+        },
+        "review-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les pages filles documentent les critères associés aux ancres."
+        },
+        "review-04": {
+          "status": "CONSERVÉ",
+          "raison": "Les trois chemins et les sommes sont confirmés."
+        },
+        "review-05": {
+          "status": "ABSENT"
+        },
+        "review-06": {
+          "status": "CONSERVÉ",
+          "raison": "La grille conserve la mention à vérifier pour une cote manquante."
+        },
+        "experience-01": {
+          "status": "ABSENT"
+        },
+        "experience-02": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "natural-writing",
+      "status": "OK",
+      "checked": "Relit les paragraphes modifiés avec leur contexte d’origine.",
+      "corrected": "Le premier lien s’appuie sur la possibilité de transférer plateaux et coffrets.",
+      "evidence": ".content/pages/servantes-atelier.html",
+      "findings": {
+        "main-rule-01": {
+          "status": "CONSERVÉ",
+          "raison": "La portée reste celle de la mise à jour des destinations."
+        },
+        "wording-01": {
+          "status": "ABSENT"
+        },
+        "wording-02": {
+          "status": "ABSENT"
+        },
+        "wording-03": {
+          "status": "ABSENT"
+        },
+        "wording-04": {
+          "status": "ABSENT"
+        },
+        "wording-05": {
+          "status": "ABSENT"
+        },
+        "wording-06": {
+          "status": "ABSENT"
+        },
+        "wording-07": {
+          "status": "ABSENT"
+        },
+        "wording-08": {
+          "status": "ABSENT"
+        },
+        "wording-09": {
+          "status": "ABSENT"
+        },
+        "wording-10": {
+          "status": "ABSENT"
+        },
+        "wording-11": {
+          "status": "ABSENT"
+        },
+        "wording-12": {
+          "status": "ABSENT"
+        },
+        "wording-13": {
+          "status": "ABSENT"
+        },
+        "wording-14": {
+          "status": "ABSENT"
+        },
+        "wording-15": {
+          "status": "ABSENT"
+        },
+        "style-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le texte garde les plateaux, coffrets et outils comme objets concrets."
+        },
+        "style-02": {
+          "status": "ABSENT"
+        },
+        "style-03": {
+          "status": "ABSENT"
+        },
+        "style-04": {
+          "status": "ABSENT"
+        },
+        "style-05": {
+          "status": "ABSENT"
+        },
+        "style-06": {
+          "status": "ABSENT"
+        },
+        "style-07": {
+          "status": "ABSENT"
+        },
+        "seo-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les libellés vides et équipées correspondent à deux comparatifs distincts."
+        },
+        "seo-02": {
+          "status": "ABSENT"
+        },
+        "seo-03": {
+          "status": "ABSENT"
+        },
+        "seo-04": {
+          "status": "CONSERVÉ",
+          "raison": "Les ajouts sont des liens et des descriptions vérifiées de leurs destinations."
+        },
+        "seo-05": {
+          "status": "ABSENT"
+        },
+        "review-01": {
+          "status": "ABSENT"
+        },
+        "review-02": {
+          "status": "ABSENT"
+        },
+        "review-03": {
+          "status": "ABSENT"
+        },
+        "review-04": {
+          "status": "ABSENT"
+        },
+        "review-05": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "humanizer",
+      "status": "OK",
+      "checked": "Vérifie les 39 signaux sur la copie révisée et les transitions voisines.",
+      "corrected": "Le coût des deux configurations devient une action explicite.",
+      "evidence": ".content/pages/servantes-atelier.html",
+      "findings": {
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "ABSENT"
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "ABSENT"
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "ABSENT"
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "pattern-25": {
+          "status": "ABSENT"
+        },
+        "pattern-26": {
+          "status": "ABSENT"
+        },
+        "pattern-27": {
+          "status": "ABSENT"
+        },
+        "pattern-28": {
+          "status": "ABSENT"
+        },
+        "pattern-29": {
+          "status": "CONSERVÉ",
+          "raison": "Les questions en H2 renvoient à une cote, une composition ou une décision de budget."
+        },
+        "pattern-30": {
+          "status": "ABSENT"
+        },
+        "pattern-31": {
+          "status": "ABSENT"
+        },
+        "pattern-32": {
+          "status": "ABSENT"
+        },
+        "pattern-33": {
+          "status": "CONSERVÉ",
+          "raison": "Les questions posées sont suivies d’un geste précis."
+        },
+        "pattern-34": {
+          "status": "ABSENT"
+        },
+        "pattern-35": {
+          "status": "CONSERVÉ",
+          "raison": "Les cinq entrées du relevé sont des valeurs à comparer pour chaque offre."
+        },
+        "pattern-36": {
+          "status": "ABSENT"
+        },
+        "pattern-37": {
+          "status": "ABSENT"
+        },
+        "pattern-38": {
+          "status": "ABSENT"
+        },
+        "pattern-39": {
+          "status": "CONSERVÉ",
+          "raison": "Le dernier paragraphe indique quoi reproduire au sol si le dégagement est inconnu."
+        }
+      }
+    },
+    {
+      "name": "general-writing",
+      "status": "OK",
+      "checked": "Vérifie le sens des ancres et les verbes qui annoncent l’action.",
+      "corrected": "Le lecteur peut ouvrir le comparatif du meuble seul depuis le paragraphe sur ses outils.",
+      "evidence": ".content/pages/servantes-atelier.html",
+      "findings": {
+        "principle-01": {
+          "status": "ABSENT"
+        },
+        "principle-02": {
+          "status": "ABSENT"
+        },
+        "principle-03": {
+          "status": "CONSERVÉ",
+          "raison": "Deux passages changent. Le relevé validé reste en place."
+        },
+        "principle-04": {
+          "status": "ABSENT"
+        },
+        "principle-05": {
+          "status": "ABSENT"
+        },
+        "principle-06": {
+          "status": "ABSENT"
+        },
+        "principle-07": {
+          "status": "ABSENT"
+        },
+        "principle-08": {
+          "status": "ABSENT"
+        },
+        "principle-09": {
+          "status": "ABSENT"
+        },
+        "principle-10": {
+          "status": "ABSENT"
+        },
+        "principle-11": {
+          "status": "ABSENT"
+        },
+        "principle-12": {
+          "status": "CONSERVÉ",
+          "raison": "Conserve le coffret fermé, l’outil à retirer et les mesures de passage."
+        },
+        "principle-13": {
+          "status": "CORRIGÉ",
+          "avant": "Utilisez le comparatif des servantes vides et équipées pour refaire le calcul avec vos outils et votre budget.",
+          "après": "comparez le coût des deux configurations"
+        },
+        "principle-14": {
+          "status": "ABSENT"
+        },
+        "principle-15": {
+          "status": "ABSENT"
+        },
+        "principle-16": {
+          "status": "ABSENT"
+        },
+        "word-rule-01": {
+          "status": "ABSENT"
+        },
+        "word-rule-02": {
+          "status": "ABSENT"
+        },
+        "word-rule-03": {
+          "status": "ABSENT"
+        },
+        "word-rule-04": {
+          "status": "ABSENT"
+        },
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "ABSENT"
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "ABSENT"
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "ABSENT"
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-01": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-02": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-03": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-04": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-05": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-06": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-07": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-08": {
+          "status": "ABSENT"
+        },
+        "clarity-01": {
+          "status": "ABSENT"
+        },
+        "clarity-02": {
+          "status": "ABSENT"
+        },
+        "clarity-03": {
+          "status": "ABSENT"
+        },
+        "clarity-04": {
+          "status": "ABSENT"
+        },
+        "clarity-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-01": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-02": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-03": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-04": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-06": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-07": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-08": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-09": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-10": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-11": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-12": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-13": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-14": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-15": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-16": {
+          "status": "CONSERVÉ",
+          "raison": "Les titres et ancres ont été relus sur le rendu."
+        },
+        "slop-patterns-17": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-18": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-19": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-20": {
+          "status": "ABSENT"
+        },
+        "final-read-01": {
+          "status": "ABSENT"
+        },
+        "final-read-02": {
+          "status": "ABSENT"
+        },
+        "final-read-03": {
+          "status": "ABSENT"
+        },
+        "final-read-04": {
+          "status": "ABSENT"
+        },
+        "final-read-05": {
+          "status": "ABSENT"
+        },
+        "final-read-06": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "anti-ai-slop",
+      "status": "OK",
+      "checked": "Recherche les frappes publicitaires, la répétition des intentions et les preuves simulées.",
+      "corrected": "Les trois liens correspondent à trois décisions d’achat séparées.",
+      "evidence": ".content/pages/servantes-atelier.html",
+      "findings": {
+        "review-rule-01": {
+          "status": "ABSENT"
+        },
+        "review-rule-02": {
+          "status": "CONSERVÉ",
+          "raison": "La grille associe chaque valeur à une conséquence de choix."
+        },
+        "review-rule-03": {
+          "status": "ABSENT"
+        },
+        "review-rule-04": {
+          "status": "CONSERVÉ",
+          "raison": "Le relevé, les paragraphes sur la récupération des outils et les ancres montrent les critères précis."
+        },
+        "review-rule-05": {
+          "status": "ABSENT"
+        },
+        "review-rule-06": {
+          "status": "ABSENT"
+        },
+        "workflow-check-01": {
+          "status": "CONSERVÉ",
+          "raison": "Le brief définit la portée de mise à jour."
+        },
+        "workflow-check-02": {
+          "status": "ABSENT"
+        },
+        "workflow-check-03": {
+          "status": "ABSENT"
+        },
+        "workflow-check-04": {
+          "status": "ABSENT"
+        },
+        "workflow-check-05": {
+          "status": "ABSENT"
+        },
+        "workflow-check-06": {
+          "status": "ABSENT"
+        },
+        "workflow-check-07": {
+          "status": "CONSERVÉ",
+          "raison": "Le rapport accompagne le brief et la trace."
+        },
+        "signal-01": {
+          "status": "ABSENT"
+        },
+        "signal-02": {
+          "status": "ABSENT"
+        },
+        "signal-03": {
+          "status": "ABSENT"
+        },
+        "signal-04": {
+          "status": "ABSENT"
+        },
+        "signal-05": {
+          "status": "ABSENT"
+        },
+        "signal-06": {
+          "status": "ABSENT"
+        },
+        "signal-07": {
+          "status": "ABSENT"
+        },
+        "signal-08": {
+          "status": "ABSENT"
+        },
+        "signal-09": {
+          "status": "ABSENT"
+        },
+        "signal-10": {
+          "status": "ABSENT"
+        },
+        "signal-11": {
+          "status": "ABSENT"
+        },
+        "signal-12": {
+          "status": "ABSENT"
+        },
+        "signal-13": {
+          "status": "ABSENT"
+        },
+        "signal-14": {
+          "status": "ABSENT"
+        },
+        "signal-15": {
+          "status": "ABSENT"
+        },
+        "signal-16": {
+          "status": "ABSENT"
+        },
+        "signal-17": {
+          "status": "ABSENT"
+        },
+        "signal-18": {
+          "status": "ABSENT"
+        },
+        "signal-19": {
+          "status": "ABSENT"
+        },
+        "signal-20": {
+          "status": "ABSENT"
+        },
+        "signal-21": {
+          "status": "ABSENT"
+        },
+        "signal-22": {
+          "status": "ABSENT"
+        },
+        "signal-23": {
+          "status": "ABSENT"
+        },
+        "signal-24": {
+          "status": "ABSENT"
+        },
+        "signal-25": {
+          "status": "ABSENT"
+        },
+        "signal-26": {
+          "status": "ABSENT"
+        },
+        "signal-27": {
+          "status": "ABSENT"
+        },
+        "signal-28": {
+          "status": "ABSENT"
+        },
+        "signal-29": {
+          "status": "ABSENT"
+        },
+        "signal-30": {
+          "status": "ABSENT"
+        },
+        "signal-31": {
+          "status": "ABSENT"
+        },
+        "signal-32": {
+          "status": "ABSENT"
+        },
+        "signal-33": {
+          "status": "ABSENT"
+        },
+        "signal-34": {
+          "status": "ABSENT"
+        },
+        "signal-35": {
+          "status": "ABSENT"
+        },
+        "signal-36": {
+          "status": "ABSENT"
+        },
+        "signal-37": {
+          "status": "ABSENT"
+        },
+        "signal-38": {
+          "status": "ABSENT"
+        },
+        "signal-39": {
+          "status": "ABSENT"
+        },
+        "signal-40": {
+          "status": "ABSENT"
+        },
+        "signal-41": {
+          "status": "ABSENT"
+        },
+        "signal-42": {
+          "status": "ABSENT"
+        },
+        "signal-43": {
+          "status": "ABSENT"
+        },
+        "signal-44": {
+          "status": "ABSENT"
+        },
+        "signal-45": {
+          "status": "ABSENT"
+        },
+        "signal-46": {
+          "status": "ABSENT"
+        },
+        "signal-47": {
+          "status": "ABSENT"
+        },
+        "signal-48": {
+          "status": "ABSENT"
+        },
+        "signal-49": {
+          "status": "ABSENT"
+        },
+        "signal-50": {
+          "status": "ABSENT"
+        },
+        "signal-51": {
+          "status": "ABSENT"
+        },
+        "signal-52": {
+          "status": "ABSENT"
+        },
+        "signal-53": {
+          "status": "ABSENT"
+        },
+        "signal-54": {
+          "status": "ABSENT"
+        },
+        "signal-55": {
+          "status": "ABSENT"
+        },
+        "signal-56": {
+          "status": "ABSENT"
+        },
+        "signal-57": {
+          "status": "ABSENT"
+        },
+        "signal-58": {
+          "status": "ABSENT"
+        },
+        "signal-59": {
+          "status": "ABSENT"
+        },
+        "signal-60": {
+          "status": "ABSENT"
+        },
+        "signal-61": {
+          "status": "ABSENT"
+        },
+        "signal-62": {
+          "status": "ABSENT"
+        },
+        "remediation-01": {
+          "status": "ABSENT"
+        },
+        "remediation-02": {
+          "status": "ABSENT"
+        },
+        "remediation-03": {
+          "status": "CONSERVÉ",
+          "raison": "L’arbitrage du coût distingue les achats manquants du choix parmi les lots."
+        },
+        "remediation-04": {
+          "status": "ABSENT"
+        },
+        "remediation-05": {
+          "status": "ABSENT"
+        },
+        "remediation-06": {
+          "status": "ABSENT"
+        },
+        "remediation-07": {
+          "status": "ABSENT"
+        },
+        "remediation-08": {
+          "status": "ABSENT"
+        },
+        "remediation-09": {
+          "status": "ABSENT"
+        },
+        "remediation-10": {
+          "status": "ABSENT"
+        },
+        "remediation-11": {
+          "status": "ABSENT"
+        },
+        "remediation-12": {
+          "status": "ABSENT"
+        },
+        "remediation-13": {
+          "status": "ABSENT"
+        },
+        "remediation-14": {
+          "status": "ABSENT"
+        },
+        "remediation-15": {
+          "status": "ABSENT"
+        },
+        "remediation-16": {
+          "status": "ABSENT"
+        },
+        "remediation-17": {
+          "status": "ABSENT"
+        },
+        "remediation-18": {
+          "status": "ABSENT"
+        },
+        "remediation-19": {
+          "status": "ABSENT"
+        },
+        "remediation-20": {
+          "status": "ABSENT"
+        },
+        "remediation-21": {
+          "status": "ABSENT"
+        },
+        "remediation-22": {
+          "status": "ABSENT"
+        },
+        "remediation-23": {
+          "status": "ABSENT"
+        },
+        "remediation-24": {
+          "status": "ABSENT"
+        },
+        "remediation-25": {
+          "status": "ABSENT"
+        },
+        "remediation-26": {
+          "status": "ABSENT"
+        },
+        "remediation-27": {
+          "status": "ABSENT"
+        },
+        "remediation-28": {
+          "status": "ABSENT"
+        },
+        "remediation-29": {
+          "status": "ABSENT"
+        },
+        "remediation-30": {
+          "status": "ABSENT"
+        },
+        "remediation-31": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "internal-linking-audit",
+      "status": "OK",
+      "checked": "Vérifie tous les liens du hub sur les HTML générés.",
+      "corrected": "Ajoute deux accès directs et précise l’ancre du comparatif transversal.",
+      "evidence": "servantes-atelier/index.html"
+    },
+    {
+      "name": "seo-onpage",
+      "status": "OK",
+      "checked": "Relit H1, title, description, ancres et titres.",
+      "corrected": "Préserve le cadrage du hub et précise les choix annoncés par les liens.",
+      "evidence": "servantes-atelier/index.html"
+    },
+    {
+      "name": "seo-technical",
+      "status": "OK",
+      "checked": "Vérifie canonique, hreflang, sitemap de préproduction et directive robots.",
+      "corrected": "Conserve noindex,follow.",
+      "evidence": "servantes-atelier/index.html"
+    },
+    {
+      "name": "editorial-qa",
+      "status": "OK",
+      "checked": "Vérifie le rendu de la route, les liens, l’ordre des titres et le calcul fictif.",
+      "corrected": "La revue visuelle desktop et mobile passe par la CI.",
+      "evidence": "servantes-atelier/index.html"
+    },
+    {
+      "name": "PUBLISH_REVIEW",
+      "status": "OK",
+      "checked": "Relit le HTML généré, les mesures et les destinations à la lumière du brief.",
+      "corrected": "Soumet à validation humaine en préproduction.",
+      "evidence": "servantes-atelier/index.html",
+      "result": "PASS — READY_FOR_HUMAN_VALIDATION",
+      "rendered_html": "servantes-atelier/index.html",
+      "rendered_sha256": "d9ba76f18fdf8eb93fd3c63f18539fffb6fb29cde1b2ac4cbfb10326789ce792"
+    }
+  ]
+}

@@ -3,7 +3,8 @@
     "atelier-pages.json",
     "scripts/build_atelier.py",
     ".content/pages/accueil.html",
-    ".content/pages/equipements.html"
+    ".content/pages/equipements.html",
+    ".content/pages/servantes-atelier.html"
   ],
   "guide": {
     "active": true,
