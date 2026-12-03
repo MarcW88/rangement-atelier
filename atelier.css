@@ -142,8 +142,6 @@ ul { padding-inline-start: 1.25rem; }
 
 .home-page { padding-block: clamp(2.5rem, 6vw, 4.75rem); }
 
-.home-page > h1 { max-width: 21ch; }
-
 .home-hero-actions,
 .home-method-links {
   display: flex;
@@ -211,4 +209,178 @@ ul { padding-inline-start: 1.25rem; }
 .home-method-links {
   list-style: none;
   padding: 0;
+}
+
+.site-header {
+  gap: 0.8rem 2rem;
+  padding-block: 0.9rem;
+}
+
+.site-header .wordmark {
+  font-family: Georgia, serif;
+  font-size: 1.45rem;
+  letter-spacing: -0.025em;
+  text-decoration: none;
+}
+
+.site-header nav { gap: 0.4rem 1.25rem; }
+
+.equipment-menu { position: relative; }
+
+.equipment-menu summary {
+  color: #24503b;
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.equipment-menu ul,
+.hub-directory ul,
+.breadcrumbs ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.equipment-menu ul {
+  position: absolute;
+  z-index: 1;
+  inset: calc(100% + 0.6rem) auto auto 0;
+  min-width: 15rem;
+  padding: 0.5rem;
+  border: 1px solid #aeb5a7;
+  background: #fffdf7;
+  box-shadow: 0 0.45rem 1.35rem #22282119;
+}
+
+.equipment-menu li:first-child { border-bottom: 1px solid #cccbbf; }
+
+.equipment-menu li a {
+  display: block;
+  padding: 0.35rem 0.65rem;
+}
+
+.equipment-menu li a:hover { background: #eceee2; }
+
+.breadcrumbs {
+  padding-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.5rem;
+}
+
+.breadcrumbs li + li::before {
+  content: "/";
+  margin-inline-end: 0.5rem;
+  color: #5f655f;
+}
+
+.page-hero {
+  margin-bottom: clamp(1.5rem, 4vw, 3rem);
+  padding-block: clamp(1.3rem, 4vw, 2.4rem);
+  border-block: 1px solid #cccbbf;
+}
+
+.page-hero h1 {
+  max-width: 26ch;
+  font-family: Georgia, serif;
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  font-weight: 600;
+}
+
+.page-hero .intro { margin: 0.9rem 0 0; }
+
+.home-page .page-hero {
+  background: #e7ece0;
+  border: 0;
+  border-inline-start: 0.35rem solid #52675a;
+  padding: clamp(1.6rem, 5vw, 3.5rem);
+}
+
+.home-page .page-hero h1 {
+  font-size: clamp(2.6rem, 6vw, 4.8rem);
+  max-width: 17ch;
+}
+
+.home-page .home-hero-actions { margin-top: 1.5rem; }
+
+.home-page .home-section-tint {
+  background: transparent;
+  padding-inline: 0;
+  border-top: 1px solid #cccbbf;
+}
+
+.home-page .home-paths li {
+  background: #fffdf7;
+  border: 1px solid #cccbbf;
+  border-top: 3px solid #52675a;
+  padding: 1.15rem;
+}
+
+.hub-directory { display: block; }
+
+.hub-directory ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 0.9rem;
+}
+
+.hub-directory li {
+  background: #fffdf7;
+  border: 1px solid #cccbbf;
+  border-top: 3px solid #52675a;
+  padding: 1rem;
+}
+
+.hub-directory a { font-weight: 750; }
+
+.hub-directory p { margin: 0.45rem 0 0; }
+
+.hub-directory + article { margin-top: 2.5rem; }
+
+.comparison-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+}
+
+.comparison-layout:has(.comparison-toc) {
+  grid-template-columns: minmax(10rem, 15rem) minmax(0, 1fr);
+  gap: clamp(1.4rem, 4vw, 3rem);
+}
+
+.comparison-layout .content-main { min-width: 0; }
+
+.comparison-layout .content-main > :first-child,
+.comparison-layout .content-main > :first-child > h2:first-child { margin-top: 0; }
+
+.comparison-toc {
+  display: block;
+  position: sticky;
+  top: 1rem;
+  background: #eceee2;
+  border-top: 3px solid #52675a;
+  padding: 0.85rem 1rem;
+}
+
+.comparison-toc p { margin: 0; font-weight: 750; }
+
+.comparison-toc ol { margin: 0.45rem 0 0; padding-inline-start: 1.3rem; }
+
+.comparison-toc li + li { margin-top: 0.4rem; }
+
+@media (max-width: 48rem) {
+  .comparison-layout:has(.comparison-toc) { grid-template-columns: minmax(0, 1fr); }
+  .comparison-toc { position: static; }
+}
+
+@media (max-width: 35rem) {
+  .site-header { align-items: flex-start; flex-direction: column; }
+  .site-header nav { align-items: flex-start; }
+  .equipment-menu[open] { flex-basis: 100%; }
+  .equipment-menu ul { position: static; min-width: 0; margin-top: 0.4rem; box-shadow: none; }
 }

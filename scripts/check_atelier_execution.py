@@ -5,7 +5,11 @@ import sys
 from pathlib import Path
 
 
-NAVIGATION = re.compile(r'<nav aria-label="Navigation principale">.*?</nav>', re.DOTALL)
+NAVIGATION = re.compile(
+    r'<nav (?:aria-label="Navigation principale"|class="(?:breadcrumbs|hub-directory|comparison-toc)"'
+    r' aria-label="[^"]+")>.*?</nav>',
+    re.DOTALL,
+)
 ROBOTS = re.compile(r'<meta name="robots" content="(?:noindex|index),follow">')
 
 
