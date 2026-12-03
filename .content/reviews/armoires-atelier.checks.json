@@ -1,0 +1,19 @@
+{
+  "url": "/armoires-atelier/",
+  "sha256": "557acf421cd742ee8a16477d4b30a23eb8dafeab36008c253f13213119929552",
+  "workflow": "content-and-copy",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "Choisir entre une armoire sur pied et une armoire murale selon le geste pour reprendre un coffret.",
+    "preuves": "Le comparatif des armoires métalliques documente le passage du coffret entre les vantaux. Celui des armoires murales documente le débattement des portes devant la lampe et l’étau.",
+    "brief_et_plan": "Choisir entre une armoire sur pied et une armoire murale selon le geste pour reprendre un coffret.",
+    "redaction": "Relit les critères de choix avant les ancres.",
+    "fact-check": "Le comparatif des armoires métalliques documente le passage du coffret entre les vantaux. Celui des armoires murales documente le débattement des portes devant la lampe et l’étau.",
+    "humanizer": "Relit les titres, les transitions et les fins des blocs.",
+    "general-writing": "Vérifie les objets, les verbes et la relation entre mesure et décision.",
+    "anti-ai-slop": "Relit les promesses, l’ordre du parcours et l’utilité des ancres.",
+    "maillage": "Le premier lien traite l’accès aux tablettes. Le second traite la pose d’une armoire murale.",
+    "seo-et-qa": "Vérifie le rendu, les liens et les conditions documentées.",
+    "revue-finale": "Relit le HTML et les destinations après génération."
+  }
+}

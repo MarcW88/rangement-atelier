@@ -1,15 +1,20 @@
-"""Render and check the approved preproduction routes without external services."""
+"""Render and check the Atelier routes without external services."""
 
 import argparse
 import json
 from html import escape
 from pathlib import Path
-from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://rangement-atelier.fr"
 NAVIGATION = {
-    "/servantes-atelier/": "Servantes d’atelier",
+    "/equipements/": "Équipements",
+    "/servantes-atelier/": "Servantes",
+    "/coffres-outils/": "Coffres et caisses",
+    "/etablis-atelier/": "Établis",
+    "/rangement-mural/": "Rangement mural",
+    "/armoires-atelier/": "Armoires",
+    "/organisation-tiroirs/": "Organisation des tiroirs",
     "/guides/": "Guides",
     "/methodologie/": "Méthodologie",
 }
@@ -21,11 +26,28 @@ def link(route, label, current):
     return f'<a href="{escape(route, quote=True)}"{active}>{escape(label)}</a>'
 
 
-def render(route, page, pages):
+def indexable_routes():
+    return set(json.loads((ROOT / "indexable-routes.json").read_text(encoding="utf-8")))
+
+
+def robots_for(route, approved):
+    return "index,follow" if route in approved else "noindex,follow"
+
+
+def render_sitemap(approved):
+    urls = "\n".join(f"  <url><loc>{escape(ORIGIN + route)}</loc></url>" for route in sorted(approved))
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{urls}
+</urlset>
+"""
+
+
+def render(route, page, pages, approved):
     title = escape(page["title"])
     description = escape(page["summary"], quote=True)
     canonical = escape(f"{ORIGIN}{route}", quote=True)
-    nav = "\n      ".join(link(url, label, route) for url, label in NAVIGATION.items())
+    nav = "\n      ".join(link(url, label, route) for url, label in NAVIGATION.items() if url in pages)
     related = ""
     if page["links"]:
         links = "\n        ".join(
@@ -53,7 +75,7 @@ def render(route, page, pages):
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{description}">
-  <meta name="robots" content="noindex,follow">
+  <meta name="robots" content="{robots_for(route, approved)}">
   <link rel="canonical" href="{canonical}">
   <link rel="alternate" hreflang="fr-FR" href="{canonical}">
   <link rel="stylesheet" href="/atelier.css">
@@ -106,15 +128,23 @@ def main():
         print("\n".join(selected))
         return
 
-    if args.check and args.section is None:
-        sitemap = ElementTree.parse(ROOT / "sitemap.xml").getroot()
-        if sitemap.tag != "{http://www.sitemaps.org/schemas/sitemap/0.9}urlset" or len(sitemap):
-            parser.exit(1, "The preproduction sitemap must be a valid, empty urlset.\n")
+    approved = indexable_routes()
+    if unknown := approved - pages.keys():
+        parser.error(f"Unknown indexable routes: {sorted(unknown)}")
+
+    if args.section is None:
+        sitemap = ROOT / "sitemap.xml"
+        expected = render_sitemap(approved)
+        if args.check:
+            if not sitemap.is_file() or sitemap.read_text(encoding="utf-8") != expected:
+                parser.exit(1, "Sitemap out of date. Run python scripts/build_atelier.py.\n")
+        else:
+            sitemap.write_text(expected, encoding="utf-8")
 
     stale = []
     for route, page in selected.items():
         filename = ROOT / route.strip("/") / "index.html"
-        expected = render(route, page, pages)
+        expected = render(route, page, pages, approved)
         if args.check:
             if not filename.is_file() or filename.read_text(encoding="utf-8") != expected:
                 stale.append(route)
