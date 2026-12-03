@@ -257,5 +257,12 @@
     "summary": "Choisissez un coffre de servante, une caisse empilable ou une caisse à roulettes selon l’endroit où vous prenez vos outils et la façon dont vous les transportez.",
     "links": [],
     "article": "coffres-outils"
+  },
+  "/etablis-atelier/": {
+    "section": "hub",
+    "title": "Établis d’atelier",
+    "summary": "Choisissez un établi pliant ou avec rangement selon la place à libérer, les pièces à travailler et les outils à garder près du plateau.",
+    "links": [],
+    "article": "etablis-atelier"
   }
 }
