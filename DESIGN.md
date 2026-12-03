@@ -109,3 +109,9 @@ Une page est visuellement validée si :
 5. les composants sont cohérents sans rendre toutes les sections identiques ;
 6. le contraste, le focus clavier et la structure sémantique sont corrects ;
 7. aucun pattern anti-design IA important n’est présent.
+
+## Gabarit de référence
+
+Les composants d’en-tête, de navigation, de hero, de largeur de page et de sommaire reprennent le HTML et le CSS d’Aspirateurs chantier au commit `a803990`. La palette, la photo d’accueil générée pour Atelier et les choix d’équipement sont propres au site.
+
+Pour vérifier une modification de gabarit, capturer au minimum l’accueil, un hub et un comparatif sur desktop et mobile avec `run-visual-review.mjs`. Examiner la lisibilité du premier écran, l’ouverture du menu, le placement du sommaire et le débordement des tableaux.
