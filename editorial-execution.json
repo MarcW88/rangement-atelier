@@ -7,7 +7,10 @@
     ".content/pages/servantes-atelier.html",
     ".content/pages/coffres-outils.html",
     ".content/pages/etablis-atelier.html",
-    ".content/pages/rangement-mural.html"
+    ".content/pages/rangement-mural.html",
+    ".content/pages/armoires-atelier.html",
+    ".content/pages/organisation-tiroirs.html",
+    "indexable-routes.json"
   ],
   "guide": {
     "active": true,

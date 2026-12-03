@@ -17,7 +17,27 @@ jobs:
       version: v1.7.1
 
   check-execution:
-    uses: MarcW88/site-agents/.github/workflows/check-execution.yml@v1.7.1
-    with:
-      version: v1.7.1
-      all_validators: ${{ github.event_name != 'pull_request' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          repository: MarcW88/site-agents
+          ref: refs/tags/v1.7.1
+          path: .site-agents-checker
+          persist-credentials: false
+      - name: Verify the generated menu, publication directives and sitemap
+        run: python3 scripts/build_atelier.py --check
+      - name: Validate editorial changes and section validators
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [[ -n "$BASE_SHA" ]]; then
+            selection=(--base "$BASE_SHA")
+          else
+            selection=(--all-validators)
+          fi
+          python3 scripts/check_atelier_execution.py .site-agents-checker/scripts/check-execution.py             "${selection[@]}" --summary "$GITHUB_STEP_SUMMARY"

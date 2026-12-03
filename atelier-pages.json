@@ -271,5 +271,19 @@
     "summary": "Choisissez entre panneau perforé, rail à crochets et bacs muraux selon la forme des outils et le geste nécessaire pour les reprendre.",
     "links": [],
     "article": "rangement-mural"
+  },
+  "/armoires-atelier/": {
+    "section": "hub",
+    "title": "Armoires d’atelier",
+    "summary": "Choisissez une armoire sur pied ou murale selon ce que vous devez ranger et l’espace disponible pour ouvrir les portes.",
+    "links": [],
+    "article": "armoires-atelier"
+  },
+  "/organisation-tiroirs/": {
+    "section": "hub",
+    "title": "Organisation des tiroirs d’atelier",
+    "summary": "Choisissez entre un module d’outils, une mousse à découper et des séparateurs selon le contenu de vos tiroirs.",
+    "links": [],
+    "article": "organisation-tiroirs"
   }
 }

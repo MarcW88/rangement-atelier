@@ -1,0 +1,19 @@
+{
+  "url": "/organisation-tiroirs/",
+  "sha256": "a33894b274c6791f9c32af51e1196166a24f43b00572a7794f9a80bc2b0ede5e",
+  "workflow": "content-and-copy",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "Distinguer un outil manquant, une place fixe pour chaque outil et un contenu qui évolue.",
+    "preuves": "Les comparatifs des modules, mousses et séparateurs documentent les tailles à compléter, la prise en main après découpe et les interstices sous les cloisons. Le guide de compatibilité couvre les dimensions du module chargé.",
+    "brief_et_plan": "Distinguer un outil manquant, une place fixe pour chaque outil et un contenu qui évolue.",
+    "redaction": "Relit les critères de choix avant les ancres.",
+    "fact-check": "Les comparatifs des modules, mousses et séparateurs documentent les tailles à compléter, la prise en main après découpe et les interstices sous les cloisons. Le guide de compatibilité couvre les dimensions du module chargé.",
+    "humanizer": "Relit les titres, les transitions et les fins des blocs.",
+    "general-writing": "Vérifie les objets, les verbes et la relation entre mesure et décision.",
+    "anti-ai-slop": "Relit les promesses, l’ordre du parcours et l’utilité des ancres.",
+    "maillage": "Les liens mènent respectivement aux comparatifs modules, mousses et séparateurs.",
+    "seo-et-qa": "Vérifie le rendu, les liens et les conditions documentées.",
+    "revue-finale": "Relit le HTML et les destinations après génération."
+  }
+}
