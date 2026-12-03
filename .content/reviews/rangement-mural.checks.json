@@ -1,0 +1,19 @@
+{
+  "url": "/rangement-mural/",
+  "sha256": "c966ef53bc28d3540dc574c7e64e3003c5de5f231f09bb0b375e25f2bb37384a",
+  "workflow": "content-and-copy",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "Le lecteur choisit un support mural pour accéder à différents objets.",
+    "preuves": "Vérifie les conseils dans les sections outils, prise et tri des comparatifs.",
+    "brief_et_plan": "Distingue les outils au-dessus de l’établi, les manches et les fixations.",
+    "redaction": "Relit le parcours du geste jusqu’au choix.",
+    "fact-check": "Vérifie le dégagement sous étagère, la zone de prise du manche et le passage d’une fixation.",
+    "humanizer": "Examine les accroches, la voix et les fins de bloc.",
+    "general-writing": "Vérifie la précision des verbes et des objets.",
+    "anti-ai-slop": "Recherche les promesses décoratives et les phrases substituables entre les blocs.",
+    "maillage": "Vérifie les trois comparatifs dans le rendu.",
+    "seo-et-qa": "Vérifie rendu, hiérarchie, liens et sources.",
+    "revue-finale": "Relit le rendu et les destinations après les passes."
+  }
+}

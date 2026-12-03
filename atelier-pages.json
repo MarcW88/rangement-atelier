@@ -264,5 +264,12 @@
     "summary": "Choisissez un établi pliant ou avec rangement selon la place à libérer, les pièces à travailler et les outils à garder près du plateau.",
     "links": [],
     "article": "etablis-atelier"
+  },
+  "/rangement-mural/": {
+    "section": "hub",
+    "title": "Rangement mural d’atelier",
+    "summary": "Choisissez entre panneau perforé, rail à crochets et bacs muraux selon la forme des outils et le geste nécessaire pour les reprendre.",
+    "links": [],
+    "article": "rangement-mural"
   }
 }
