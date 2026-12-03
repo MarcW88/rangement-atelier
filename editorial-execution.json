@@ -56,7 +56,8 @@
       "armoires-atelier/murales/index.html",
       "organisation-tiroirs/modules-outils/index.html",
       "organisation-tiroirs/mousses-a-decouper/index.html",
-      "organisation-tiroirs/separateurs/index.html"
+      "organisation-tiroirs/separateurs/index.html",
+      "comparatifs/*/index.html"
     ],
     "source_paths": [
       ".content/pages/compactes.html",
@@ -135,6 +136,9 @@
     "organisation-tiroirs/index.html",
     "comparatifs/index.html",
     "usages/index.html",
-    "marques/index.html"
+    "marques/index.html",
+    "modeles/index.html",
+    "boutique/index.html",
+    "bons-plans/index.html"
   ]
 }
