@@ -6,7 +6,8 @@
     ".content/pages/equipements.html",
     ".content/pages/servantes-atelier.html",
     ".content/pages/coffres-outils.html",
-    ".content/pages/etablis-atelier.html"
+    ".content/pages/etablis-atelier.html",
+    ".content/pages/rangement-mural.html"
   ],
   "guide": {
     "active": true,
