@@ -2,6 +2,7 @@
   "shared_source_paths": [
     "atelier-pages.json",
     "scripts/build_atelier.py",
+    "templates/page.html",
     ".content/pages/accueil.html",
     ".content/pages/equipements.html",
     ".content/pages/servantes-atelier.html",

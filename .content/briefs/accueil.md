@@ -45,3 +45,7 @@ Le premier écran annonce les guides et les comparatifs. Les six familles ont ch
 | Distinguer une cote annoncée du dégagement réel | `.content/pages/methodologie.html` et `.content/pages/compactes.html` | Le lecteur est renvoyé vers la méthode de lecture des mesures. |
 
 Cinq familles pointent vers des comparatifs représentatifs en attendant leurs hubs. Le lien vers les servantes mène au hub existant. Le futur hub Équipements reste hors de ce lot. Directive de préproduction `noindex,follow`.
+
+## Structure éditoriale et périodes
+
+Le gabarit de Bloc-notes numériques sert de référence au premier écran et aux bandes séparées qui orientent vers les familles, les guides, les comparatifs et la méthode. Trois comparatifs existants illustrent des critères différents, chacun contrôlé dans sa source. L’emplacement Temps forts distingue Soldes et Black Friday et indique quoi relever pour comparer des offres. Il ne publie aucune remise, date ou disponibilité.

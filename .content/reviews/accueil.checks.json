@@ -1,6 +1,6 @@
 {
   "url": "/",
-  "sha256": "aa7a01ff5df5686d76dd2637f68ae4645aa94a41db61cb39bd09e383ae724ab4",
+  "sha256": "c804f9ec935a3e2eb271ff4106462f1d442d14926a58425ad60c6140f0636dc6",
   "workflow": "content-and-copy",
   "decision": "READY_FOR_HUMAN_VALIDATION",
   "steps": {
@@ -12,7 +12,7 @@
     "humanizer": "Relit le texte pour les 39 signaux, notamment la voix, les accroches, les séries et les fins de bloc.",
     "general-writing": "Relit le H1, le chapô, les ancres et les transitions. Les verbes et conditions correspondent à des gestes du lecteur.",
     "anti-ai-slop": "Relit le site comme une page éditoriale de navigation. Recherche les promesses vagues, les détails décoratifs, le texte dupliqué et les preuves simulées.",
-    "maillage": "Chaque destination correspond à une route générée. Le lien du premier écran pointe vers un identifiant unique.",
+    "maillage": "Menu commun, comparatifs et ancre Temps forts vérifiés sur le rendu.",
     "seo-et-qa": "Vérifie le périmètre généré, la hiérarchie des titres, les libellés et la cohérence du niveau de preuve.",
     "revue-finale": "Relit le HTML généré après les passes et confronte les liens au périmètre réel du site."
   }

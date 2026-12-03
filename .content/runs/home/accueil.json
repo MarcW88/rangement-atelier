@@ -1031,12 +1031,12 @@
     {
       "name": "PUBLISH_REVIEW",
       "status": "OK",
-      "checked": "Relit le HTML généré après les passes et confronte les liens au périmètre réel du site.",
+      "checked": "Relit le rendu structuré en familles, guides, comparatifs, périodes et méthode.",
       "corrected": "Soumet à validation humaine en préproduction.",
       "evidence": "index.html et rapport accueil.md",
       "result": "PASS — READY_FOR_HUMAN_VALIDATION",
       "rendered_html": "index.html",
-      "rendered_sha256": "3205766f52c328f95de695693fa07d77f57908cd1eed1b9f9c0e3b696191f5e2"
+      "rendered_sha256": "e4a2b0515e33484eecc55b68564ea580d8b7eb844f9097635fcf1c541fd458d2"
     }
   ]
 }
