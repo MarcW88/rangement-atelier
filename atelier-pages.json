@@ -292,5 +292,12 @@
     "summary": "Comparez les servantes, caisses, établis, rangements muraux, armoires et accessoires de tiroir selon la place et le travail à faire.",
     "links": [],
     "article": "comparatifs"
+  },
+  "/usages/": {
+    "section": "hub",
+    "title": "Rangement d’atelier par usage",
+    "summary": "Partez du travail à faire et de la place disponible pour choisir un rangement adapté à votre garage, à votre établi ou à vos déplacements.",
+    "links": [],
+    "article": "usages"
   }
 }

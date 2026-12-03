@@ -1,0 +1,19 @@
+{
+  "url": "/usages/",
+  "sha256": "8eb425facec1b172efeb3ed04d0af4c22c6f945c7f8946ff30a833520e8fe8d3",
+  "workflow": "content-and-copy",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "Départ par espace ou tâche.",
+    "preuves": "Vérifie les gestes dans les guides et comparatifs liés.",
+    "brief_et_plan": "Reprend les cinq situations du plan.",
+    "redaction": "Relit les détails utiles dans chaque situation.",
+    "fact-check": "Vérifie les cotes, le déclipsage et l’accès comme contraintes à mesurer.",
+    "humanizer": "Relit les intitulés et la fin des blocs.",
+    "general-writing": "Contrôle les verbes et la portée des mesures.",
+    "anti-ai-slop": "Recherche les promesses et les répétitions de critères.",
+    "maillage": "Vérifie menu, pied de page et destinations du hub.",
+    "seo-et-qa": "Vérifie le rendu, la hiérarchie et les liens.",
+    "revue-finale": "Relit le HTML et les liens."
+  }
+}
