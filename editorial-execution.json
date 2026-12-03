@@ -11,6 +11,7 @@
     ".content/pages/rangement-mural.html",
     ".content/pages/armoires-atelier.html",
     ".content/pages/organisation-tiroirs.html",
+    ".content/pages/comparatifs.html",
     "indexable-routes.json"
   ],
   "guide": {

@@ -1,0 +1,19 @@
+{
+  "url": "/comparatifs/",
+  "sha256": "10ec8f6081c1879fde21def1f03d07a1157dad44db03bc8ed44282bb986cfd6e",
+  "workflow": "content-and-copy",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "Aider le lecteur à rejoindre un comparatif par famille.",
+    "preuves": "Vérifie dégagement, place au repos et retrait dans les comparatifs concernés.",
+    "brief_et_plan": "Organise les sélections selon les six familles existantes.",
+    "redaction": "Relit les mesures et leurs conséquences.",
+    "fact-check": "Vérifie le tiroir ouvert, l’établi plié et le retrait sur crochet.",
+    "humanizer": "Relit la question et les deux paragraphes.",
+    "general-writing": "Vérifie les verbes et les objets de mesure.",
+    "anti-ai-slop": "Vérifie l’absence de promesses, scores et prose décorative.",
+    "maillage": "Vérifie tous les comparatifs du registre et l’entrée du menu.",
+    "seo-et-qa": "Vérifie les liens et le rendu du hub.",
+    "revue-finale": "Relit le rendu et les destinations."
+  }
+}

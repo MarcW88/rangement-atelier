@@ -21,7 +21,7 @@
 | /organisation-tiroirs/modules-outils/ | comparison | comparison-analysis-workflow | comparison-content-workflow | AUDIT puis contenu | FAIT | — |
 | /organisation-tiroirs/mousses-a-decouper/ | comparison | comparison-analysis-workflow | comparison-content-workflow | AUDIT puis contenu | FAIT | — |
 | /organisation-tiroirs/separateurs/ | comparison | comparison-analysis-workflow | comparison-content-workflow | AUDIT puis contenu | FAIT | — |
-| /comparatifs/ | HUB | — | — | render_command du site | HUB | Hub à créer. Revue manuelle des liens et des destinations déjà générées. |
+| /comparatifs/ | HUB | — | — | render_command du site | HUB | Hub généré et relié au menu. Regroupe les comparatifs existants à leurs URL actuelles. |
 | /servantes-atelier/compactes/ | comparison | comparison-analysis-workflow | comparison-content-workflow | AUDIT puis contenu | FAIT | — |
 | /comparatifs/servante-atelier-vide/ | comparison | comparison-analysis-workflow | comparison-content-workflow | — | DOUBLON | Intention déjà couverte par `/servantes-atelier/vides/`. Décider si l’URL indexable reste en place ou fait l’objet d’une migration avec redirection. |
 | /comparatifs/servante-atelier-equipee/ | comparison | comparison-analysis-workflow | comparison-content-workflow | — | DOUBLON | Intention déjà couverte par `/servantes-atelier/equipees/`. Décider si l’URL indexable reste en place ou fait l’objet d’une migration avec redirection. |

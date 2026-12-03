@@ -148,3 +148,6 @@ summary:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 
   .home-page .section-heading { margin-bottom: 1rem; }
   .home-directory .hub-grid { grid-template-columns: minmax(0, 1fr); gap: .5rem; }
 }
+
+.comparison-family + .comparison-family { margin-top: 2rem; }
+.comparison-family h2 { margin-bottom: .75rem; }
