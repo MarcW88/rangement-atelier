@@ -34,15 +34,18 @@ summary:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 
 .breadcrumbs li + li::before { content: "/"; margin-inline-end: .45rem; opacity: .55; }
 .sidebar-toc .toc-list li + li { margin-top: .4rem; }
 .content-layout:not(:has(.content-sidebar)) { grid-template-columns: minmax(0, 74ch); }
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .site-header .header-inner { gap: 12px; }
   .site-header .site-nav { z-index: 200; }
-  .hero .intro { margin-bottom: 20px; }
-  .hero-visual { min-height: 0; }
-  .page-body .content-sidebar { grid-row: 1; }
   .nav-group .dropdown { position: static; }
   .site-header nav:has(.site-nav:not([hidden])) .site-nav { display: flex; }
   .site-header nav:has(.site-nav:not([hidden])) { margin-left: auto; }
+  body:not(.nav-open) .site-nav:not([hidden]) { flex-wrap: wrap; }
+}
+@media (max-width: 768px) {
+  .hero .intro { margin-bottom: 20px; }
+  .hero-visual { min-height: 0; }
+  .page-body .content-sidebar { grid-row: 1; }
 }
 
 .measurement { margin: 1.8rem 0; }
