@@ -10,7 +10,7 @@ NAVIGATION = re.compile(
     r' aria-label="[^"]+")>.*?</nav>',
     re.DOTALL,
 )
-FOOTER = re.compile(r'<footer(?: class="site-footer")?>.*?</footer>', re.DOTALL)
+FOOTER = re.compile(r'<(?:header|footer)(?: class="site-(?:header|footer)")?>.*?</(?:header|footer)>', re.DOTALL)
 ROBOTS = re.compile(r'<meta name="robots" content="(?:noindex|index),follow">')
 
 

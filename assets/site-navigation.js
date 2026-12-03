@@ -3,6 +3,7 @@ const menu = document.querySelector('#site-navigation');
 const mobile = window.matchMedia('(max-width: 48rem)');
 
 function updateMenu(open) {
+  document.body.classList.toggle('nav-open', mobile.matches && open);
   menu.hidden = mobile.matches && !open;
   toggle.hidden = !mobile.matches;
   toggle.setAttribute('aria-expanded', String(mobile.matches && open));

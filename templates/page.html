@@ -7,6 +7,7 @@
   <meta name="robots" content="$robots">
   <link rel="canonical" href="$canonical">
   <link rel="alternate" hreflang="fr-FR" href="$canonical">
+  <link rel="stylesheet" href="/assets/bloc-notes-design.css">
   <link rel="stylesheet" href="/atelier.css">
   <script src="/assets/site-navigation.js" defer></script>
   <title>$title</title>
@@ -15,8 +16,8 @@
   <a class="skip" href="#contenu">Aller au contenu</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="site-logo" href="/">Rangement Atelier</a>
-      <button class="burger" type="button" aria-expanded="false" aria-controls="site-navigation" hidden>Menu</button>
+      <a class="site-logo" href="/" aria-label="Rangement Atelier"><span class="logo-line1">Rangement</span><span class="logo-line2">Atelier</span></a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Menu" hidden><span></span><span></span><span></span></button>
       <nav aria-label="Navigation principale">
         <ul id="site-navigation" class="site-nav">$navigation</ul>
       </nav>
@@ -27,7 +28,16 @@
     $body
   </main>
   <footer class="site-footer">
-    <div class="container footer-inner">$footer</div>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="site-logo"><span class="logo-line1">Rangement</span><span class="logo-line2">Atelier</span></div>
+          <p class="footer-tagline">Guides et comparatifs pour organiser votre atelier.</p>
+        </div>
+        $footer
+      </div>
+      <div class="footer-bottom"><span>Rangement Atelier</span></div>
+    </div>
   </footer>
 </body>
 </html>

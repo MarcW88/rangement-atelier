@@ -17,7 +17,7 @@ EQUIPMENT = {
     "/armoires-atelier/": "Armoires d’atelier",
     "/organisation-tiroirs/": "Organisation des tiroirs",
 }
-SECTIONS = ("home", "hub", "comparison", "guide", "trust")
+SECTIONS = ("home", "hub", "comparison", "guide", "trust", "blog", "brand", "model", "shop")
 
 
 def link(route, label, current):
@@ -58,8 +58,8 @@ def navigation(route, pages):
             <ul class="dropdown">{items}</ul>
           </details>
         </li>""")
-    groups.insert(1, f'<li>{link("/#comparatifs", "Comparatifs", route)}</li>')
-    groups.append(f'<li>{link("/#periodes", "Temps forts", route)}</li>')
+    groups.insert(1, f'<li class="nav-item">{link("/#comparatifs", "Comparatifs", route)}</li>')
+    groups.append(f'<li class="nav-item">{link("/#periodes", "Temps forts", route)}</li>')
     return "\n".join(groups)
 
 
@@ -70,7 +70,7 @@ def footer_columns(route, pages):
         ("Le site", (("/methodologie/", "Méthodologie"), ("/transparence-affiliation/", "Transparence affiliation"))),
     )
     return "".join(
-        f'<div class="footer-col"><h2>{title}</h2>' + "".join(
+        f'<div class="footer-col"><h4>{title}</h4>' + "".join(
             link(url, label, route) for url, label in entries if url in pages or url.startswith("/#")
         ) + "</div>"
         for title, entries in columns
@@ -90,7 +90,7 @@ def breadcrumbs(route, pages):
         trail.append((family, "Guides"))
     parents = "".join(f"<li>{link(url, label, route)}</li>" for url, label in trail if url in pages)
     return f"""<nav class="breadcrumbs" aria-label="Fil d’Ariane">
-      <ol>{parents}<li aria-current="page">{escape(pages[route]["title"])}</li></ol>
+      <ol class="page-breadcrumb">{parents}<li aria-current="page">{escape(pages[route]["title"])}</li></ol>
     </nav>"""
 
 
@@ -106,12 +106,12 @@ def directory(route, pages):
     if not children:
         return ""
     entries = "".join(
-        f'<li>{link(url, pages[url]["title"], route)}'
-        f'<p>{escape(pages[url]["summary"])}</p></li>'
+        f'<a class="hub-link" href="{escape(url, quote=True)}">'
+        f'<span>{escape(pages[url]["title"])}</span><span class="hub-link-arrow" aria-hidden="true">→</span></a>'
         for url in children
     )
     return f"""<nav class="hub-directory" aria-label="Pages de la rubrique">
-      <ul>{entries}</ul>
+      <div class="hub-grid">{entries}</div>
     </nav>"""
 
 
@@ -124,7 +124,7 @@ def contents(article):
         for anchor, label in headings
     )
     return f"""<nav class="comparison-toc" aria-label="Sur cette page">
-      <p class="sidebar-box-head">Sur cette page</p><ol class="toc-list sidebar-box-body">{items}</ol>
+      <h4>Sur cette page</h4><ol class="toc-list">{items}</ol>
     </nav>"""
 
 
@@ -160,7 +160,7 @@ def render(route, page, pages, approved):
             intro += f"\n{actions}\n</div>"
             article = rest.strip()
         body = article
-    elif section == "comparison":
+    elif section in {"comparison", "guide", "blog", "brand", "model"}:
         heading_number = 0
 
         def add_heading_anchor(match):
@@ -172,25 +172,27 @@ def render(route, page, pages, approved):
             return f'<h2{attributes} id="comparaison-section-{heading_number}">'
 
         article = re.sub(r'<h2\b([^>]*)>', add_heading_anchor, article)
-        body = f'<div class="content-layout">{contents(article)}<article class="content-main">{article}</article></div>'
-    elif section == "hub":
+        toc = contents(article)
+        sidebar = f'<aside class="content-sidebar"><div class="sidebar-box sidebar-toc">{toc}</div></aside>' if toc else ""
+        body = f'<div class="content-layout"><article class="content-main">{article}</article>{sidebar}</div>'
+    elif section in {"hub", "shop"}:
         body = f'{directory(route, pages)}<article class="content-main">{article}</article>'
     else:
         body = f'<article class="content-main">{article}</article>'
     trail = breadcrumbs(route, pages)
-    hero = f'<div class="page-hero"><div class="container">{trail}<h1>{title}</h1>{intro}</div></div>'
+    hero = f'<div class="container">{trail}</div><section class="page-hero"><div class="container"><h1>{title}</h1>{intro}</div></section>'
     if section == "home":
-        hero = f"""<section class="hero home-hero"><div class="container">
-          <div class="hero-inner home-hero-grid">
-            <div class="hero-content home-hero-copy"><h1 class="hero-title">{title}</h1>{intro}</div>
-            <figure class="home-hero-visual"><img src="/assets/atelier-hero.webp" width="1200" height="800" alt="Établi, outils suspendus et servante à tiroirs dans un garage"></figure>
+        hero = f"""<section class="hero"><div class="container">
+          <div class="hero-inner">
+            <div class="hero-content"><h1 class="hero-title">{title}</h1>{intro}</div>
+            <div class="hero-visual"><figure class="editorial-media"><img src="/assets/atelier-hero.webp" width="1200" height="800" alt="Établi, outils suspendus et servante à tiroirs dans un garage"></figure></div>
           </div>
         </div></section>"""
     template = Template((ROOT / "templates" / "page.html").read_text(encoding="utf-8"))
     if section == "home":
         body = f"{body}{related}"
     else:
-        body = f'<div class="container page-body">{body}{related}</div>'
+        body = f'<section class="section page-body"><div class="container">{body}{related}</div></section>'
     return template.substitute(
         title=title if route == "/" else f"{title} | Rangement Atelier",
         description=description, canonical=canonical, robots=robots_for(route, approved),

@@ -119,3 +119,7 @@ Pour vérifier une modification de gabarit, capturer au minimum l’accueil, un 
 ### Structure commune des pages
 
 Le gabarit `templates/page.html` reprend l’organisation du site Bloc-notes numériques : en-tête partagé, navigation de rubrique, bouton mobile, bandeau d’accueil, bandes éditoriales et pied de page en colonnes. Les pages intérieures reprennent les composants de lecture d’Aspirateurs chantier. Le générateur produit toutes les routes à partir de ce gabarit. Le menu peut aussi fonctionner sans JavaScript grâce aux éléments `details`. Les dates affichées proviennent uniquement d’une valeur `reviewed_on` renseignée dans la page. Les périodes de l’accueil sont des repères d’achat.
+
+### Référence de réalisation
+
+Le CSS de référence est versionné dans `assets/bloc-notes-design.css` et provient de Bloc-notes numériques au commit `26406d9`. Le fichier `atelier.css` contient les couleurs Atelier et les adaptations des fragments éditoriaux. Les hubs réutilisent `page-hero` et `hub-grid`. Les comparatifs, guides, articles de blog, marques et fiches modèles partagent `content-layout`, `content-main` et `content-sidebar`. Le générateur reconnaît les sections `blog`, `model`, `brand` et `shop` lorsque les pages correspondantes sont ajoutées au registre.
