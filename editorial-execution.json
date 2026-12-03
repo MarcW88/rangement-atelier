@@ -5,7 +5,8 @@
     ".content/pages/accueil.html",
     ".content/pages/equipements.html",
     ".content/pages/servantes-atelier.html",
-    ".content/pages/coffres-outils.html"
+    ".content/pages/coffres-outils.html",
+    ".content/pages/etablis-atelier.html"
   ],
   "guide": {
     "active": true,

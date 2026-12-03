@@ -1,0 +1,19 @@
+{
+  "url": "/etablis-atelier/",
+  "sha256": "7e9030198cac5c161d77b64fe209f0432d19f3fb4457c7a84ec61d88ea792463",
+  "workflow": "content-and-copy",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "Identifie les besoins de poste temporaire et de rangement fixe.",
+    "preuves": "Vérifie serrage, cotes repliées, coffrets et disposition murale dans les pages filles.",
+    "brief_et_plan": "Place le besoin de libérer le sol avant celui de répartir les outils.",
+    "redaction": "Relit les deux situations du point de vue du lecteur.",
+    "fact-check": "Vérifie les gestes contre les trois sources du brief.",
+    "humanizer": "Relit les accroches, la voix et les fins de bloc.",
+    "general-writing": "Vérifie les verbes, les objets mesurés et la progression.",
+    "anti-ai-slop": "Recherche les promesses vagues, symétries forcées et mesures sans preuve.",
+    "maillage": "Vérifie les deux comparatifs et le panneau perforé.",
+    "seo-et-qa": "Vérifie le rendu, la hiérarchie, les liens et les preuves.",
+    "revue-finale": "Relit le rendu et les destinations après les passes."
+  }
+}
