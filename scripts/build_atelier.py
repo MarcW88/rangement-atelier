@@ -46,9 +46,9 @@ def navigation(route, pages):
         f"<li>{link(url, label, route)}</li>"
         for url, label in EQUIPMENT.items() if url in pages
     )
-    return f"""<details class="equipment-menu">
-        <summary>Équipements</summary>
-        <ul><li>{link("/equipements/", "Tous les équipements", route)}</li>{families}</ul>
+    return f"""<details class="nav-item equipment-menu">
+        <summary class="nav-link">Équipements</summary>
+        <ul class="dropdown"><li>{link("/equipements/", "Tous les équipements", route)}</li>{families}</ul>
       </details>
       {link("/guides/", "Guides", route)}
       {link("/methodologie/", "Méthodologie", route)}"""
@@ -101,7 +101,7 @@ def contents(article):
         for anchor, label in headings
     )
     return f"""<nav class="comparison-toc" aria-label="Sur cette page">
-      <p>Sur cette page</p><ol>{items}</ol>
+      <p class="sidebar-box-head">Sur cette page</p><ol class="toc-list sidebar-box-body">{items}</ol>
     </nav>"""
 
 
@@ -146,14 +146,20 @@ def render(route, page, pages, approved):
             return f'<h2{attributes} id="comparaison-section-{heading_number}">'
 
         article = re.sub(r'<h2\b([^>]*)>', add_heading_anchor, article)
-        body = f'<div class="comparison-layout">{contents(article)}<article class="content-main">{article}</article></div>'
+        body = f'<div class="content-layout">{contents(article)}<article class="content-main">{article}</article></div>'
     elif section == "hub":
         body = f'{directory(route, pages)}<article class="content-main">{article}</article>'
     else:
         body = f'<article class="content-main">{article}</article>'
     trail = breadcrumbs(route, pages)
-    if trail:
-        trail = f"\n    {trail}"
+    hero = f'<div class="page-hero"><div class="container">{trail}<h1>{title}</h1>{intro}</div></div>'
+    if section == "home":
+        hero = f"""<div class="hero home-hero"><div class="container">
+          <div class="hero-inner home-hero-grid">
+            <div class="home-hero-copy"><h1 class="hero-title">{title}</h1>{intro}</div>
+            <figure class="home-hero-visual"><img src="/assets/atelier-hero.webp" width="1200" height="800" alt="Établi, outils suspendus et servante à tiroirs dans un garage"></figure>
+          </div>
+        </div></div>"""
     return f"""<!doctype html>
 <html lang="fr-FR">
 <head>
@@ -169,17 +175,16 @@ def render(route, page, pages, approved):
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
   <header class="site-header">
-    <a class="wordmark" href="/">Rangement Atelier</a>
-    <nav aria-label="Navigation principale">
-      {nav}
-    </nav>
-  </header>
-  <main id="contenu" class="{section}-page">{trail}
-    <div class="page-hero">
-      <h1>{title}</h1>
-      {intro}
+    <div class="header-inner">
+      <a class="wordmark site-logo" href="/">Rangement Atelier</a>
+      <nav aria-label="Navigation principale">
+        {nav}
+      </nav>
     </div>
-    {body}{related}
+  </header>
+  <main id="contenu" class="{section}-page">
+    {hero}
+    <div class="container page-body">{body}{related}</div>
   </main>
   <footer>
     {link("/methodologie/", "Méthodologie", route)}
