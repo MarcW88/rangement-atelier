@@ -306,5 +306,12 @@
     "summary": "Retrouvez les marques et les références citées dans nos comparatifs de servantes, de caisses et d’équipements d’atelier.",
     "links": [],
     "article": "marques"
+  },
+  "/modeles/": {
+    "section": "hub",
+    "title": "Modèles de rangement d’atelier",
+    "summary": "Retrouvez une référence de servante et les données déjà documentées dans les comparatifs, des cotes du meuble au contenu des tiroirs.",
+    "links": [],
+    "article": "modeles"
   }
 }
