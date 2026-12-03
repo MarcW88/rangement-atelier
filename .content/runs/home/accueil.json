@@ -301,9 +301,7 @@
           "status": "ABSENT"
         },
         "pattern-13": {
-          "status": "CORRIGÉ",
-          "avant": "Pour garder les outils à portée de main pendant que vous tournez autour de la voiture.",
-          "après": "Si vous travaillez des deux côtés de la voiture, une servante vous permet de déplacer vos outils ensemble."
+          "status": "ABSENT"
         },
         "pattern-14": {
           "status": "ABSENT"
@@ -438,9 +436,7 @@
           "raison": "Le carton inclut la poignée de la servante."
         },
         "principle-13": {
-          "status": "CORRIGÉ",
-          "avant": "vérifiez que vous pourrez ouvrir l’armoire et sortir le plus profond avec la voiture garée.",
-          "après": "repérez jusqu’où les portes doivent s’ouvrir pour sortir votre coffret le plus profond, voiture garée."
+          "status": "ABSENT"
         },
         "principle-14": {
           "status": "ABSENT"
@@ -1031,12 +1027,12 @@
     {
       "name": "PUBLISH_REVIEW",
       "status": "OK",
-      "checked": "Relit le rendu structuré en familles, guides, comparatifs, périodes et méthode.",
+      "checked": "Relit les trois contraintes d’atelier, les six familles et la méthode dans le HTML généré.",
       "corrected": "Soumet à validation humaine en préproduction.",
       "evidence": "index.html et rapport accueil.md",
       "result": "PASS — READY_FOR_HUMAN_VALIDATION",
       "rendered_html": "index.html",
-      "rendered_sha256": "e4a2b0515e33484eecc55b68564ea580d8b7eb844f9097635fcf1c541fd458d2"
+      "rendered_sha256": "7400bcf1dc279f64fb5cd5000c687928f9180edeb9a1afb6817a0f7eb3b8f5e4"
     }
   ]
 }

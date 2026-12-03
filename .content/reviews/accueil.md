@@ -43,3 +43,7 @@ La [trace v1.7.1](../runs/home/accueil.json) détaille les cinq checklists et li
 ## Revue de la structure commune
 
 Le bandeau ouvre sur les familles et les guides. Les comparatifs reprennent les critères documentés dans Compactes, Panneaux perforés et Établis pliants. Le conseil périodes s’appuie sur le comparatif vide ou équipée et n’avance ni remise ni disponibilité. Les destinations, les ancres et la version mobile du menu sont contrôlées sur le rendu.
+
+## Revue du parcours de choix
+
+Le reflow réduit le poids du bandeau sur mobile et tablette. Le choix par contrainte précède les familles. Les six liens aboutissent aux hubs et les comparatifs et guides annoncent le geste qu’ils aident à vérifier. Les périodes restent accessibles depuis le menu. Aucun prix, test physique ni promotion ne sont annoncés.

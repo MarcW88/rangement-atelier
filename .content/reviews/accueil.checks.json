@@ -1,18 +1,18 @@
 {
   "url": "/",
-  "sha256": "c804f9ec935a3e2eb271ff4106462f1d442d14926a58425ad60c6140f0636dc6",
+  "sha256": "5cc71c869b31a4f57144dd036fbb68bd02b49f76d1f820b87afe057084bddb6a",
   "workflow": "content-and-copy",
   "decision": "READY_FOR_HUMAN_VALIDATION",
   "steps": {
-    "intention": "Diagnostique un écart entre le H1 centré sur les servantes et les six familles du plan.",
-    "preuves": "Vérifie les conseils et les destinations dans les fragments existants.",
+    "intention": "Choisir la famille de rangement selon la place et le trajet des outils.",
+    "preuves": "Les sources sont les comparatifs et guides liés dans le brief.",
     "brief_et_plan": "Fixe le rôle du premier écran, des six familles, des guides et de la méthode.",
-    "redaction": "La page doit permettre de choisir une famille avant de comparer des produits.",
+    "redaction": "Trois situations précèdent les liens par famille. La méthode accompagne les comparatifs.",
     "fact-check": "Relit les sept lignes du registre sur le rendu final. La fermeture d’un module chargé et le dégagement devant le tiroir sont des vérifications à faire.",
     "humanizer": "Relit le texte pour les 39 signaux, notamment la voix, les accroches, les séries et les fins de bloc.",
     "general-writing": "Relit le H1, le chapô, les ancres et les transitions. Les verbes et conditions correspondent à des gestes du lecteur.",
     "anti-ai-slop": "Relit le site comme une page éditoriale de navigation. Recherche les promesses vagues, les détails décoratifs, le texte dupliqué et les preuves simulées.",
-    "maillage": "Menu commun, comparatifs et ancre Temps forts vérifiés sur le rendu.",
+    "maillage": "Les six familles pointent vers les hubs. Guides, comparatifs et périodes ont des entrées distinctes.",
     "seo-et-qa": "Vérifie le périmètre généré, la hiérarchie des titres, les libellés et la cohérence du niveau de preuve.",
     "revue-finale": "Relit le HTML généré après les passes et confronte les liens au périmètre réel du site."
   }

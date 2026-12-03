@@ -119,3 +119,32 @@ summary:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 
 }
 
 .table-wrap thead { background: var(--color-bg-alt); }
+
+.home-page .hero { padding-block: clamp(1.5rem, 4vw, 3.5rem); }
+.home-page .hero-inner { gap: clamp(1.2rem, 4vw, 3rem); }
+.home-page .hero-title { margin-bottom: .7rem; }
+.home-page .hero .intro { margin-bottom: 1rem; }
+.home-page .hero-visual { min-height: 0; }
+.home-page .hero-visual img { max-height: 340px; object-fit: cover; }
+.home-page .section { padding-block: clamp(1.5rem, 4vw, 3.5rem); }
+.home-decision p { margin-top: .5rem; }
+.home-choice-list { display: grid; gap: .6rem; max-width: 84ch; margin-top: 1rem; }
+.home-choice-list > div { padding: .75rem 1rem; background: var(--color-white); border-inline-start: 3px solid var(--color-primary); }
+.home-choice-list dt { font-weight: 750; }
+.home-choice-list dd { margin: .2rem 0 0; }
+.home-directory .hub-grid { margin-top: 1rem; }
+.home-page .hub-link { text-decoration: none; }
+.home-page .hub-link:hover { text-decoration: underline; }
+.home-page .home-periods { padding-block: 1.5rem; }
+.home-periods p { max-width: 75ch; }
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .home-page .hero-inner { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); }
+}
+
+@media (max-width: 768px) {
+  .home-page .hero-title { font-size: clamp(1.85rem, 6vw, 2.4rem); }
+  .home-page .hero-visual { aspect-ratio: auto; height: 150px; }
+  .home-page .section-heading { margin-bottom: 1rem; }
+  .home-directory .hub-grid { grid-template-columns: minmax(0, 1fr); gap: .5rem; }
+}

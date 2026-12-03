@@ -49,3 +49,7 @@ Cinq familles pointent vers des comparatifs représentatifs en attendant leurs h
 ## Structure éditoriale et périodes
 
 Le gabarit de Bloc-notes numériques sert de référence au premier écran et aux bandes séparées qui orientent vers les familles, les guides, les comparatifs et la méthode. Trois comparatifs existants illustrent des critères différents, chacun contrôlé dans sa source. L’emplacement Temps forts distingue Soldes et Black Friday et indique quoi relever pour comparer des offres. Il ne publie aucune remise, date ou disponibilité.
+
+## Parcours après audit de l’accueil
+
+Le choix commence par trois contraintes : dégager le sol, déplacer les outils ou libérer la place de la voiture. Le bloc familles renvoie aux six hubs. Les comparatifs et les guides ont chacun une entrée distincte. Les conseils reprennent les pages existantes sur les armoires murales, les caisses roulantes et les établis pliants. La méthode accompagne les comparatifs. Le bloc périodes reste un repère secondaire sans remise annoncée.
