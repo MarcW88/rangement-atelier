@@ -14,6 +14,7 @@
     ".content/pages/comparatifs.html",
     ".content/pages/usages.html",
     ".content/pages/marques.html",
+    ".content/pages/modeles.html",
     "indexable-routes.json"
   ],
   "guide": {

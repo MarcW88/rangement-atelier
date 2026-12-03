@@ -47,7 +47,7 @@
 | /marques/stanley/ | brand | brand-analysis-workflow | brand-content-workflow | création | À FAIRE | — |
 | /marques/facom/ | brand | brand-analysis-workflow | brand-content-workflow | création | À FAIRE | — |
 | /marques/bosch-professional/ | brand | brand-analysis-workflow | brand-content-workflow | création | À FAIRE | — |
-| /modeles/ | HUB | — | — | render_command du site | HUB | Hub à créer. Revue manuelle des liens et des destinations déjà générées. |
+| /modeles/ | HUB | — | — | render_command du site | HUB | Hub généré et relié au menu. Les références documentées renvoient à leurs comparatifs. |
 | /modeles/einhell-tc-tw-100/ | model | — | — | création | À TRANCHER | La section model existe au rendu. Le routeur et le contrôle d’exécution v1.7.1 ne disposent pas du workflow modèles. |
 | /modeles/einhell-tc-tw-150/ | model | — | — | création | À TRANCHER | La section model existe au rendu. Le routeur et le contrôle d’exécution v1.7.1 ne disposent pas du workflow modèles. |
 | /modeles/arebos-7-compartiments/ | model | — | — | création | À TRANCHER | La section model existe au rendu. Le routeur et le contrôle d’exécution v1.7.1 ne disposent pas du workflow modèles. |

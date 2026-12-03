@@ -1,0 +1,19 @@
+{
+  "url": "/modeles/",
+  "sha256": "093de078885cbaa9d67b66c534501567194ec85e19714b90091f2689822d2418",
+  "workflow": "content-and-copy",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "Le lecteur connaît un modèle ou une référence.",
+    "preuves": "Vérifie les quatre identifiants et leur présence dans les comparatifs.",
+    "brief_et_plan": "Prépare un répertoire de références et une suite vers les guides.",
+    "redaction": "Relit chaque libellé avec le comparatif lié.",
+    "fact-check": "Vérifie références et portée des affirmations.",
+    "humanizer": "Relit titres et fins de bloc.",
+    "general-writing": "Relit les noms de référence et la portée des mesures.",
+    "anti-ai-slop": "Recherche classements, promesses et descriptions substituables.",
+    "maillage": "Vérifie menu, pied de page, ancre et comparatifs.",
+    "seo-et-qa": "Relit les liens et le HTML du hub.",
+    "revue-finale": "Relit le rendu et les destinations."
+  }
+}
