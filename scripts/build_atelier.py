@@ -2,21 +2,19 @@
 
 import argparse
 import json
-from html import escape
+import re
+from html import escape, unescape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://rangement-atelier.fr"
-NAVIGATION = {
-    "/equipements/": "Équipements",
-    "/servantes-atelier/": "Servantes",
+EQUIPMENT = {
+    "/servantes-atelier/": "Servantes d’atelier",
     "/coffres-outils/": "Coffres et caisses",
-    "/etablis-atelier/": "Établis",
+    "/etablis-atelier/": "Établis d’atelier",
     "/rangement-mural/": "Rangement mural",
-    "/armoires-atelier/": "Armoires",
+    "/armoires-atelier/": "Armoires d’atelier",
     "/organisation-tiroirs/": "Organisation des tiroirs",
-    "/guides/": "Guides",
-    "/methodologie/": "Méthodologie",
 }
 SECTIONS = ("home", "hub", "comparison", "guide", "trust")
 
@@ -43,11 +41,75 @@ def render_sitemap(approved):
 """
 
 
+def navigation(route, pages):
+    families = "".join(
+        f"<li>{link(url, label, route)}</li>"
+        for url, label in EQUIPMENT.items() if url in pages
+    )
+    return f"""<details class="equipment-menu">
+        <summary>Équipements</summary>
+        <ul><li>{link("/equipements/", "Tous les équipements", route)}</li>{families}</ul>
+      </details>
+      {link("/guides/", "Guides", route)}
+      {link("/methodologie/", "Méthodologie", route)}"""
+
+
+def breadcrumbs(route, pages):
+    if route == "/":
+        return ""
+    trail = [("/", "Accueil")]
+    family = "/" + route.strip("/").split("/")[0] + "/"
+    if family in EQUIPMENT:
+        trail.append(("/equipements/", "Équipements"))
+        if route != family:
+            trail.append((family, EQUIPMENT[family]))
+    elif family == "/guides/" and family != route:
+        trail.append((family, "Guides"))
+    parents = "".join(f"<li>{link(url, label, route)}</li>" for url, label in trail if url in pages)
+    return f"""<nav class="breadcrumbs" aria-label="Fil d’Ariane">
+      <ol>{parents}<li aria-current="page">{escape(pages[route]["title"])}</li></ol>
+    </nav>"""
+
+
+def directory(route, pages):
+    if route == "/equipements/":
+        children = [url for url in EQUIPMENT if url in pages]
+    else:
+        children = [
+            url for url in pages
+            if url.startswith(route) and url != route
+            and url.strip("/").count("/") == route.strip("/").count("/") + 1
+        ]
+    if not children:
+        return ""
+    entries = "".join(
+        f'<li>{link(url, pages[url]["title"], route)}'
+        f'<p>{escape(pages[url]["summary"])}</p></li>'
+        for url in children
+    )
+    return f"""<nav class="hub-directory" aria-label="Pages de la rubrique">
+      <ul>{entries}</ul>
+    </nav>"""
+
+
+def contents(article):
+    headings = re.findall(r'<h2\b[^>]*\bid="([^"]+)"[^>]*>(.*?)</h2>', article, re.DOTALL)
+    if len(headings) < 2:
+        return ""
+    items = "".join(
+        f'<li><a href="#{escape(anchor, quote=True)}">{escape(unescape(re.sub(r"<[^>]+>", "", label)).strip())}</a></li>'
+        for anchor, label in headings
+    )
+    return f"""<nav class="comparison-toc" aria-label="Sur cette page">
+      <p>Sur cette page</p><ol>{items}</ol>
+    </nav>"""
+
+
 def render(route, page, pages, approved):
     title = escape(page["title"])
     description = escape(page["summary"], quote=True)
     canonical = escape(f"{ORIGIN}{route}", quote=True)
-    nav = "\n      ".join(link(url, label, route) for url, label in NAVIGATION.items() if url in pages)
+    nav = navigation(route, pages)
     related = ""
     if page["links"]:
         links = "\n        ".join(
@@ -60,15 +122,38 @@ def render(route, page, pages, approved):
         {links}
       </ul>
     </section>"""
+    section = page["section"]
     intro = f'<p class="intro">{description}</p>'
-    main_class = ' class="home-page"' if route == "/" else ""
+    article = ""
     if "article" in page:
         source = ROOT / ".content" / "pages" / f'{page["article"]}.html'
         article = source.read_text(encoding="utf-8").strip()
-        if route == "/":
-            intro = f"{intro}\n{article}"
-        else:
-            intro = f'<article class="content-main">\n    {intro}\n{article}\n    </article>'
+    if section == "home":
+        actions, _, rest = article.partition("\n</div>")
+        if actions.startswith('<div class="home-hero-actions">') and rest:
+            intro += f"\n{actions}\n</div>"
+            article = rest.strip()
+        body = article
+    elif section == "comparison":
+        heading_number = 0
+
+        def add_heading_anchor(match):
+            nonlocal heading_number
+            heading_number += 1
+            attributes = match[1]
+            if re.search(r'\sid=', attributes):
+                return match[0]
+            return f'<h2{attributes} id="comparaison-section-{heading_number}">'
+
+        article = re.sub(r'<h2\b([^>]*)>', add_heading_anchor, article)
+        body = f'<div class="comparison-layout">{contents(article)}<article class="content-main">{article}</article></div>'
+    elif section == "hub":
+        body = f'{directory(route, pages)}<article class="content-main">{article}</article>'
+    else:
+        body = f'<article class="content-main">{article}</article>'
+    trail = breadcrumbs(route, pages)
+    if trail:
+        trail = f"\n    {trail}"
     return f"""<!doctype html>
 <html lang="fr-FR">
 <head>
@@ -83,15 +168,18 @@ def render(route, page, pages, approved):
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
-  <header>
+  <header class="site-header">
     <a class="wordmark" href="/">Rangement Atelier</a>
     <nav aria-label="Navigation principale">
       {nav}
     </nav>
   </header>
-  <main id="contenu"{main_class}>
-    <h1>{title}</h1>
-    {intro}{related}
+  <main id="contenu" class="{section}-page">{trail}
+    <div class="page-hero">
+      <h1>{title}</h1>
+      {intro}
+    </div>
+    {body}{related}
   </main>
   <footer>
     {link("/methodologie/", "Méthodologie", route)}
