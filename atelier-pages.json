@@ -285,5 +285,12 @@
     "summary": "Choisissez entre un module d’outils, une mousse à découper et des séparateurs selon le contenu de vos tiroirs.",
     "links": [],
     "article": "organisation-tiroirs"
+  },
+  "/comparatifs/": {
+    "section": "hub",
+    "title": "Comparatifs de rangement d’atelier",
+    "summary": "Comparez les servantes, caisses, établis, rangements muraux, armoires et accessoires de tiroir selon la place et le travail à faire.",
+    "links": [],
+    "article": "comparatifs"
   }
 }

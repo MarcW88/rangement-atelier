@@ -58,7 +58,7 @@ def navigation(route, pages):
             <ul class="dropdown">{items}</ul>
           </details>
         </li>""")
-    groups.insert(1, f'<li class="nav-item">{link("/#comparatifs", "Comparatifs", route)}</li>')
+    groups.insert(1, f'<li class="nav-item">{link("/comparatifs/", "Comparatifs", route)}</li>')
     groups.append(f'<li class="nav-item">{link("/#periodes", "Temps forts", route)}</li>')
     return "\n".join(groups)
 
@@ -66,7 +66,7 @@ def navigation(route, pages):
 def footer_columns(route, pages):
     columns = (
         ("Équipements", EQUIPMENT.items()),
-        ("Guides et périodes", (("/guides/", "Guides pratiques"), ("/#periodes", "Temps forts"))),
+        ("Guides et périodes", (("/comparatifs/", "Comparatifs"), ("/guides/", "Guides pratiques"), ("/#periodes", "Temps forts"))),
         ("Le site", (("/methodologie/", "Méthodologie"), ("/transparence-affiliation/", "Transparence affiliation"))),
     )
     return "".join(
@@ -86,32 +86,46 @@ def breadcrumbs(route, pages):
         trail.append(("/equipements/", "Équipements"))
         if route != family:
             trail.append((family, EQUIPMENT[family]))
-    elif family == "/guides/" and family != route:
-        trail.append((family, "Guides"))
+    elif family in {"/guides/", "/comparatifs/"} and family != route:
+        trail.append((family, pages[family]["title"]))
     parents = "".join(f"<li>{link(url, label, route)}</li>" for url, label in trail if url in pages)
     return f"""<nav class="breadcrumbs" aria-label="Fil d’Ariane">
       <ol class="page-breadcrumb">{parents}<li aria-current="page">{escape(pages[route]["title"])}</li></ol>
     </nav>"""
 
 
-def directory(route, pages):
-    if route == "/equipements/":
-        children = [url for url in EQUIPMENT if url in pages]
-    else:
-        children = [
-            url for url in pages
-            if url.startswith(route) and url != route
-            and url.strip("/").count("/") == route.strip("/").count("/") + 1
-        ]
-    if not children:
-        return ""
-    entries = "".join(
+def directory_links(children, pages):
+    return "".join(
         f'<a class="hub-link" href="{escape(url, quote=True)}">'
         f'<span>{escape(pages[url]["title"])}</span><span class="hub-link-arrow" aria-hidden="true">→</span></a>'
         for url in children
     )
+
+
+def directory(route, pages):
+    if route == "/comparatifs/":
+        groups = []
+        comparisons = [url for url, page in pages.items() if page["section"] == "comparison"]
+        for prefix, label in [*EQUIPMENT.items(), ("/comparatifs/", "Face-à-face entre modèles")]:
+            children = [url for url in comparisons if url.startswith(prefix)]
+            if children:
+                groups.append(f'<section class="comparison-family"><h2>{escape(label)}</h2>'
+                              f'<div class="hub-grid">{directory_links(children, pages)}</div></section>')
+        entries = "\n".join(groups)
+    else:
+        if route == "/equipements/":
+            children = [url for url in EQUIPMENT if url in pages]
+        else:
+            children = [
+                url for url in pages
+                if url.startswith(route) and url != route
+                and url.strip("/").count("/") == route.strip("/").count("/") + 1
+            ]
+        entries = f'<div class="hub-grid">{directory_links(children, pages)}</div>' if children else ""
+    if not entries:
+        return ""
     return f"""<nav class="hub-directory" aria-label="Pages de la rubrique">
-      <div class="hub-grid">{entries}</div>
+      {entries}
     </nav>"""
 
 
