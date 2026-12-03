@@ -39,3 +39,7 @@ L’accueil répond désormais à la question « quel rangement choisir pour mon
 La [trace v1.7.1](../runs/home/accueil.json) détaille les cinq checklists et lie le PUBLISH_REVIEW au SHA-256 du HTML généré. L’accueil est un HUB dans `ignored_paths`. La CI Atelier contrôle la revue via `accueil.checks.json`.
 
 **PUBLISH_REVIEW éditorial · PASS — READY_FOR_HUMAN_VALIDATION.** Directive `noindex,follow` conservée.
+
+## Revue de la structure commune
+
+Le bandeau ouvre sur les familles et les guides. Les comparatifs reprennent les critères documentés dans Compactes, Panneaux perforés et Établis pliants. Le conseil périodes s’appuie sur le comparatif vide ou équipée et n’avance ni remise ni disponibilité. Les destinations, les ancres et la version mobile du menu sont contrôlées sur le rendu.

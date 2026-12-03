@@ -5,6 +5,7 @@ import json
 import re
 from html import escape, unescape
 from pathlib import Path
+from string import Template
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://rangement-atelier.fr"
@@ -42,16 +43,38 @@ def render_sitemap(approved):
 
 
 def navigation(route, pages):
-    families = "".join(
-        f"<li>{link(url, label, route)}</li>"
-        for url, label in EQUIPMENT.items() if url in pages
+    equipment = [("/equipements/", "Tous les équipements"), *EQUIPMENT.items()]
+    guides = [("/guides/", "Tous les guides")] + [
+        (url, page["title"]) for url, page in pages.items() if page["section"] == "guide"
+    ]
+    groups = []
+    for name, entries in (("Équipements", equipment), ("Guides pratiques", guides)):
+        items = "".join(
+            f'<li>{link(url, label, route)}</li>' for url, label in entries if url in pages
+        )
+        groups.append(f"""<li class="nav-item">
+          <details class="nav-group">
+            <summary class="nav-link">{name}</summary>
+            <ul class="dropdown">{items}</ul>
+          </details>
+        </li>""")
+    groups.insert(1, f'<li>{link("/#comparatifs", "Comparatifs", route)}</li>')
+    groups.append(f'<li>{link("/#periodes", "Temps forts", route)}</li>')
+    return "\n".join(groups)
+
+
+def footer_columns(route, pages):
+    columns = (
+        ("Équipements", EQUIPMENT.items()),
+        ("Guides et périodes", (("/guides/", "Guides pratiques"), ("/#periodes", "Temps forts"))),
+        ("Le site", (("/methodologie/", "Méthodologie"), ("/transparence-affiliation/", "Transparence affiliation"))),
     )
-    return f"""<details class="nav-item equipment-menu">
-        <summary class="nav-link">Équipements</summary>
-        <ul class="dropdown"><li>{link("/equipements/", "Tous les équipements", route)}</li>{families}</ul>
-      </details>
-      {link("/guides/", "Guides", route)}
-      {link("/methodologie/", "Méthodologie", route)}"""
+    return "".join(
+        f'<div class="footer-col"><h2>{title}</h2>' + "".join(
+            link(url, label, route) for url, label in entries if url in pages or url.startswith("/#")
+        ) + "</div>"
+        for title, entries in columns
+    )
 
 
 def breadcrumbs(route, pages):
@@ -123,14 +146,17 @@ def render(route, page, pages, approved):
       </ul>
     </section>"""
     section = page["section"]
-    intro = f'<p class="intro">{description}</p>'
+    intro = f'<p class="intro lead">{description}</p>'
+    if page.get("reviewed_on"):
+        reviewed_on = escape(page["reviewed_on"])
+        intro += f'<p class="page-meta">Vérifié le <time datetime="{reviewed_on}">{reviewed_on}</time></p>'
     article = ""
     if "article" in page:
         source = ROOT / ".content" / "pages" / f'{page["article"]}.html'
         article = source.read_text(encoding="utf-8").strip()
     if section == "home":
         actions, _, rest = article.partition("\n</div>")
-        if actions.startswith('<div class="home-hero-actions">') and rest:
+        if actions.startswith('<div class="hero-actions home-hero-actions">') and rest:
             intro += f"\n{actions}\n</div>"
             article = rest.strip()
         body = article
@@ -154,45 +180,23 @@ def render(route, page, pages, approved):
     trail = breadcrumbs(route, pages)
     hero = f'<div class="page-hero"><div class="container">{trail}<h1>{title}</h1>{intro}</div></div>'
     if section == "home":
-        hero = f"""<div class="hero home-hero"><div class="container">
+        hero = f"""<section class="hero home-hero"><div class="container">
           <div class="hero-inner home-hero-grid">
-            <div class="home-hero-copy"><h1 class="hero-title">{title}</h1>{intro}</div>
+            <div class="hero-content home-hero-copy"><h1 class="hero-title">{title}</h1>{intro}</div>
             <figure class="home-hero-visual"><img src="/assets/atelier-hero.webp" width="1200" height="800" alt="Établi, outils suspendus et servante à tiroirs dans un garage"></figure>
           </div>
-        </div></div>"""
-    return f"""<!doctype html>
-<html lang="fr-FR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="{description}">
-  <meta name="robots" content="{robots_for(route, approved)}">
-  <link rel="canonical" href="{canonical}">
-  <link rel="alternate" hreflang="fr-FR" href="{canonical}">
-  <link rel="stylesheet" href="/atelier.css">
-  <title>{title}{' | Rangement Atelier' if route != '/' else ''}</title>
-</head>
-<body>
-  <a class="skip" href="#contenu">Aller au contenu</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="wordmark site-logo" href="/">Rangement Atelier</a>
-      <nav aria-label="Navigation principale">
-        {nav}
-      </nav>
-    </div>
-  </header>
-  <main id="contenu" class="{section}-page">
-    {hero}
-    <div class="container page-body">{body}{related}</div>
-  </main>
-  <footer>
-    {link("/methodologie/", "Méthodologie", route)}
-    {link("/transparence-affiliation/", "Transparence affiliation", route)}
-  </footer>
-</body>
-</html>
-"""
+        </div></section>"""
+    template = Template((ROOT / "templates" / "page.html").read_text(encoding="utf-8"))
+    if section == "home":
+        body = f"{body}{related}"
+    else:
+        body = f'<div class="container page-body">{body}{related}</div>'
+    return template.substitute(
+        title=title if route == "/" else f"{title} | Rangement Atelier",
+        description=description, canonical=canonical, robots=robots_for(route, approved),
+        navigation=nav, section=section, hero=hero, body=body,
+        footer=footer_columns(route, pages),
+    )
 
 
 def main():

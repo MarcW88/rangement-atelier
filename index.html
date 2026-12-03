@@ -8,35 +8,46 @@
   <link rel="canonical" href="https://rangement-atelier.fr/">
   <link rel="alternate" hreflang="fr-FR" href="https://rangement-atelier.fr/">
   <link rel="stylesheet" href="/atelier.css">
+  <script src="/assets/site-navigation.js" defer></script>
   <title>Rangement d’atelier et de garage</title>
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="wordmark site-logo" href="/">Rangement Atelier</a>
+      <a class="site-logo" href="/">Rangement Atelier</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-navigation" hidden>Menu</button>
       <nav aria-label="Navigation principale">
-        <details class="nav-item equipment-menu">
-        <summary class="nav-link">Équipements</summary>
-        <ul class="dropdown"><li><a href="/equipements/">Tous les équipements</a></li><li><a href="/servantes-atelier/">Servantes d’atelier</a></li><li><a href="/coffres-outils/">Coffres et caisses</a></li><li><a href="/etablis-atelier/">Établis d’atelier</a></li><li><a href="/rangement-mural/">Rangement mural</a></li><li><a href="/armoires-atelier/">Armoires d’atelier</a></li><li><a href="/organisation-tiroirs/">Organisation des tiroirs</a></li></ul>
-      </details>
-      <a href="/guides/">Guides</a>
-      <a href="/methodologie/">Méthodologie</a>
+        <ul id="site-navigation" class="site-nav"><li class="nav-item">
+          <details class="nav-group">
+            <summary class="nav-link">Équipements</summary>
+            <ul class="dropdown"><li><a href="/equipements/">Tous les équipements</a></li><li><a href="/servantes-atelier/">Servantes d’atelier</a></li><li><a href="/coffres-outils/">Coffres et caisses</a></li><li><a href="/etablis-atelier/">Établis d’atelier</a></li><li><a href="/rangement-mural/">Rangement mural</a></li><li><a href="/armoires-atelier/">Armoires d’atelier</a></li><li><a href="/organisation-tiroirs/">Organisation des tiroirs</a></li></ul>
+          </details>
+        </li>
+<li><a href="/#comparatifs">Comparatifs</a></li>
+<li class="nav-item">
+          <details class="nav-group">
+            <summary class="nav-link">Guides pratiques</summary>
+            <ul class="dropdown"><li><a href="/guides/">Tous les guides</a></li><li><a href="/guides/mesurer-emplacement-servante/">Mesurer l’emplacement d’une servante</a></li><li><a href="/guides/compatibilite-modules-servante/">Vérifier la compatibilité des modules de servante</a></li></ul>
+          </details>
+        </li>
+<li><a href="/#periodes">Temps forts</a></li></ul>
       </nav>
     </div>
   </header>
   <main id="contenu" class="home-page">
-    <div class="hero home-hero"><div class="container">
+    <section class="hero home-hero"><div class="container">
           <div class="hero-inner home-hero-grid">
-            <div class="home-hero-copy"><h1 class="hero-title">Rangement d’atelier et de garage</h1><p class="intro">Des guides et des comparatifs pour ranger vos outils dans le garage ou l’atelier, selon la place disponible et la façon dont vous les utilisez.</p>
-<div class="home-hero-actions">
+            <div class="hero-content home-hero-copy"><h1 class="hero-title">Rangement d’atelier et de garage</h1><p class="intro lead">Des guides et des comparatifs pour ranger vos outils dans le garage ou l’atelier, selon la place disponible et la façon dont vous les utilisez.</p>
+<div class="hero-actions home-hero-actions">
   <a class="home-primary" href="#choisir">Choisir un rangement</a>
   <a href="/guides/">Parcourir les guides pratiques</a>
 </div></div>
             <figure class="home-hero-visual"><img src="/assets/atelier-hero.webp" width="1200" height="800" alt="Établi, outils suspendus et servante à tiroirs dans un garage"></figure>
           </div>
-        </div></div>
-    <div class="container page-body"><section class="home-section home-section-tint" aria-labelledby="choisir">
+        </div></section>
+    <section class="section section--alt" aria-labelledby="choisir">
+  <div class="container">
   <h2 id="choisir">Quel rangement convient à votre atelier ?</h2>
   <ul class="home-paths">
     <li>
@@ -70,9 +81,11 @@
       <a href="/organisation-tiroirs/separateurs/">Comparer les séparateurs de tiroirs</a>
     </li>
   </ul>
+  </div>
 </section>
 
-<section class="home-section" aria-labelledby="verifications">
+<section class="section section--white" aria-labelledby="verifications">
+  <div class="container">
   <h2 id="verifications">Deux vérifications si vous choisissez une servante</h2>
   <div class="home-feature">
     <div>
@@ -86,17 +99,48 @@
       <a href="/guides/compatibilite-modules-servante/">Vérifier la compatibilité des modules</a>
     </div>
   </div>
+  </div>
 </section>
 
-<section class="home-section" aria-labelledby="preuves">
+<section class="section section--alt" aria-labelledby="comparatifs">
+  <div class="container">
+    <div class="section-heading">
+      <h2 id="comparatifs">Les comparatifs pour passer au choix</h2>
+      <p>Commencez par la contrainte qui peut éliminer un équipement.</p>
+    </div>
+    <div class="home-feature comparison-links">
+      <a href="/servantes-atelier/compactes/"><strong>Servantes compactes</strong><span>La profondeur disponible et l’ouverture du tiroir.</span></a>
+      <a href="/rangement-mural/panneaux-perfores/"><strong>Panneaux perforés</strong><span>La place pour décrocher les outils.</span></a>
+      <a href="/etablis-atelier/pliants/"><strong>Établis pliants</strong><span>Le serrage et la place une fois replié.</span></a>
+    </div>
+    <p><a href="/equipements/">Parcourir les comparatifs par famille</a></p>
+  </div>
+</section>
+
+<section class="section section--white" aria-labelledby="periodes">
+  <div class="container">
+    <div class="section-heading">
+      <h2 id="periodes">Temps forts pour équiper l’atelier</h2>
+      <p>Repérez les modèles qui répondent à vos mesures avant de comparer les offres.</p>
+    </div>
+    <div class="home-feature comparison-links">
+      <div><h3>Soldes</h3><p>Relevez la référence et les accessoires inclus pour comparer deux offres complètes.</p></div>
+      <div><h3>Black Friday</h3><p>Comparez le prix livré du meuble seul et celui d’un lot avec l’outillage qu’il vous faut.</p></div>
+    </div>
+    <p><a href="/servantes-atelier/vides-ou-equipees/">Comparer le coût d’une servante vide ou équipée</a></p>
+  </div>
+</section>
+
+<section class="section section--white" aria-labelledby="preuves">
+  <div class="container">
   <h2 id="preuves">Comment lire les comparatifs</h2>
   <p class="home-lead">Une cote donnée pour un meuble fermé ne renseigne pas sur la place à laisser devant un tiroir ouvert. La méthodologie explique comment lire les mesures annoncées par les fabricants et repérer celles qui restent à confirmer.</p>
   <a href="/methodologie/">Lire la méthodologie des comparatifs</a>
-</section></div>
+  </div>
+</section>
   </main>
-  <footer>
-    <a href="/methodologie/">Méthodologie</a>
-    <a href="/transparence-affiliation/">Transparence affiliation</a>
+  <footer class="site-footer">
+    <div class="container footer-inner"><div class="footer-col"><h2>Équipements</h2><a href="/servantes-atelier/">Servantes d’atelier</a><a href="/coffres-outils/">Coffres et caisses</a><a href="/etablis-atelier/">Établis d’atelier</a><a href="/rangement-mural/">Rangement mural</a><a href="/armoires-atelier/">Armoires d’atelier</a><a href="/organisation-tiroirs/">Organisation des tiroirs</a></div><div class="footer-col"><h2>Guides et périodes</h2><a href="/guides/">Guides pratiques</a><a href="/#periodes">Temps forts</a></div><div class="footer-col"><h2>Le site</h2><a href="/methodologie/">Méthodologie</a><a href="/transparence-affiliation/">Transparence affiliation</a></div></div>
   </footer>
 </body>
 </html>

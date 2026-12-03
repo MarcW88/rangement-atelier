@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr-FR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="$description">
+  <meta name="robots" content="$robots">
+  <link rel="canonical" href="$canonical">
+  <link rel="alternate" hreflang="fr-FR" href="$canonical">
+  <link rel="stylesheet" href="/atelier.css">
+  <script src="/assets/site-navigation.js" defer></script>
+  <title>$title</title>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="/">Rangement Atelier</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-navigation" hidden>Menu</button>
+      <nav aria-label="Navigation principale">
+        <ul id="site-navigation" class="site-nav">$navigation</ul>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu" class="${section}-page">
+    $hero
+    $body
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">$footer</div>
+  </footer>
+</body>
+</html>

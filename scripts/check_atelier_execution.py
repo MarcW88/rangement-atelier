@@ -10,6 +10,7 @@ NAVIGATION = re.compile(
     r' aria-label="[^"]+")>.*?</nav>',
     re.DOTALL,
 )
+FOOTER = re.compile(r'<footer(?: class="site-footer")?>.*?</footer>', re.DOTALL)
 ROBOTS = re.compile(r'<meta name="robots" content="(?:noindex|index),follow">')
 
 
@@ -22,7 +23,7 @@ def main():
 
     def article_signature(html):
         # The build check validates the generated navigation and publication policy.
-        return signature(ROBOTS.sub("", NAVIGATION.sub("", html)))
+        return signature(ROBOTS.sub("", FOOTER.sub("", NAVIGATION.sub("", html))))
 
     shared.editorial_signature = article_signature
     return shared.main()

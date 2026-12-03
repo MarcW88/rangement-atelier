@@ -411,3 +411,76 @@ footer { display: flex; flex-wrap: wrap; gap: 1rem; max-width: var(--max-width);
 }
 
 .table-wrap thead { background: var(--color-bg-alt); }
+
+/* Shell and homepage sections use the Bloc-notes numériques page structure. */
+.site-header .header-inner { justify-content: space-between; }
+.site-header .site-nav {
+  display: flex;
+  align-items: center;
+  gap: .3rem 1.25rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.site-header [hidden] { display: none; }
+.nav-group summary { cursor: pointer; display: list-item; }
+.nav-group .dropdown {
+  list-style: none;
+  margin: 0;
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+.burger {
+  font: inherit;
+  font-weight: 670;
+  color: var(--color-primary);
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: .35rem .75rem;
+  cursor: pointer;
+}
+.section { padding-block: clamp(2rem, 5vw, 4.5rem); }
+.section--alt { background: var(--color-bg-alt); }
+.section--white { background: var(--color-white); }
+.section-heading { max-width: 66ch; margin-bottom: 1.35rem; }
+.section h2 { margin-top: 0; font-size: clamp(1.55rem, 3vw, 2.4rem); }
+.section h3 { margin: 0; }
+.section .home-paths { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+.comparison-links > * {
+  display: block;
+  padding: 1.05rem;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+.comparison-links span { display: block; margin-top: .35rem; color: var(--color-text-muted); }
+.comparison-links p { margin-bottom: 0; }
+.page-meta {
+  color: var(--color-text-muted);
+  font-size: .85rem;
+}
+.site-footer {
+  display: block;
+  max-width: none;
+  padding: 2.5rem 0;
+  background: var(--color-bg-alt);
+}
+.footer-inner {
+  display: grid;
+  grid-template-columns: minmax(12rem, 1.7fr) repeat(2, minmax(8rem, 1fr));
+  gap: 1.5rem 2rem;
+}
+.footer-col h2 { font-size: 1rem; margin: 0 0 .65rem; }
+.footer-col a { display: block; width: fit-content; margin-bottom: .3rem; }
+@media (max-width: 48rem) {
+  .site-header { height: auto; position: relative; }
+  .header-inner { flex-wrap: wrap; padding-block: .65rem; }
+  .site-header nav { flex: 1 0 100%; }
+  .site-header .site-nav { flex-direction: column; align-items: stretch; width: 100%; }
+  .site-header nav:has([hidden]) { display: none; }
+  .nav-group .dropdown { position: static; box-shadow: none; min-width: 0; }
+  .site-header .site-nav > li > a { display: inline-block; padding: .45rem .75rem; }
+  .footer-inner { grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+}

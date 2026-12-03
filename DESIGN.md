@@ -115,3 +115,7 @@ Une page est visuellement validée si :
 Les composants d’en-tête, de navigation, de hero, de largeur de page et de sommaire reprennent le HTML et le CSS d’Aspirateurs chantier au commit `a803990`. La palette, la photo d’accueil générée pour Atelier et les choix d’équipement sont propres au site.
 
 Pour vérifier une modification de gabarit, capturer au minimum l’accueil, un hub et un comparatif sur desktop et mobile avec `run-visual-review.mjs`. Examiner la lisibilité du premier écran, l’ouverture du menu, le placement du sommaire et le débordement des tableaux.
+
+### Structure commune des pages
+
+Le gabarit `templates/page.html` reprend l’organisation du site Bloc-notes numériques : en-tête partagé, navigation de rubrique, bouton mobile, bandeau d’accueil, bandes éditoriales et pied de page en colonnes. Les pages intérieures reprennent les composants de lecture d’Aspirateurs chantier. Le générateur produit toutes les routes à partir de ce gabarit. Le menu peut aussi fonctionner sans JavaScript grâce aux éléments `details`. Les dates affichées proviennent uniquement d’une valeur `reviewed_on` renseignée dans la page. Les périodes de l’accueil sont des repères d’achat.
