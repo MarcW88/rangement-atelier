@@ -37,7 +37,7 @@
 | /usages/atelier-velo/ | usage | usage-analysis-workflow | usage-content-workflow | création | À FAIRE | — |
 | /usages/atelier-mobile/ | usage | usage-analysis-workflow | usage-content-workflow | création | À FAIRE | — |
 | /usages/atelier-sans-place-au-sol/ | usage | usage-analysis-workflow | usage-content-workflow | création | À FAIRE | — |
-| /marques/ | HUB | — | — | render_command du site | HUB | Hub à créer. Revue manuelle des liens et des destinations déjà générées. |
+| /marques/ | HUB | — | — | render_command du site | HUB | Hub généré et relié au menu. Oriente vers les références documentées dans les comparatifs. |
 | /marques/einhell/ | brand | brand-analysis-workflow | brand-content-workflow | création | À FAIRE | — |
 | /marques/scheppach/ | brand | brand-analysis-workflow | brand-content-workflow | création | À FAIRE | — |
 | /marques/ks-tools/ | brand | brand-analysis-workflow | brand-content-workflow | création | À FAIRE | — |

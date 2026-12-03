@@ -299,5 +299,12 @@
     "summary": "Partez du travail à faire et de la place disponible pour choisir un rangement adapté à votre garage, à votre établi ou à vos déplacements.",
     "links": [],
     "article": "usages"
+  },
+  "/marques/": {
+    "section": "hub",
+    "title": "Marques de rangement d’atelier",
+    "summary": "Retrouvez les marques et les références citées dans nos comparatifs de servantes, de caisses et d’équipements d’atelier.",
+    "links": [],
+    "article": "marques"
   }
 }
