@@ -12,6 +12,7 @@
     ".content/pages/armoires-atelier.html",
     ".content/pages/organisation-tiroirs.html",
     ".content/pages/comparatifs.html",
+    ".content/pages/usages.html",
     "indexable-routes.json"
   ],
   "guide": {

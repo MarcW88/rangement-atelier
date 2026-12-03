@@ -31,7 +31,7 @@
 | /comparatifs/coffres-outils-empilables/ | comparison | comparison-analysis-workflow | comparison-content-workflow | — | DOUBLON | Intention déjà couverte par `/coffres-outils/caisses-empilables/`. Décider si l’URL indexable reste en place ou fait l’objet d’une migration avec redirection. |
 | /comparatifs/etabli-pliant/ | comparison | comparison-analysis-workflow | comparison-content-workflow | — | DOUBLON | Intention déjà couverte par `/etablis-atelier/pliants/`. Décider si l’URL indexable reste en place ou fait l’objet d’une migration avec redirection. |
 | /comparatifs/panneau-perfore-atelier/ | comparison | comparison-analysis-workflow | comparison-content-workflow | — | DOUBLON | Intention déjà couverte par `/rangement-mural/panneaux-perfores/`. Décider si l’URL indexable reste en place ou fait l’objet d’une migration avec redirection. |
-| /usages/ | HUB | — | — | render_command du site | HUB | Hub à créer. Revue manuelle des liens et des destinations déjà générées. |
+| /usages/ | HUB | — | — | render_command du site | HUB | Hub généré et relié au menu. Cinq situations renvoient aux ressources disponibles. |
 | /usages/petit-garage/ | usage | usage-analysis-workflow | usage-content-workflow | création | À FAIRE | — |
 | /usages/atelier-mecanique-auto/ | usage | usage-analysis-workflow | usage-content-workflow | création | À FAIRE | — |
 | /usages/atelier-velo/ | usage | usage-analysis-workflow | usage-content-workflow | création | À FAIRE | — |
