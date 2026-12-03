@@ -23,3 +23,15 @@ menu.addEventListener('keydown', (event) => {
     toggle.focus();
   }
 });
+
+menu.addEventListener('click', (event) => {
+  const link = event.target.closest('a[href]');
+  if (!mobile.matches || !link) return;
+  const url = new URL(link.href);
+  if (url.origin !== location.origin || url.pathname !== location.pathname || !url.hash) return;
+  const target = document.getElementById(url.hash.slice(1));
+  if (!target) return;
+  updateMenu(false);
+  target.setAttribute('tabindex', '-1');
+  target.focus({ preventScroll: true });
+});
