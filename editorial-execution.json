@@ -13,6 +13,7 @@
     ".content/pages/organisation-tiroirs.html",
     ".content/pages/comparatifs.html",
     ".content/pages/usages.html",
+    ".content/pages/marques.html",
     "indexable-routes.json"
   ],
   "guide": {

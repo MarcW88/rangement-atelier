@@ -60,6 +60,7 @@ def navigation(route, pages):
         </li>""")
     groups.insert(1, f'<li class="nav-item">{link("/comparatifs/", "Comparatifs", route)}</li>')
     groups.insert(2, f'<li class="nav-item">{link("/usages/", "Par usage", route)}</li>')
+    groups.insert(3, f'<li class="nav-item">{link("/marques/", "Marques", route)}</li>')
     groups.append(f'<li class="nav-item">{link("/#periodes", "Temps forts", route)}</li>')
     return "\n".join(groups)
 
@@ -67,7 +68,7 @@ def navigation(route, pages):
 def footer_columns(route, pages):
     columns = (
         ("Équipements", EQUIPMENT.items()),
-        ("Guides et périodes", (("/comparatifs/", "Comparatifs"), ("/usages/", "Par usage"), ("/guides/", "Guides pratiques"), ("/#periodes", "Temps forts"))),
+        ("Guides et périodes", (("/comparatifs/", "Comparatifs"), ("/usages/", "Par usage"), ("/marques/", "Marques"), ("/guides/", "Guides pratiques"), ("/#periodes", "Temps forts"))),
         ("Le site", (("/methodologie/", "Méthodologie"), ("/transparence-affiliation/", "Transparence affiliation"))),
     )
     return "".join(
@@ -87,7 +88,7 @@ def breadcrumbs(route, pages):
         trail.append(("/equipements/", "Équipements"))
         if route != family:
             trail.append((family, EQUIPMENT[family]))
-    elif family in {"/guides/", "/comparatifs/", "/usages/"} and family != route:
+    elif family in {"/guides/", "/comparatifs/", "/usages/", "/marques/"} and family != route:
         trail.append((family, pages[family]["title"]))
     parents = "".join(f"<li>{link(url, label, route)}</li>" for url, label in trail if url in pages)
     return f"""<nav class="breadcrumbs" aria-label="Fil d’Ariane">

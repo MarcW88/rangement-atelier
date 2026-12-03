@@ -1,0 +1,19 @@
+{
+  "url": "/marques/",
+  "sha256": "6b83b76b02499f8e6d0fcad78056c0e8fa61d40d6ff787f29cfa423fabc0b67b",
+  "workflow": "content-and-copy",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "Le lecteur connaît une marque ou une référence.",
+    "preuves": "Relit les références et la portée des comparatifs.",
+    "brief_et_plan": "Sépare servantes, modules et caisses.",
+    "redaction": "Rédige le parcours selon le type de rangement.",
+    "fact-check": "Vérifie l’orthographe des références et leurs pages.",
+    "humanizer": "Relit les titres et les trois groupes.",
+    "general-writing": "Relit les références et les verbes d’action.",
+    "anti-ai-slop": "Recherche les classements arbitraires et les promesses sur les marques.",
+    "maillage": "Vérifie destinations, menu et pied de page.",
+    "seo-et-qa": "Relit les liens, références et blocs du rendu.",
+    "revue-finale": "Relit le HTML avant validation."
+  }
+}
