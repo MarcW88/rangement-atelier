@@ -313,5 +313,14 @@
     "summary": "Retrouvez une référence de servante et les données déjà documentées dans les comparatifs, des cotes du meuble au contenu des tiroirs.",
     "links": [],
     "article": "modeles"
+  },
+  "/comparatifs/einhell-tc-tw-100-vs-tc-tw-150/": {
+    "section": "comparison",
+    "title": "Einhell TC-TW 100 ou TC-TW 150",
+    "summary": "Comparez les tiroirs et l’encombrement des deux servantes Einhell pour savoir laquelle peut recevoir vos coffrets et trouver sa place dans votre atelier.",
+    "links": [
+      "/comparatifs/"
+    ],
+    "article": "einhell-tc-tw-100-vs-tc-tw-150"
   }
 }

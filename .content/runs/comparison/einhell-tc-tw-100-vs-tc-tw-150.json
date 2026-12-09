@@ -1,0 +1,914 @@
+{
+  "workflow": "comparison-content-workflow",
+  "type": "HEAD_TO_HEAD",
+  "context": {
+    "usage-context": true
+  },
+  "steps": [
+    {
+      "name": "seo-keyword",
+      "status": "OK",
+      "checked": "La recherche sur les deux références remonte les catalogues et les fiches techniques.",
+      "corrected": "Traite le choix entre les deux Einhell par répartition des tiroirs. Le comparatif des compactes conserve son périmètre.",
+      "evidence": ".content/briefs/einhell-tc-tw-100-vs-tc-tw-150.md"
+    },
+    {
+      "name": "jobs-to-be-done",
+      "status": "OK",
+      "checked": "Le lecteur veut transférer ses outils dans un meuble qui tient dans son garage.",
+      "corrected": "Le verdict part des coffrets à ranger et du passage à préserver.",
+      "evidence": ".content/briefs/einhell-tc-tw-100-vs-tc-tw-150.md"
+    },
+    {
+      "name": "evidence-based-reviews",
+      "status": "OK",
+      "checked": "Compare les deux références et leurs données dans les catalogues 2025 et 2026.",
+      "corrected": "Attribue les données au fabricant.",
+      "evidence": ".content/briefs/einhell-tc-tw-100-vs-tc-tw-150.md"
+    },
+    {
+      "name": "evidence-register",
+      "status": "OK",
+      "checked": "Les deux documents concordent sur les profondeurs et divergent sur des cotes du 100.",
+      "corrected": "Conserve les divergences et indique les informations manquantes.",
+      "evidence": ".content/briefs/einhell-tc-tw-100-vs-tc-tw-150.md"
+    },
+    {
+      "name": "affiliate-value",
+      "status": "OK",
+      "checked": "Cherche ce que la fiche seule ne dit pas sur la répartition des outils.",
+      "corrected": "Ajoute un relevé à effectuer avant achat.",
+      "evidence": ".content/briefs/einhell-tc-tw-100-vs-tc-tw-150.md"
+    },
+    {
+      "name": "comparison-decision",
+      "status": "OK",
+      "checked": "Compare la profondeur et la répartition des tiroirs selon la destination du meuble.",
+      "corrected": "Propose deux choix conditionnels.",
+      "evidence": ".content/briefs/einhell-tc-tw-100-vs-tc-tw-150.md"
+    },
+    {
+      "name": "brief",
+      "status": "OK",
+      "checked": "Prévoit une réponse courte, le tri des outils et le contrôle de l’encombrement.",
+      "corrected": "Les données de chaque référence sont vérifiables.",
+      "evidence": ".content/briefs/einhell-tc-tw-100-vs-tc-tw-150.md"
+    },
+    {
+      "name": "writing",
+      "status": "OK",
+      "checked": "Relit le transfert des coffrets et la cote en position ouverte.",
+      "corrected": "Sépare clairement le choix de distribution des mesures d’encombrement.",
+      "evidence": ".content/pages/einhell-tc-tw-100-vs-tc-tw-150.html"
+    },
+    {
+      "name": "fact-check",
+      "status": "OK",
+      "checked": "Vérifie les deux références, le nombre de tiroirs, leur répartition et les différences de cotes.",
+      "corrected": "Les deux hauteurs annoncées du grand tiroir restent visibles.",
+      "evidence": ".content/briefs/einhell-tc-tw-100-vs-tc-tw-150.md",
+      "findings": {
+        "claim-01": {
+          "status": "ABSENT"
+        },
+        "claim-02": {
+          "status": "ABSENT"
+        },
+        "claim-03": {
+          "status": "ABSENT"
+        },
+        "claim-04": {
+          "status": "ABSENT"
+        },
+        "claim-05": {
+          "status": "ABSENT"
+        },
+        "claim-06": {
+          "status": "CONSERVÉ",
+          "raison": "Les dimensions et répartition des tiroirs sont attribuées aux catalogues."
+        },
+        "claim-07": {
+          "status": "ABSENT"
+        },
+        "claim-08": {
+          "status": "ABSENT"
+        },
+        "claim-09": {
+          "status": "ABSENT"
+        },
+        "claim-10": {
+          "status": "CONSERVÉ",
+          "raison": "Les références 4510170 et 4510151 sont données avec chaque modèle."
+        },
+        "claim-11": {
+          "status": "ABSENT"
+        },
+        "claim-12": {
+          "status": "ABSENT"
+        },
+        "claim-13": {
+          "status": "ABSENT"
+        },
+        "claim-14": {
+          "status": "ABSENT"
+        },
+        "source-01": {
+          "status": "ABSENT"
+        },
+        "source-02": {
+          "status": "ABSENT"
+        },
+        "source-03": {
+          "status": "ABSENT"
+        },
+        "source-04": {
+          "status": "ABSENT"
+        },
+        "source-05": {
+          "status": "ABSENT"
+        },
+        "source-06": {
+          "status": "ABSENT"
+        },
+        "review-01": {
+          "status": "CONSERVÉ",
+          "raison": "Les affirmations chiffrées sont regroupées dans le registre."
+        },
+        "review-02": {
+          "status": "ABSENT"
+        },
+        "review-03": {
+          "status": "CONSERVÉ",
+          "raison": "Les catalogues du fabricant sont liés en bas de page."
+        },
+        "review-04": {
+          "status": "CONSERVÉ",
+          "raison": "455 moins 330 donne 125 mm. 260 moins 240 donne 20 mm."
+        },
+        "review-05": {
+          "status": "ABSENT"
+        },
+        "review-06": {
+          "status": "CONSERVÉ",
+          "raison": "L’ouverture et les cotes intérieures utiles restent à vérifier."
+        },
+        "experience-01": {
+          "status": "ABSENT"
+        },
+        "experience-02": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "humanizer",
+      "status": "OK",
+      "checked": "Relit l’ouverture, les conditions et les fins de blocs.",
+      "corrected": "La comparaison part des outils et des coffrets que le lecteur a déjà.",
+      "evidence": ".content/pages/einhell-tc-tw-100-vs-tc-tw-150.html",
+      "findings": {
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "ABSENT"
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "ABSENT"
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "ABSENT"
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "pattern-25": {
+          "status": "ABSENT"
+        },
+        "pattern-26": {
+          "status": "ABSENT"
+        },
+        "pattern-27": {
+          "status": "ABSENT"
+        },
+        "pattern-28": {
+          "status": "ABSENT"
+        },
+        "pattern-29": {
+          "status": "CONSERVÉ",
+          "raison": "Les titres distinguent le tri des outils et l’encombrement fermé."
+        },
+        "pattern-30": {
+          "status": "ABSENT"
+        },
+        "pattern-31": {
+          "status": "ABSENT"
+        },
+        "pattern-32": {
+          "status": "ABSENT"
+        },
+        "pattern-33": {
+          "status": "ABSENT"
+        },
+        "pattern-34": {
+          "status": "ABSENT"
+        },
+        "pattern-35": {
+          "status": "ABSENT"
+        },
+        "pattern-36": {
+          "status": "ABSENT"
+        },
+        "pattern-37": {
+          "status": "ABSENT"
+        },
+        "pattern-38": {
+          "status": "ABSENT"
+        },
+        "pattern-39": {
+          "status": "CONSERVÉ",
+          "raison": "Chaque bloc se termine par une mesure ou un parcours utile."
+        }
+      }
+    },
+    {
+      "name": "general-writing",
+      "status": "OK",
+      "checked": "Relit les cotes et les termes pouvant donner une fausse impression de compatibilité.",
+      "corrected": "Réserve la conclusion au meuble dont la cote a été confirmée.",
+      "evidence": ".content/pages/einhell-tc-tw-100-vs-tc-tw-150.html",
+      "findings": {
+        "principle-01": {
+          "status": "ABSENT"
+        },
+        "principle-02": {
+          "status": "ABSENT"
+        },
+        "principle-03": {
+          "status": "ABSENT"
+        },
+        "principle-04": {
+          "status": "ABSENT"
+        },
+        "principle-05": {
+          "status": "ABSENT"
+        },
+        "principle-06": {
+          "status": "ABSENT"
+        },
+        "principle-07": {
+          "status": "ABSENT"
+        },
+        "principle-08": {
+          "status": "ABSENT"
+        },
+        "principle-09": {
+          "status": "ABSENT"
+        },
+        "principle-10": {
+          "status": "ABSENT"
+        },
+        "principle-11": {
+          "status": "CONSERVÉ",
+          "raison": "Le coffret fermé et le module chargé rendent le geste explicite."
+        },
+        "principle-12": {
+          "status": "CONSERVÉ",
+          "raison": "Les deux valeurs divergentes du grand tiroir restent indiquées."
+        },
+        "principle-13": {
+          "status": "ABSENT"
+        },
+        "principle-14": {
+          "status": "ABSENT"
+        },
+        "principle-15": {
+          "status": "ABSENT"
+        },
+        "principle-16": {
+          "status": "ABSENT"
+        },
+        "word-rule-01": {
+          "status": "ABSENT"
+        },
+        "word-rule-02": {
+          "status": "ABSENT"
+        },
+        "word-rule-03": {
+          "status": "ABSENT"
+        },
+        "word-rule-04": {
+          "status": "ABSENT"
+        },
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "ABSENT"
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "ABSENT"
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "ABSENT"
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-01": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-02": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-03": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-04": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-05": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-06": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-07": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-08": {
+          "status": "ABSENT"
+        },
+        "clarity-01": {
+          "status": "ABSENT"
+        },
+        "clarity-02": {
+          "status": "ABSENT"
+        },
+        "clarity-03": {
+          "status": "ABSENT"
+        },
+        "clarity-04": {
+          "status": "ABSENT"
+        },
+        "clarity-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-01": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-02": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-03": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-04": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-06": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-07": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-08": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-09": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-10": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-11": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-12": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-13": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-14": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-15": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-16": {
+          "status": "CONSERVÉ",
+          "raison": "Titres, chapô et ancres relus sur le rendu."
+        },
+        "slop-patterns-17": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-18": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-19": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-20": {
+          "status": "ABSENT"
+        },
+        "final-read-01": {
+          "status": "ABSENT"
+        },
+        "final-read-02": {
+          "status": "ABSENT"
+        },
+        "final-read-03": {
+          "status": "ABSENT"
+        },
+        "final-read-04": {
+          "status": "ABSENT"
+        },
+        "final-read-05": {
+          "status": "ABSENT"
+        },
+        "final-read-06": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "anti-ai-slop",
+      "status": "OK",
+      "checked": "Vérifie la différence avec le comparatif Compactes et l’absence de classement artificiel.",
+      "corrected": "L’inventaire des outils précède la vérification de l’encombrement.",
+      "evidence": ".content/pages/einhell-tc-tw-100-vs-tc-tw-150.html",
+      "findings": {
+        "review-rule-01": {
+          "status": "ABSENT"
+        },
+        "review-rule-02": {
+          "status": "ABSENT"
+        },
+        "review-rule-03": {
+          "status": "ABSENT"
+        },
+        "review-rule-04": {
+          "status": "CONSERVÉ",
+          "raison": "Les cas d’usage sont liés aux groupes de tiroirs."
+        },
+        "review-rule-05": {
+          "status": "ABSENT"
+        },
+        "review-rule-06": {
+          "status": "ABSENT"
+        },
+        "workflow-check-01": {
+          "status": "CONSERVÉ",
+          "raison": "La décision et les données nécessaires sont dans le brief."
+        },
+        "workflow-check-02": {
+          "status": "ABSENT"
+        },
+        "workflow-check-03": {
+          "status": "ABSENT"
+        },
+        "workflow-check-04": {
+          "status": "ABSENT"
+        },
+        "workflow-check-05": {
+          "status": "ABSENT"
+        },
+        "workflow-check-06": {
+          "status": "ABSENT"
+        },
+        "workflow-check-07": {
+          "status": "ABSENT"
+        },
+        "signal-01": {
+          "status": "ABSENT"
+        },
+        "signal-02": {
+          "status": "ABSENT"
+        },
+        "signal-03": {
+          "status": "ABSENT"
+        },
+        "signal-04": {
+          "status": "ABSENT"
+        },
+        "signal-05": {
+          "status": "ABSENT"
+        },
+        "signal-06": {
+          "status": "ABSENT"
+        },
+        "signal-07": {
+          "status": "ABSENT"
+        },
+        "signal-08": {
+          "status": "ABSENT"
+        },
+        "signal-09": {
+          "status": "ABSENT"
+        },
+        "signal-10": {
+          "status": "ABSENT"
+        },
+        "signal-11": {
+          "status": "ABSENT"
+        },
+        "signal-12": {
+          "status": "ABSENT"
+        },
+        "signal-13": {
+          "status": "ABSENT"
+        },
+        "signal-14": {
+          "status": "ABSENT"
+        },
+        "signal-15": {
+          "status": "ABSENT"
+        },
+        "signal-16": {
+          "status": "ABSENT"
+        },
+        "signal-17": {
+          "status": "ABSENT"
+        },
+        "signal-18": {
+          "status": "ABSENT"
+        },
+        "signal-19": {
+          "status": "ABSENT"
+        },
+        "signal-20": {
+          "status": "ABSENT"
+        },
+        "signal-21": {
+          "status": "ABSENT"
+        },
+        "signal-22": {
+          "status": "ABSENT"
+        },
+        "signal-23": {
+          "status": "ABSENT"
+        },
+        "signal-24": {
+          "status": "ABSENT"
+        },
+        "signal-25": {
+          "status": "ABSENT"
+        },
+        "signal-26": {
+          "status": "ABSENT"
+        },
+        "signal-27": {
+          "status": "ABSENT"
+        },
+        "signal-28": {
+          "status": "ABSENT"
+        },
+        "signal-29": {
+          "status": "ABSENT"
+        },
+        "signal-30": {
+          "status": "ABSENT"
+        },
+        "signal-31": {
+          "status": "ABSENT"
+        },
+        "signal-32": {
+          "status": "ABSENT"
+        },
+        "signal-33": {
+          "status": "ABSENT"
+        },
+        "signal-34": {
+          "status": "ABSENT"
+        },
+        "signal-35": {
+          "status": "ABSENT"
+        },
+        "signal-36": {
+          "status": "ABSENT"
+        },
+        "signal-37": {
+          "status": "ABSENT"
+        },
+        "signal-38": {
+          "status": "ABSENT"
+        },
+        "signal-39": {
+          "status": "ABSENT"
+        },
+        "signal-40": {
+          "status": "ABSENT"
+        },
+        "signal-41": {
+          "status": "ABSENT"
+        },
+        "signal-42": {
+          "status": "ABSENT"
+        },
+        "signal-43": {
+          "status": "ABSENT"
+        },
+        "signal-44": {
+          "status": "ABSENT"
+        },
+        "signal-45": {
+          "status": "ABSENT"
+        },
+        "signal-46": {
+          "status": "ABSENT"
+        },
+        "signal-47": {
+          "status": "ABSENT"
+        },
+        "signal-48": {
+          "status": "ABSENT"
+        },
+        "signal-49": {
+          "status": "ABSENT"
+        },
+        "signal-50": {
+          "status": "ABSENT"
+        },
+        "signal-51": {
+          "status": "ABSENT"
+        },
+        "signal-52": {
+          "status": "ABSENT"
+        },
+        "signal-53": {
+          "status": "ABSENT"
+        },
+        "signal-54": {
+          "status": "ABSENT"
+        },
+        "signal-55": {
+          "status": "ABSENT"
+        },
+        "signal-56": {
+          "status": "ABSENT"
+        },
+        "signal-57": {
+          "status": "ABSENT"
+        },
+        "signal-58": {
+          "status": "ABSENT"
+        },
+        "signal-59": {
+          "status": "ABSENT"
+        },
+        "signal-60": {
+          "status": "ABSENT"
+        },
+        "signal-61": {
+          "status": "ABSENT"
+        },
+        "signal-62": {
+          "status": "ABSENT"
+        },
+        "remediation-01": {
+          "status": "ABSENT"
+        },
+        "remediation-02": {
+          "status": "ABSENT"
+        },
+        "remediation-03": {
+          "status": "CONSERVÉ",
+          "raison": "La recommandation change selon l’emplacement et la répartition."
+        },
+        "remediation-04": {
+          "status": "ABSENT"
+        },
+        "remediation-05": {
+          "status": "ABSENT"
+        },
+        "remediation-06": {
+          "status": "ABSENT"
+        },
+        "remediation-07": {
+          "status": "ABSENT"
+        },
+        "remediation-08": {
+          "status": "ABSENT"
+        },
+        "remediation-09": {
+          "status": "ABSENT"
+        },
+        "remediation-10": {
+          "status": "ABSENT"
+        },
+        "remediation-11": {
+          "status": "ABSENT"
+        },
+        "remediation-12": {
+          "status": "ABSENT"
+        },
+        "remediation-13": {
+          "status": "ABSENT"
+        },
+        "remediation-14": {
+          "status": "ABSENT"
+        },
+        "remediation-15": {
+          "status": "ABSENT"
+        },
+        "remediation-16": {
+          "status": "ABSENT"
+        },
+        "remediation-17": {
+          "status": "ABSENT"
+        },
+        "remediation-18": {
+          "status": "ABSENT"
+        },
+        "remediation-19": {
+          "status": "ABSENT"
+        },
+        "remediation-20": {
+          "status": "ABSENT"
+        },
+        "remediation-21": {
+          "status": "ABSENT"
+        },
+        "remediation-22": {
+          "status": "ABSENT"
+        },
+        "remediation-23": {
+          "status": "ABSENT"
+        },
+        "remediation-24": {
+          "status": "ABSENT"
+        },
+        "remediation-25": {
+          "status": "ABSENT"
+        },
+        "remediation-26": {
+          "status": "ABSENT"
+        },
+        "remediation-27": {
+          "status": "ABSENT"
+        },
+        "remediation-28": {
+          "status": "ABSENT"
+        },
+        "remediation-29": {
+          "status": "ABSENT"
+        },
+        "remediation-30": {
+          "status": "ABSENT"
+        },
+        "remediation-31": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "seo-onpage",
+      "status": "OK",
+      "checked": "Vérifie title, H1 et ancres sur les deux références.",
+      "corrected": "Les liens de mesure et de compatibilité mènent aux guides existants.",
+      "evidence": "comparatifs/einhell-tc-tw-100-vs-tc-tw-150/index.html"
+    },
+    {
+      "name": "seo-technical",
+      "status": "OK",
+      "checked": "Vérifie canonique, hreflang, noindex et présence au hub.",
+      "corrected": "La nouvelle page reste en préproduction.",
+      "evidence": "comparatifs/einhell-tc-tw-100-vs-tc-tw-150/index.html"
+    },
+    {
+      "name": "editorial-qa",
+      "status": "OK",
+      "checked": "Vérifie les preuves, les calculs, la structure distincte et la lisibilité du tableau.",
+      "corrected": "La CI couvre le rendu desktop et mobile.",
+      "evidence": "comparatifs/einhell-tc-tw-100-vs-tc-tw-150/index.html"
+    },
+    {
+      "name": "PUBLISH_REVIEW",
+      "status": "OK",
+      "checked": "Relit le rendu contre les catalogues et le comparatif Compactes.",
+      "corrected": "Les sources et limites suffisent à éclairer le choix sans lien marchand.",
+      "evidence": "comparatifs/einhell-tc-tw-100-vs-tc-tw-150/index.html",
+      "result": "PASS — READY_FOR_HUMAN_VALIDATION",
+      "rendered_html": "comparatifs/einhell-tc-tw-100-vs-tc-tw-150/index.html",
+      "rendered_sha256": "41fa5294ec6921fd99b66a411aa21a6b8d99661030133c63b70f09331f14d283"
+    }
+  ]
+}

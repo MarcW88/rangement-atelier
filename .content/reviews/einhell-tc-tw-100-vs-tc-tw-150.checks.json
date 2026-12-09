@@ -1,0 +1,19 @@
+{
+  "url": "/comparatifs/einhell-tc-tw-100-vs-tc-tw-150/",
+  "sha256": "2bd7cd3bce5b96f46e65e2b7875cfaad81797a9934c27e9707431abfa7699e37",
+  "workflow": "comparison-content-workflow",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "La recherche sur les deux références remonte les catalogues et les fiches techniques.",
+    "preuves": "Compare les deux références et leurs données dans les catalogues 2025 et 2026.",
+    "brief_et_plan": "Prévoit une réponse courte, le tri des outils et le contrôle de l’encombrement.",
+    "redaction": "Relit le transfert des coffrets et la cote en position ouverte.",
+    "fact-check": "Vérifie les deux références, le nombre de tiroirs, leur répartition et les différences de cotes.",
+    "humanizer": "Relit l’ouverture, les conditions et les fins de blocs.",
+    "general-writing": "Relit les cotes et les termes pouvant donner une fausse impression de compatibilité.",
+    "anti-ai-slop": "Vérifie la différence avec le comparatif Compactes et l’absence de classement artificiel.",
+    "maillage": "Vérifie title, H1 et ancres sur les deux références.",
+    "seo-et-qa": "Vérifie les preuves, les calculs, la structure distincte et la lisibilité du tableau.",
+    "revue-finale": "Relit le rendu contre les catalogues et le comparatif Compactes."
+  }
+}
