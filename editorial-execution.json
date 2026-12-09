@@ -81,7 +81,8 @@
       ".content/pages/modules-outils.html",
       ".content/pages/mousses-a-decouper.html",
       ".content/pages/separateurs.html",
-      ".content/pages/einhell-tc-tw-100-vs-tc-tw-150.html"
+      ".content/pages/einhell-tc-tw-100-vs-tc-tw-150.html",
+      ".content/pages/scheppach-tw1100-vs-tw1000.html"
     ],
     "source_of_truth": "generator",
     "render_command": "python scripts/build_atelier.py",
