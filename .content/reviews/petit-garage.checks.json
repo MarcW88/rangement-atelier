@@ -1,0 +1,19 @@
+{
+  "url": "/usages/petit-garage/",
+  "sha256": "dd78d31e7af87cab91d8350aa2c201c7f76bdf09d709fcadb27527c92ad2a7af",
+  "workflow": "usage-content-workflow",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "Les résultats présentent des équipements pliants et muraux.",
+    "preuves": "Relit les pages sur le passage, le retrait des outils et le rangement de l’établi.",
+    "brief_et_plan": "Organise le déroulé selon le trajet, le poste de travail et le retour au parking.",
+    "redaction": "Relit les actions dans leur ordre d’exécution.",
+    "fact-check": "Relit les conditions de passage, de décrochage et de rangement fermé.",
+    "humanizer": "Relit l’accroche et les fins de paragraphe.",
+    "general-writing": "Vérifie le sens des verbes et les objets mesurés.",
+    "anti-ai-slop": "Vérifie la différence avec le guide de mesure et le comparatif compact.",
+    "maillage": "Vérifie les destinations et la présence dans le hub Par usage.",
+    "seo-et-qa": "Relit le rôle distinct, les limites et les liens.",
+    "revue-finale": "Relit les contraintes, les preuves et les destinations."
+  }
+}

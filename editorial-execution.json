@@ -37,7 +37,9 @@
     "paths": [
       "usages/*/index.html"
     ],
-    "source_paths": [],
+    "source_paths": [
+      ".content/pages/petit-garage.html"
+    ],
     "source_of_truth": "generator",
     "render_command": "python scripts/build_atelier.py",
     "config": "atelier-pages.json",
