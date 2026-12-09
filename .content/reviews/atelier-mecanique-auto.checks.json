@@ -1,0 +1,19 @@
+{
+  "url": "/usages/atelier-mecanique-auto/",
+  "sha256": "e7c35c5620724c52370dac1af9739ae83baae9b0c8ae46e29b4b078d3ba61a15",
+  "workflow": "usage-content-workflow",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "Les résultats montrent des plans d’implantation par poste.",
+    "preuves": "Relit la fiche Avise et les pages internes de rangement.",
+    "brief_et_plan": "Organise le texte par temps de l’intervention.",
+    "redaction": "Relit le parcours à partir d’une intervention habituelle.",
+    "fact-check": "Vérifie la portée du guide Avise et la correspondance des liens internes.",
+    "humanizer": "Relit les ouvertures et transitions de phase.",
+    "general-writing": "Vérifie la précision des recommandations.",
+    "anti-ai-slop": "Recherche les classements et recommandations génériques.",
+    "maillage": "Vérifie les liens vers les catégories, le guide et les usages.",
+    "seo-et-qa": "Relit les alternatives, les limites et la différenciation.",
+    "revue-finale": "Relit les gestes, les preuves et les destinations."
+  }
+}

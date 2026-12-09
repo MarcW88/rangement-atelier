@@ -340,5 +340,14 @@
       "/usages/"
     ],
     "article": "petit-garage"
+  },
+  "/usages/atelier-mecanique-auto/": {
+    "section": "usage",
+    "title": "Organiser un atelier de mécanique auto",
+    "summary": "Répartissez les outils entre établi et servante selon vos déplacements autour de la voiture, et prévoyez le retour des outils après chaque intervention.",
+    "links": [
+      "/usages/"
+    ],
+    "article": "atelier-mecanique-auto"
   }
 }

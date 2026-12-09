@@ -1,0 +1,5 @@
+# Brief · Organiser un atelier de mécanique auto
+
+Le lecteur souhaite organiser la prise et le retour des outils pendant une intervention autour d’une voiture. La recherche fait apparaître des plans de poste et des familles de rangement. La fiche Avise sur la mise en place d’un garage solidaire illustre une répartition entre poste, établi, servante mobile et panneau. Elle concerne les garages solidaires et sert de référence de contexte. Les scénarios de la page sont des propositions de disposition, sans étude d’usage revendiquée.
+
+Le parcours suit la préparation des outils, leur déplacement autour de la voiture, puis le retour et le tri. Les critères sont le nombre d’allers-retours, la place où ouvrir les tiroirs et la possibilité de repérer une pièce au remontage. Sources internes : hub Servantes, guide de compatibilité, comparatifs des modules et des bacs. Le petit garage conserve le sujet du partage avec le stationnement. Aucun conseil de réparation, aucun classement produit et aucune valeur de charge.
