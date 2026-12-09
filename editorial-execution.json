@@ -80,7 +80,8 @@
       ".content/pages/murales.html",
       ".content/pages/modules-outils.html",
       ".content/pages/mousses-a-decouper.html",
-      ".content/pages/separateurs.html"
+      ".content/pages/separateurs.html",
+      ".content/pages/einhell-tc-tw-100-vs-tc-tw-150.html"
     ],
     "source_of_truth": "generator",
     "render_command": "python scripts/build_atelier.py",
