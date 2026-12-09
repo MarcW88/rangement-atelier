@@ -1,0 +1,19 @@
+{
+  "url": "/usages/atelier-velo/",
+  "sha256": "65a4ae29c7f745489d47574a4369c6999598e71643d254c282c3b16119859f81",
+  "workflow": "usage-content-workflow",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "La recherche fait remonter des listes d’outils et des exemples d’implantation.",
+    "preuves": "Relit le repère Le Plein Air et les comparatifs internes.",
+    "brief_et_plan": "Organise autour des besoins propres au vélo.",
+    "redaction": "Relit la mise en place et la remise en ordre du poste.",
+    "fact-check": "Vérifie les limites des conseils de disposition.",
+    "humanizer": "Relit les titres et les transitions.",
+    "general-writing": "Relit les verbes et la portée des mesures.",
+    "anti-ai-slop": "Vérifie la différence avec mécanique auto et petit garage.",
+    "maillage": "Vérifie les pages liées et l’entrée dans le hub.",
+    "seo-et-qa": "Relit les alternatives et la valeur pratique.",
+    "revue-finale": "Relit la page, les preuves et les destinations."
+  }
+}

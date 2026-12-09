@@ -349,5 +349,14 @@
       "/usages/"
     ],
     "article": "atelier-mecanique-auto"
+  },
+  "/usages/atelier-velo/": {
+    "section": "usage",
+    "title": "Organiser un atelier vélo",
+    "summary": "Préparez un poste d’entretien vélo à la maison, gardez les outils à portée et séparez les pièces déposées des consommables de réserve.",
+    "links": [
+      "/usages/"
+    ],
+    "article": "atelier-velo"
   }
 }

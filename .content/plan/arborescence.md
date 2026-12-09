@@ -34,7 +34,7 @@
 | /usages/ | HUB | — | — | render_command du site | HUB | Hub généré et relié au menu. Cinq situations renvoient aux ressources disponibles. |
 | /usages/petit-garage/ | usage | usage-analysis-workflow | usage-content-workflow | création | FAIT | Page préparée pour validation humaine. |
 | /usages/atelier-mecanique-auto/ | usage | usage-analysis-workflow | usage-content-workflow | création | FAIT | Page préparée pour validation humaine. |
-| /usages/atelier-velo/ | usage | usage-analysis-workflow | usage-content-workflow | création | À FAIRE | — |
+| /usages/atelier-velo/ | usage | usage-analysis-workflow | usage-content-workflow | création | FAIT | Page préparée pour validation humaine. |
 | /usages/atelier-mobile/ | usage | usage-analysis-workflow | usage-content-workflow | création | À FAIRE | — |
 | /usages/atelier-sans-place-au-sol/ | usage | usage-analysis-workflow | usage-content-workflow | création | À FAIRE | — |
 | /marques/ | HUB | — | — | render_command du site | HUB | Hub généré et relié au menu. Oriente vers les références documentées dans les comparatifs. |
