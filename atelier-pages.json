@@ -322,5 +322,14 @@
       "/comparatifs/"
     ],
     "article": "einhell-tc-tw-100-vs-tc-tw-150"
+  },
+  "/comparatifs/scheppach-tw1100-vs-tw1000/": {
+    "section": "comparison",
+    "title": "Scheppach TW1100 ou TW1000",
+    "summary": "Comparez les deux compositions d’outils et les dimensions des servantes Scheppach avant de choisir le lot qui couvre vos travaux.",
+    "links": [
+      "/comparatifs/"
+    ],
+    "article": "scheppach-tw1100-vs-tw1000"
   }
 }

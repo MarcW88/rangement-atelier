@@ -1,0 +1,19 @@
+{
+  "url": "/comparatifs/scheppach-tw1100-vs-tw1000/",
+  "sha256": "cfe64128c11b79f36dabd8b61978f8602df6a664beefcb10906507bf8e80eac9",
+  "workflow": "comparison-content-workflow",
+  "decision": "READY_FOR_HUMAN_VALIDATION",
+  "steps": {
+    "intention": "La recherche par référence donne les catalogues et la fiche TW1100.",
+    "preuves": "Lit les documents fabricant sur les lots et leurs références.",
+    "brief_et_plan": "Définit réponse directe, inventaire, cotes et preuves.",
+    "redaction": "Décrit comment faire le relevé des outils.",
+    "fact-check": "Vérifie les deux références, les pièces, les dimensions et les tiroirs.",
+    "humanizer": "Relit les conditions d’achat et les exemples de travaux.",
+    "general-writing": "Vérifie la clarté des cotes et des instructions.",
+    "anti-ai-slop": "Vérifie qu’aucun podium ou argument de volume ne remplace la décision.",
+    "maillage": "Vérifie title, H1, ancres et liens utiles.",
+    "seo-et-qa": "Relit les hypothèses, les deux références et la différenciation.",
+    "revue-finale": "Relit le rendu et les sources."
+  }
+}
