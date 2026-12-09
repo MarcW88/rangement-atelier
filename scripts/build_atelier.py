@@ -17,7 +17,7 @@ EQUIPMENT = {
     "/armoires-atelier/": "Armoires d’atelier",
     "/organisation-tiroirs/": "Organisation des tiroirs",
 }
-SECTIONS = ("home", "hub", "comparison", "guide", "trust", "blog", "brand", "model", "shop")
+SECTIONS = ("home", "hub", "comparison", "usage", "guide", "trust", "blog", "brand", "model", "shop")
 
 
 def link(route, label, current):
@@ -177,7 +177,7 @@ def render(route, page, pages, approved):
             intro += f"\n{actions}\n</div>"
             article = rest.strip()
         body = article
-    elif section in {"comparison", "guide", "blog", "brand", "model"}:
+    elif section in {"comparison", "usage", "guide", "blog", "brand", "model"}:
         heading_number = 0
 
         def add_heading_anchor(match):

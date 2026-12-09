@@ -331,5 +331,14 @@
       "/comparatifs/"
     ],
     "article": "scheppach-tw1100-vs-tw1000"
+  },
+  "/usages/petit-garage/": {
+    "section": "usage",
+    "title": "Aménager un petit garage",
+    "summary": "Organisez vos outils et votre poste de travail dans un garage qui sert aussi de parking. Vérifiez le passage, l’ouverture des tiroirs et la place de rangement de l’établi.",
+    "links": [
+      "/usages/"
+    ],
+    "article": "petit-garage"
   }
 }
