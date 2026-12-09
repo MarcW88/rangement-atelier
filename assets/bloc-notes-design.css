@@ -907,7 +907,7 @@ p  { font-size: 1rem; color: var(--color-text); }
   .content-layout { grid-template-columns: 1fr; }
   .content-sidebar { position: static; }
 }
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .site-nav, .header-cta { display: none; }
   .burger { display: flex; }
   body.nav-open { overflow: hidden; }
@@ -940,6 +940,8 @@ p  { font-size: 1rem; color: var(--color-text); }
   }
   body.nav-open .dropdown a { padding: 7px 10px; }
   body.nav-open .dropdown-label, body.nav-open .dropdown-separator { display: none; }
+}
+@media (max-width: 768px) {
   .usage-grid { grid-template-columns: 1fr; }
   .reco-grid { grid-template-columns: 1fr; }
   .content-grid { grid-template-columns: 1fr; }

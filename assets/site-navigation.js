@@ -1,6 +1,6 @@
 const toggle = document.querySelector('.burger');
 const menu = document.querySelector('#site-navigation');
-const mobile = window.matchMedia('(max-width: 48rem)');
+const mobile = window.matchMedia('(max-width: 900px)');
 
 function updateMenu(open) {
   document.body.classList.toggle('nav-open', mobile.matches && open);
